@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "threshold": 0.58,
   "candidates": [
     {
@@ -26,84 +26,6 @@
           "published": "2026-11-27",
           "summary": "The Department of Commerce (the Department), through the International Trade Administration (ITA), establishes the On-Demand Consortia pathway under the Super Intelligence (SI) Exports Program \\1\\ (the Program) authorized by Executive Order 14320: Promoting the Export of the American SI Technology Stack, as laid out in the Call for Proposals for Pre-Set Consortia, released on April 10, 2026 (April 2026 CFP). The Department also provides for re-designation and de- designation of packages designated under the April 2026 CFP or this notice and for the Pre-Set Consortia pathway to reopen at a late",
           "docType": "Notice"
-        }
-      ]
-    },
-    {
-      "id": "3c6728c1bfd19879",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "score": 0.62,
-      "parts": {
-        "authority": 1,
-        "corroboration": 0,
-        "impact": 1,
-        "engagement": 0
-      },
-      "categories": [
-        "lab"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "OpenAI",
-          "category": "lab",
-          "published": "Tue, 24 Nov 2026 13:00:00 GMT",
-          "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-        }
-      ]
-    },
-    {
-      "id": "99b93f3e10984935",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "score": 0.62,
-      "parts": {
-        "authority": 1,
-        "corroboration": 0,
-        "impact": 1,
-        "engagement": 0
-      },
-      "categories": [
-        "lab"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "Clay helps sales teams win with Codex and ChatGPT",
-          "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "source": "OpenAI",
-          "category": "lab",
-          "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-          "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
-        }
-      ]
-    },
-    {
-      "id": "de0631b8498787ab",
-      "title": "AI Act scientific panel holds second regular meeting",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
-      "score": 0.62,
-      "parts": {
-        "authority": 0.9,
-        "corroboration": 0,
-        "impact": 1,
-        "engagement": 0
-      },
-      "categories": [
-        "policy"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "AI Act scientific panel holds second regular meeting",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
-          "source": "European Commission (Digital Strategy)",
-          "category": "policy",
-          "published": "",
-          "summary": ""
         }
       ]
     }
