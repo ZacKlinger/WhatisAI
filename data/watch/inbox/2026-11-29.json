@@ -1,0 +1,51 @@
+[
+  {
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "published": "2026-11-28T06:28:23+00:00",
+    "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+    "id": "03ae51522c063f07",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "discussion": "https://news.ycombinator.com/item?id=50686688",
+    "published": "2026-11-29T10:46:31Z",
+    "summary": "",
+    "engagement": {
+      "points": 503,
+      "comments": 254
+    },
+    "id": "319c1a1713244bb2",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "discussion": "https://news.ycombinator.com/item?id=50689389",
+    "published": "2026-11-29T16:24:27Z",
+    "summary": "",
+    "engagement": {
+      "points": 136,
+      "comments": 32
+    },
+    "id": "8294b9955b988a45",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]
