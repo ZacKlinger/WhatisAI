@@ -831,5 +831,32 @@
     "Productivity": 1,
     "__items": 996,
     "__observed": true
+  },
+  "2026-12-03": {
+    "Reasoning models": 9,
+    "US AI policy": 19,
+    "Security and jailbreaks": 12,
+    "Agents": 137,
+    "Model releases": 20,
+    "Evaluations": 129,
+    "Multimodal and video": 99,
+    "Coding assistants": 19,
+    "Robotics": 43,
+    "Alignment": 13,
+    "Hallucination": 12,
+    "Open-weight models": 34,
+    "Interpretability": 12,
+    "AI for science": 33,
+    "Copyright and data": 16,
+    "Jobs and labor": 5,
+    "Scaling": 5,
+    "Chips and compute": 14,
+    "China and AI": 1,
+    "Data centers and energy": 9,
+    "Dangerous capabilities": 1,
+    "AI safety": 1,
+    "International governance": 1,
+    "__items": 741,
+    "__observed": true
   }
 }

@@ -1,5 +1,58 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "threshold": 0.58,
-  "candidates": []
+  "candidates": [
+    {
+      "id": "f9f78bf750281d1a",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Momentic builds software tests that adapt as products change",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "source": "OpenAI",
+          "category": "lab",
+          "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+        }
+      ]
+    },
+    {
+      "id": "10efd2d033faf6b0",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "score": 0.62,
+      "parts": {
+        "authority": 0.95,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "source": "Google DeepMind",
+          "category": "lab",
+          "published": "Wed, 18 Nov 2026 21:35:43 +0000",
+          "summary": ""
+        }
+      ]
+    }
+  ]
 }
