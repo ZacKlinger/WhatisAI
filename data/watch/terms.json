@@ -888,5 +888,22 @@
     "International governance": 2,
     "__items": 766,
     "__observed": true
+  },
+  "2026-12-05": {
+    "US AI policy": 2,
+    "Agents": 5,
+    "AI for science": 2,
+    "Hallucination": 1,
+    "Evaluations": 1,
+    "Alignment": 1,
+    "Chips and compute": 1,
+    "Data centers and energy": 2,
+    "Robotics": 1,
+    "Multimodal and video": 1,
+    "Open-weight models": 1,
+    "Coding assistants": 1,
+    "Dangerous capabilities": 1,
+    "__items": 26,
+    "__observed": true
   }
 }

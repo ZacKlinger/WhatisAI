@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sources": {
     "anthropic-news": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "anthropic-research": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "openai": {
       "ok": true,
-      "count": 1445
+      "count": 1447
     },
     "deepmind": {
       "ok": true,
@@ -35,15 +35,15 @@
     },
     "arxiv-cl": {
       "ok": true,
-      "count": 184
+      "count": 0
     },
     "arxiv-lg": {
       "ok": true,
-      "count": 368
+      "count": 0
     },
     "arxiv-ai": {
       "ok": true,
-      "count": 419
+      "count": 0
     },
     "metr": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "eu-digital": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "uk-aisi": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 4
+      "count": 9
     }
   }
 }
