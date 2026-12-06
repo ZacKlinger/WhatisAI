@@ -1,0 +1,192 @@
+[
+  {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "published": "2026-12-05T23:57:34+00:00",
+    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've ",
+    "id": "3472e9852ecd16f2",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "datasette-llm 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "published": "2026-12-05T23:12:52+00:00",
+    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
+    "id": "78c9d60c21dd67d7",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "published": "2026-12-06T14:11:59-05:00",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+    "id": "de9e873ad9967df9",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "YouTube is demonetizing AI music",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "published": "2026-12-06T11:21:15-05:00",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+    "id": "59c6f2f7c7dfd345",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "published": "2026-12-05T17:46:47-05:00",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+    "id": "f9c8f6bb2c9b4463",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "published": "2026-12-05T14:49:32-05:00",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+    "id": "aa094c6772274c77",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+      "sourceUrl": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "credit": "Reece Rogers",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sun, 06 Dec 2026 12:00:00 +0000",
+    "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "id": "339b219491656057",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+    "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/w-qJVSKI0zk/maxresdefault.jpg",
+      "sourceUrl": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "credit": "Latent.Space",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sun, 06 Dec 2026 05:37:01 GMT",
+    "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+    "id": "8a4c2c3e6052506e",
+    "source": "latent-space",
+    "sourceName": "Latent Space",
+    "category": "media",
+    "weight": 0.5,
+    "format": "podcast",
+    "trendOnly": false
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "discussion": "https://news.ycombinator.com/item?id=50779419",
+    "published": "2026-12-06T00:06:28Z",
+    "summary": "",
+    "engagement": {
+      "points": 488,
+      "comments": 150
+    },
+    "id": "25ccf90f4c6eb2a6",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "discussion": "https://news.ycombinator.com/item?id=50783703",
+    "published": "2026-12-06T13:36:11Z",
+    "summary": "",
+    "engagement": {
+      "points": 398,
+      "comments": 176
+    },
+    "id": "ee15c5b8f713bdb5",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "discussion": "https://news.ycombinator.com/item?id=50784182",
+    "published": "2026-12-06T14:46:23Z",
+    "summary": "",
+    "engagement": {
+      "points": 239,
+      "comments": 120
+    },
+    "id": "87d1cf356f2bc1e8",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "url": "https://opsh.dev/",
+    "discussion": "https://news.ycombinator.com/item?id=50785564",
+    "published": "2026-12-06T17:20:26Z",
+    "summary": "",
+    "engagement": {
+      "points": 11,
+      "comments": 7
+    },
+    "id": "b44dd0074b010e25",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]

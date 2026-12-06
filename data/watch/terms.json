@@ -905,5 +905,13 @@
     "Dangerous capabilities": 1,
     "__items": 26,
     "__observed": true
+  },
+  "2026-12-06": {
+    "Agents": 5,
+    "Multimodal and video": 1,
+    "Model releases": 1,
+    "AI for science": 1,
+    "__items": 12,
+    "__observed": true
   }
 }
