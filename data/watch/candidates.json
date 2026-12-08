@@ -1,49 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "threshold": 0.58,
-  "candidates": [
-    {
-      "id": "e60e38ec0b08d98a",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 0.685,
-      "parts": {
-        "authority": 1,
-        "corroboration": 0.7,
-        "impact": 0.5,
-        "engagement": 0
-      },
-      "categories": [
-        "lab",
-        "newsletter"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Anthropic",
-          "category": "lab",
-          "published": "",
-          "summary": ""
-        },
-        {
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "source": "OpenAI",
-          "category": "lab",
-          "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-        },
-        {
-          "title": "Quoting Joint statement from OpenAI and Anthropic",
-          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-          "source": "Simon Willison",
-          "category": "newsletter",
-          "published": "2026-12-05T18:13:53+00:00",
-          "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rece"
-        }
-      ]
-    }
-  ]
+  "candidates": []
 }
