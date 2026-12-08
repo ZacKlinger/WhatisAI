@@ -1,5 +1,24 @@
 [
   {
+    "id": "cc87b25e86111816",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "score": 0.62,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
     "id": "27d5b9900f1a62a5",
     "title": "Can coding agents accelerate social science?",
     "url": "https://www.anthropic.com/research/social-science-rct",
@@ -19,6 +38,25 @@
     ]
   },
   {
+    "id": "00e8920eed20fc3b",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "score": 0.457,
+    "parts": {
+      "authority": 0.95,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "Google DeepMind"
+    ]
+  },
+  {
     "id": "f2f11a826c9bd551",
     "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
     "url": "https://huggingface.co/papers/2612.07331",
@@ -28,6 +66,44 @@
       "corroboration": 0,
       "impact": 1,
       "engagement": 0.1
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "262a6bec5e89ad75",
+    "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+    "url": "https://huggingface.co/papers/2612.11484",
+    "score": 0.449,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.06
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "0c70a7d85c69266b",
+    "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+    "url": "https://huggingface.co/papers/2612.03308",
+    "score": 0.444,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.01
     },
     "categories": [
       "research"
@@ -76,6 +152,25 @@
     ]
   },
   {
+    "id": "1d57f0c6bde26bb9",
+    "title": "The Verge’s 2026 in review",
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "score": 0.407,
+    "parts": {
+      "authority": 0.45,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "article",
+    "sources": [
+      "The Verge"
+    ]
+  },
+  {
     "id": "be4a6b22ba43fe0b",
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -93,6 +188,32 @@
     "thumbnail": {
       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "credit": "Google AI",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "sources": [
+      "Google AI"
+    ]
+  },
+  {
+    "id": "6beea8712156a3d5",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "score": 0.405,
+    "parts": {
+      "authority": 0.8,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "credit": "Google AI",
       "alt": "",
       "provenance": "feed"
@@ -120,6 +241,25 @@
     "sources": [
       "Simon Willison",
       "Hacker News"
+    ]
+  },
+  {
+    "id": "dcfcaabde7b444af",
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "url": "https://huggingface.co/papers/2612.11533",
+    "score": 0.396,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.79
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
     ]
   },
   {
@@ -161,6 +301,63 @@
     ]
   },
   {
+    "id": "df4f774c9301f60d",
+    "title": "A new dwarf planet, hidden in public data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "Anthropic Research"
+    ]
+  },
+  {
+    "id": "32a73805d6620782",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "9d8294588bf0e28a",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
     "id": "875ef9741d194e5d",
     "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
@@ -180,6 +377,25 @@
     ]
   },
   {
+    "id": "dcd5cf6e40d99849",
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "url": "https://huggingface.co/papers/2612.10935",
+    "score": 0.374,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.56
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
     "id": "6a108e10fd4d510a",
     "title": "CodeV: Taming Video Generation via Agentic Coding",
     "url": "https://huggingface.co/papers/2612.07890",
@@ -189,6 +405,44 @@
       "corroboration": 0,
       "impact": 0.5,
       "engagement": 0.46
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "7f110cc7af109fd6",
+    "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "url": "https://huggingface.co/papers/2612.06732",
+    "score": 0.358,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.4
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "65bdf347141fb30c",
+    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+    "url": "https://huggingface.co/papers/2612.11007",
+    "score": 0.358,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.4
     },
     "categories": [
       "research"
@@ -218,262 +472,15 @@
     ]
   },
   {
-    "id": "24f4682613f3f18a",
-    "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-    "url": "https://huggingface.co/papers/2612.07628",
-    "score": 0.354,
+    "id": "9e32ff95a6a88d36",
+    "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+    "url": "https://huggingface.co/papers/2612.02290",
+    "score": 0.355,
     "parts": {
       "authority": 0.55,
       "corroboration": 0,
       "impact": 0.5,
-      "engagement": 0.36
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "de0fa1a7d82b30cf",
-    "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-    "url": "https://huggingface.co/papers/2612.05699",
-    "score": 0.344,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.26
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "8f1158bd2e2d9ff3",
-    "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-    "url": "https://huggingface.co/papers/2612.06392",
-    "score": 0.341,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.24
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "bb7c53c0d797c26e",
-    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-    "url": "https://huggingface.co/papers/2612.07271",
-    "score": 0.341,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.24
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "cb154a704e5c2788",
-    "title": "Robots Should Not Start Over",
-    "url": "https://huggingface.co/papers/2612.05284",
-    "score": 0.339,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.21
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "7069f19c3769eb34",
-    "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
-    "url": "https://huggingface.co/papers/2612.04855",
-    "score": 0.336,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.19
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "79443f810b149dd8",
-    "title": "Asynchronous Agentic Poisoning",
-    "url": "https://huggingface.co/papers/2612.06851",
-    "score": 0.335,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.17
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "beb49ed5e68e7f3f",
-    "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
-    "url": "https://huggingface.co/papers/2611.40739",
-    "score": 0.335,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.17
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "407c7de5c83be871",
-    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-    "url": "https://huggingface.co/papers/2612.07941",
-    "score": 0.335,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.17
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "c9766000c9f1a332",
-    "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-    "url": "https://huggingface.co/papers/2612.06455",
-    "score": 0.335,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.17
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "50b67e0f3ab3310f",
-    "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
-    "url": "https://huggingface.co/papers/2612.02298",
-    "score": 0.334,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.16
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "9bf1b3f3b55584b2",
-    "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-    "url": "https://huggingface.co/papers/2612.03336",
-    "score": 0.329,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.11
-    },
-    "categories": [
-      "research"
-    ],
-    "format": "article",
-    "sources": [
-      "Hugging Face Daily Papers"
-    ]
-  },
-  {
-    "id": "25ccf90f4c6eb2a6",
-    "title": "The bitter lesson for agent memory",
-    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "score": 0.329,
-    "parts": {
-      "authority": 0.35,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.81
-    },
-    "categories": [
-      "community"
-    ],
-    "format": "article",
-    "sources": [
-      "Hacker News"
-    ]
-  },
-  {
-    "id": "f41d67e58e76c9dc",
-    "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-    "url": "https://huggingface.co/papers/2611.02509",
-    "score": 0.328,
-    "parts": {
-      "authority": 0.55,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0.1
+      "engagement": 0.38
     },
     "categories": [
       "research"

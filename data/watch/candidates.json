@@ -1,5 +1,32 @@
 {
   "date": "2026-12-08",
   "threshold": 0.58,
-  "candidates": []
+  "candidates": [
+    {
+      "id": "cc87b25e86111816",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "source": "OpenAI",
+          "category": "lab",
+          "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+        }
+      ]
+    }
+  ]
 }
