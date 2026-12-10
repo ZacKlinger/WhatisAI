@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "windowDays": 7,
   "baselineDays": 28,
-  "daysOfHistory": 42,
-  "recentObservedDays": 6,
+  "daysOfHistory": 43,
+  "recentObservedDays": 5,
   "baselineObservedDays": 27,
   "comparisonReady": false,
-  "itemsLastWeek": 4753,
+  "itemsLastWeek": 3837,
   "rising": [],
   "volume": [
     {
@@ -14,13 +14,11 @@
       "modules": [
         "agents-and-tools"
       ],
-      "recent": 917,
-      "base": 2818,
-      "share": 0.19293078055964655,
+      "recent": 745,
+      "base": 2886,
+      "share": 0.19416210581183216,
       "lift": null,
       "series": [
-        131,
-        7,
         177,
         5,
         2,
@@ -46,7 +44,9 @@
         5,
         5,
         0,
-        403
+        403,
+        0,
+        165
       ]
     },
     {
@@ -55,13 +55,11 @@
         "benchmarks",
         "evaluation-science"
       ],
-      "recent": 778,
-      "base": 2547,
-      "share": 0.16368609299389858,
+      "recent": 617,
+      "base": 2626,
+      "share": 0.16080271045087308,
       "lift": null,
       "series": [
-        116,
-        10,
         173,
         2,
         0,
@@ -87,7 +85,9 @@
         1,
         0,
         0,
-        365
+        365,
+        0,
+        136
       ]
     },
     {
@@ -95,13 +95,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 627,
-      "base": 1658,
-      "share": 0.131916684199453,
+      "recent": 485,
+      "base": 1743,
+      "share": 0.12640083398488403,
       "lift": null,
       "series": [
-        98,
-        0,
         93,
         1,
         0,
@@ -127,7 +125,9 @@
         1,
         1,
         0,
-        277
+        277,
+        0,
+        96
       ]
     },
     {
@@ -135,13 +135,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 231,
-      "base": 645,
-      "share": 0.048600883652430045,
+      "recent": 178,
+      "base": 675,
+      "share": 0.046390409173833726,
       "lift": null,
       "series": [
-        27,
-        3,
         32,
         1,
         0,
@@ -167,7 +165,9 @@
         1,
         0,
         0,
-        98
+        98,
+        0,
+        40
       ]
     },
     {
@@ -175,13 +175,11 @@
       "modules": [
         "measuring-progress"
       ],
-      "recent": 181,
-      "base": 564,
-      "share": 0.038081211866189776,
+      "recent": 150,
+      "base": 582,
+      "share": 0.039093041438623924,
       "lift": null,
       "series": [
-        35,
-        2,
         42,
         0,
         0,
@@ -207,47 +205,9 @@
         2,
         1,
         0,
-        85
-      ]
-    },
-    {
-      "term": "Open-weight models",
-      "modules": [
-        "ai-supply-chain"
-      ],
-      "recent": 178,
-      "base": 493,
-      "share": 0.037450031559015357,
-      "lift": null,
-      "series": [
-        32,
-        5,
-        38,
+        85,
         0,
-        1,
-        18,
-        53,
-        21,
-        15,
-        18,
-        0,
-        0,
-        22,
-        48,
-        23,
-        17,
-        1,
-        0,
-        0,
-        0,
-        38,
-        36,
-        34,
-        27,
-        1,
-        0,
-        0,
-        80
+        37
       ]
     },
     {
@@ -256,13 +216,11 @@
         "alignment-problem",
         "deception-and-scheming"
       ],
-      "recent": 170,
-      "base": 590,
-      "share": 0.03576688407321692,
+      "recent": 141,
+      "base": 592,
+      "share": 0.03674745895230649,
       "lift": null,
       "series": [
-        31,
-        1,
         30,
         0,
         0,
@@ -288,129 +246,49 @@
         1,
         0,
         0,
-        83
+        83,
+        0,
+        26
       ]
     },
     {
-      "term": "Coding assistants",
+      "term": "Open-weight models",
       "modules": [
-        "agents-and-tools",
-        "evidence-on-work"
+        "ai-supply-chain"
       ],
-      "recent": 120,
-      "base": 349,
-      "share": 0.025247212286976645,
+      "recent": 129,
+      "base": 505,
+      "share": 0.033620015637216574,
       "lift": null,
       "series": [
-        16,
+        38,
         0,
-        23,
-        0,
-        0,
-        16,
-        35,
-        26,
-        21,
-        12,
         1,
+        18,
+        53,
+        21,
+        15,
+        18,
         0,
-        13,
-        31,
-        24,
+        0,
         22,
-        2,
-        0,
-        0,
-        0,
-        28,
-        34,
-        19,
+        48,
+        23,
         17,
         1,
         0,
         0,
-        49
-      ]
-    },
-    {
-      "term": "Interpretability",
-      "modules": [
-        "interpretability-foundations",
-        "sparse-autoencoders"
-      ],
-      "recent": 115,
-      "base": 441,
-      "share": 0.02419524510835262,
-      "lift": null,
-      "series": [
-        28,
-        0,
-        35,
-        0,
-        0,
-        18,
-        40,
-        15,
-        15,
-        18,
-        0,
-        0,
-        14,
-        28,
-        20,
-        26,
-        0,
-        0,
-        0,
         0,
         38,
-        25,
-        12,
-        18,
-        0,
-        0,
-        0,
-        60
-      ]
-    },
-    {
-      "term": "US AI policy",
-      "modules": [
-        "us-ai-policy"
-      ],
-      "recent": 110,
-      "base": 459,
-      "share": 0.023143277929728593,
-      "lift": null,
-      "series": [
-        18,
-        0,
-        26,
-        0,
-        0,
-        18,
-        38,
-        14,
-        17,
-        21,
-        0,
-        0,
-        16,
-        40,
+        36,
+        34,
         27,
-        20,
-        2,
+        1,
         0,
         0,
+        80,
         0,
-        31,
-        18,
-        19,
-        17,
-        2,
-        0,
-        0,
-        54
+        21
       ]
     },
     {
@@ -419,13 +297,11 @@
         "compute",
         "ai-supply-chain"
       ],
-      "recent": 109,
-      "base": 372,
-      "share": 0.022932884494003786,
+      "recent": 99,
+      "base": 378,
+      "share": 0.02580140734949179,
       "lift": null,
       "series": [
-        15,
-        10,
         33,
         3,
         1,
@@ -451,7 +327,90 @@
         1,
         0,
         0,
-        54
+        54,
+        0,
+        25
+      ]
+    },
+    {
+      "term": "US AI policy",
+      "modules": [
+        "us-ai-policy"
+      ],
+      "recent": 94,
+      "base": 454,
+      "share": 0.024498305968204327,
+      "lift": null,
+      "series": [
+        26,
+        0,
+        0,
+        18,
+        38,
+        14,
+        17,
+        21,
+        0,
+        0,
+        16,
+        40,
+        27,
+        20,
+        2,
+        0,
+        0,
+        0,
+        31,
+        18,
+        19,
+        17,
+        2,
+        0,
+        0,
+        54,
+        0,
+        21
+      ]
+    },
+    {
+      "term": "Interpretability",
+      "modules": [
+        "interpretability-foundations",
+        "sparse-autoencoders"
+      ],
+      "recent": 93,
+      "base": 440,
+      "share": 0.024237685691946835,
+      "lift": null,
+      "series": [
+        35,
+        0,
+        0,
+        18,
+        40,
+        15,
+        15,
+        18,
+        0,
+        0,
+        14,
+        28,
+        20,
+        26,
+        0,
+        0,
+        0,
+        0,
+        38,
+        25,
+        12,
+        18,
+        0,
+        0,
+        0,
+        60,
+        0,
+        15
       ]
     },
     {
@@ -459,13 +418,11 @@
       "modules": [
         "dangerous-capabilities"
       ],
-      "recent": 106,
-      "base": 332,
-      "share": 0.02230170418682937,
+      "recent": 92,
+      "base": 335,
+      "share": 0.02397706541568934,
       "lift": null,
       "series": [
-        10,
-        0,
         27,
         0,
         0,
@@ -491,7 +448,50 @@
         0,
         0,
         0,
-        55
+        55,
+        0,
+        19
+      ]
+    },
+    {
+      "term": "Coding assistants",
+      "modules": [
+        "agents-and-tools",
+        "evidence-on-work"
+      ],
+      "recent": 84,
+      "base": 373,
+      "share": 0.0218921032056294,
+      "lift": null,
+      "series": [
+        23,
+        0,
+        0,
+        16,
+        35,
+        26,
+        21,
+        12,
+        1,
+        0,
+        13,
+        31,
+        24,
+        22,
+        2,
+        0,
+        0,
+        0,
+        28,
+        34,
+        19,
+        17,
+        1,
+        0,
+        0,
+        49,
+        0,
+        17
       ]
     },
     {
@@ -500,13 +500,11 @@
         "data",
         "governance-landscape"
       ],
-      "recent": 103,
-      "base": 286,
-      "share": 0.021670523879654954,
+      "recent": 78,
+      "base": 300,
+      "share": 0.020328381548084442,
       "lift": null,
       "series": [
-        5,
-        0,
         29,
         0,
         0,
@@ -532,7 +530,9 @@
         0,
         0,
         0,
-        47
+        47,
+        0,
+        13
       ]
     },
     {
@@ -540,13 +540,11 @@
       "modules": [
         "system-cards"
       ],
-      "recent": 100,
-      "base": 373,
-      "share": 0.021039343572480537,
+      "recent": 72,
+      "base": 379,
+      "share": 0.018764659890539485,
       "lift": null,
       "series": [
-        22,
-        4,
         21,
         1,
         0,
@@ -572,7 +570,9 @@
         0,
         1,
         0,
-        42
+        42,
+        0,
+        13
       ]
     }
   ],
@@ -593,7 +593,7 @@
       "id": "openai",
       "name": "OpenAI",
       "ok": true,
-      "count": 1450
+      "count": 1453
     },
     {
       "id": "deepmind",
@@ -617,7 +617,7 @@
       "id": "hf-blog",
       "name": "Hugging Face",
       "ok": true,
-      "count": 930
+      "count": 932
     },
     {
       "id": "hf-papers",
@@ -629,19 +629,19 @@
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "ok": true,
-      "count": 375
+      "count": 188
     },
     {
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "ok": true,
-      "count": 927
+      "count": 458
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "ok": true,
-      "count": 901
+      "count": 474
     },
     {
       "id": "metr",
@@ -694,7 +694,7 @@
     {
       "id": "nber",
       "name": "NBER Working Papers",
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     {
@@ -743,7 +743,7 @@
       "id": "hn",
       "name": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 8
     }
   ]
 }
