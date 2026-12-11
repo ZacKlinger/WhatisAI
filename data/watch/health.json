@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sources": {
     "anthropic-news": {
       "ok": true,
@@ -7,11 +7,11 @@
     },
     "anthropic-research": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "openai": {
       "ok": true,
-      "count": 1453
+      "count": 1457
     },
     "deepmind": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "hf-blog": {
       "ok": true,
-      "count": 932
+      "count": 935
     },
     "hf-papers": {
       "ok": true,
@@ -35,15 +35,15 @@
     },
     "arxiv-cl": {
       "ok": true,
-      "count": 188
+      "count": 155
     },
     "arxiv-lg": {
       "ok": true,
-      "count": 458
+      "count": 388
     },
     "arxiv-ai": {
       "ok": true,
-      "count": 474
+      "count": 406
     },
     "metr": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "uk-aisi": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "nist": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 8
+      "count": 7
     }
   }
 }
