@@ -1,7 +1,152 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "threshold": 0.58,
   "candidates": [
+    {
+      "id": "cdb713280ca99257",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "score": 0.645,
+      "parts": {
+        "authority": 0.5,
+        "corroboration": 0.4,
+        "impact": 1,
+        "engagement": 1
+      },
+      "categories": [
+        "newsletter",
+        "community"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "source": "Simon Willison",
+          "category": "newsletter",
+          "published": "2026-12-11T22:30:41+00:00",
+          "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notabl"
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News",
+          "category": "community",
+          "published": "2026-12-11T18:57:48Z",
+          "summary": "",
+          "engagement": {
+            "points": 1223,
+            "comments": 690
+          }
+        }
+      ]
+    },
+    {
+      "id": "a0beaac744c1327e",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI",
+          "category": "lab",
+          "published": "Fri, 11 Dec 2026 19:00:00 GMT",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        }
+      ]
+    },
+    {
+      "id": "e9e709dd7903baff",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "category": "lab",
+          "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+        }
+      ]
+    },
+    {
+      "id": "c7563030068af6f9",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "score": 0.62,
+      "parts": {
+        "authority": 0.9,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "policy"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+          "source": "US Federal Register",
+          "category": "policy",
+          "published": "2026-12-11",
+          "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PE",
+          "docType": "Rule"
+        }
+      ]
+    },
+    {
+      "id": "f822423402d74c50",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "score": 0.62,
+      "parts": {
+        "authority": 0.9,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "policy"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Reducing Federal Burden for Head Start Programs",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+          "source": "US Federal Register",
+          "category": "policy",
+          "published": "2026-12-11",
+          "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of servic",
+          "docType": "Rule"
+        }
+      ]
+    },
     {
       "id": "f21ee4ef23ad2b69",
       "title": "Reconstructing molecular structures with AI",
@@ -25,33 +170,6 @@
           "category": "lab",
           "published": "Thu, 10 Dec 2026 08:00:00 GMT",
           "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-        }
-      ]
-    },
-    {
-      "id": "37b5cb627872789d",
-      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-      "score": 0.62,
-      "parts": {
-        "authority": 0.9,
-        "corroboration": 0,
-        "impact": 1,
-        "engagement": 0
-      },
-      "categories": [
-        "policy"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-          "source": "US Federal Register",
-          "category": "policy",
-          "published": "2026-12-09",
-          "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a ",
-          "docType": "Rule"
         }
       ]
     }

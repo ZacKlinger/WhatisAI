@@ -1002,5 +1002,32 @@
     "State AI laws": 1,
     "__items": 714,
     "__observed": true
+  },
+  "2026-12-12": {
+    "Model releases": 17,
+    "Data centers and energy": 3,
+    "Multimodal and video": 74,
+    "Agents": 119,
+    "Evaluations": 123,
+    "Robotics": 40,
+    "Alignment": 32,
+    "Hallucination": 12,
+    "Coding assistants": 14,
+    "Chips and compute": 13,
+    "Interpretability": 19,
+    "Productivity": 2,
+    "Open-weight models": 18,
+    "Copyright and data": 9,
+    "AI for science": 19,
+    "Jobs and labor": 10,
+    "China and AI": 6,
+    "Security and jailbreaks": 11,
+    "US AI policy": 25,
+    "Reasoning models": 2,
+    "Scaling": 1,
+    "Dangerous capabilities": 3,
+    "International governance": 1,
+    "__items": 681,
+    "__observed": true
   }
 }
