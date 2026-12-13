@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sources": {
     "anthropic-news": {
       "ok": true,
@@ -35,11 +35,11 @@
     },
     "arxiv-cl": {
       "ok": true,
-      "count": 155
+      "count": 0
     },
     "arxiv-lg": {
       "ok": true,
-      "count": 363
+      "count": 0
     },
     "arxiv-ai": {
       "ok": true,
@@ -54,8 +54,8 @@
       "count": 0
     },
     "import-ai": {
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 20
     },
     "simonw": {
       "ok": true,
@@ -79,7 +79,7 @@
     },
     "nber": {
       "ok": false,
-      "error": "This operation was aborted"
+      "error": "fetch failed"
     },
     "stanford-del": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 8
+      "count": 1
     }
   }
 }

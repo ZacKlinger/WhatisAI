@@ -1029,5 +1029,14 @@
     "International governance": 1,
     "__items": 681,
     "__observed": true
+  },
+  "2026-12-13": {
+    "Data centers and energy": 2,
+    "Agents": 1,
+    "Dangerous capabilities": 1,
+    "Model releases": 2,
+    "Evaluations": 1,
+    "__items": 13,
+    "__observed": true
   }
 }
