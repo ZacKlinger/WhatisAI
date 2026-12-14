@@ -1,0 +1,486 @@
+[
+  {
+    "id": "cdb713280ca99257",
+    "title": "GPT-6.3 Astra",
+    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "score": 0.645,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0.4,
+      "impact": 1,
+      "engagement": 1
+    },
+    "categories": [
+      "newsletter",
+      "community"
+    ],
+    "format": "article",
+    "sources": [
+      "Simon Willison",
+      "Hacker News"
+    ]
+  },
+  {
+    "id": "a0beaac744c1327e",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "score": 0.62,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "e9e709dd7903baff",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "score": 0.62,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "c7563030068af6f9",
+    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+    "score": 0.62,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "f822423402d74c50",
+    "title": "Reducing Federal Burden for Head Start Programs",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+    "score": 0.62,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "477279be9c07cac0",
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "url": "https://huggingface.co/papers/2612.15466",
+    "score": 0.446,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.04
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "a42d0d030d92fcd5",
+    "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+    "score": 0.44,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "e27eff62f8caa8b8",
+    "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+    "score": 0.44,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "464f1ea90d4a19f0",
+    "title": "Commission launches challenge on AI-powered cybersecurity",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+    "score": 0.44,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "European Commission (Digital Strategy)"
+    ]
+  },
+  {
+    "id": "ae819e39d3f5f3a2",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "newsletter"
+    ],
+    "format": "article",
+    "sources": [
+      "Simon Willison"
+    ]
+  },
+  {
+    "id": "646aecf298c59bc7",
+    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "podcast",
+    "sources": [
+      "Latent Space"
+    ]
+  },
+  {
+    "id": "9d66665f419c7889",
+    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "newsletter"
+    ],
+    "format": "article",
+    "sources": [
+      "Simon Willison"
+    ]
+  },
+  {
+    "id": "d455134b350e856b",
+    "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "podcast",
+    "sources": [
+      "Latent Space"
+    ]
+  },
+  {
+    "id": "8176e92ea46f9b60",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "score": 0.422,
+    "parts": {
+      "authority": 0.35,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.5
+    },
+    "categories": [
+      "community"
+    ],
+    "format": "article",
+    "sources": [
+      "Hacker News"
+    ]
+  },
+  {
+    "id": "23d9176a6c43fdde",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "score": 0.417,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 1
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "7b9c5c8b7e8080b7",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "url": "https://huggingface.co/papers/2612.17181",
+    "score": 0.417,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 1
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "b981da76d36a5bc0",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "score": 0.407,
+    "parts": {
+      "authority": 0.45,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "article",
+    "sources": [
+      "The Verge"
+    ]
+  },
+  {
+    "id": "34019ad7991090f0",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "score": 0.37,
+    "parts": {
+      "authority": 0.95,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "thumbnail": {
+      "url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "credit": "Google DeepMind",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "sources": [
+      "Google DeepMind"
+    ]
+  },
+  {
+    "id": "1715c39d246f16cf",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "url": "https://huggingface.co/papers/2612.16918",
+    "score": 0.361,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.44
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "6049d945e9c9f00d",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.15230",
+    "score": 0.359,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.41
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "d672259a1c1dd302",
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "url": "https://huggingface.co/papers/2612.16851",
+    "score": 0.354,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.36
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "ed8630632a4c7714",
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://huggingface.co/papers/2612.16984",
+    "score": 0.354,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.36
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "f057d4f17b522476",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "url": "https://huggingface.co/papers/2612.17335",
+    "score": 0.351,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.34
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "13059ad95884f5ff",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "url": "https://huggingface.co/papers/2612.17336",
+    "score": 0.348,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.3
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "7d8aa1efed546935",
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "url": "https://huggingface.co/papers/2612.16694",
+    "score": 0.346,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.29
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  }
+]

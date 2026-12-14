@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sources": {
     "anthropic-news": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "arxiv-ai": {
       "ok": true,
-      "count": 403
+      "count": 0
     },
     "metr": {
       "ok": true,
@@ -54,8 +54,8 @@
       "count": 0
     },
     "import-ai": {
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "error": "HTTP 403"
     },
     "simonw": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 1
+      "count": 4
     }
   }
 }

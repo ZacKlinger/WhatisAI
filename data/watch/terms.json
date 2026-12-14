@@ -1038,5 +1038,11 @@
     "Evaluations": 1,
     "__items": 13,
     "__observed": true
+  },
+  "2026-12-14": {
+    "Agents": 2,
+    "Model releases": 1,
+    "__items": 7,
+    "__observed": true
   }
 }
