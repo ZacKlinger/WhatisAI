@@ -1,0 +1,478 @@
+[
+  {
+    "id": "4ce22417a00c2352",
+    "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+    "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+    "score": 0.545,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0.4,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "podcast",
+    "sources": [
+      "The Verge",
+      "Latent Space"
+    ]
+  },
+  {
+    "id": "ba69678fc758ae86",
+    "title": "Evidence from scaling agents at Anthropic",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "score": 0.475,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "Anthropic Research"
+    ]
+  },
+  {
+    "id": "6b47347d51fbf3ad",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "score": 0.475,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "e7d1442e165695bf",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "score": 0.475,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "a1bca4abedb461ea",
+    "title": "Flux Learns to Write",
+    "url": "https://huggingface.co/papers/2612.06439",
+    "score": 0.453,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.1
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "37926a0fade0d5b6",
+    "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+    "url": "https://huggingface.co/papers/2612.16782",
+    "score": 0.445,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.03
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "ca3e91348e02204d",
+    "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+    "url": "https://huggingface.co/papers/2612.19103",
+    "score": 0.443,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "a42d0d030d92fcd5",
+    "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+    "score": 0.44,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "e27eff62f8caa8b8",
+    "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+    "score": 0.44,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "6d941193a2c2b48b",
+    "title": "sqlite-utils 4.4",
+    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "newsletter"
+    ],
+    "format": "article",
+    "sources": [
+      "Simon Willison"
+    ]
+  },
+  {
+    "id": "ae819e39d3f5f3a2",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "newsletter"
+    ],
+    "format": "article",
+    "sources": [
+      "Simon Willison"
+    ]
+  },
+  {
+    "id": "646aecf298c59bc7",
+    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "podcast",
+    "sources": [
+      "Latent Space"
+    ]
+  },
+  {
+    "id": "f33ffe932448be76",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "url": "https://huggingface.co/papers/2612.18501",
+    "score": 0.417,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 1
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "6766033d8d609575",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "score": 0.407,
+    "parts": {
+      "authority": 0.45,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "article",
+    "sources": [
+      "The Verge"
+    ]
+  },
+  {
+    "id": "596894ac2d3e333e",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "250fe17bbcbb989e",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "763f7b94f11864e5",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "b14c2b6f4293d599",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "9c6dcac455d4dd97",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "score": 0.387,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "ffaa51659696a7c8",
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "url": "https://huggingface.co/papers/2612.19433",
+    "score": 0.355,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.38
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "0eca7a59cd0b38e6",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "url": "https://huggingface.co/papers/2612.20313",
+    "score": 0.354,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.36
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "25b638e1104c11b5",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "url": "https://huggingface.co/papers/2612.21728",
+    "score": 0.352,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.35
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "44db7314dfde3788",
+    "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+    "url": "https://huggingface.co/papers/2612.20551",
+    "score": 0.344,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.26
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "b9456b2e0643cb41",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "score": 0.334,
+    "parts": {
+      "authority": 0.35,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.87
+    },
+    "categories": [
+      "community"
+    ],
+    "format": "article",
+    "sources": [
+      "Hacker News"
+    ]
+  },
+  {
+    "id": "779764944d10c629",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "url": "https://huggingface.co/papers/2612.17324",
+    "score": 0.331,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.14
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  }
+]

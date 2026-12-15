@@ -1044,5 +1044,24 @@
     "Model releases": 1,
     "__items": 7,
     "__observed": true
+  },
+  "2026-12-15": {
+    "Agents": 25,
+    "Multimodal and video": 9,
+    "Robotics": 11,
+    "AI safety": 1,
+    "Alignment": 5,
+    "Model releases": 7,
+    "Evaluations": 11,
+    "Chips and compute": 7,
+    "Scaling": 2,
+    "Coding assistants": 4,
+    "Copyright and data": 2,
+    "Security and jailbreaks": 2,
+    "Hallucination": 1,
+    "US AI policy": 2,
+    "China and AI": 1,
+    "__items": 83,
+    "__observed": true
   }
 }
