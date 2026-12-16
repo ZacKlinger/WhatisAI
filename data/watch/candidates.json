@@ -1,5 +1,107 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "threshold": 0.58,
-  "candidates": []
+  "candidates": [
+    {
+      "id": "c082269cff0e940c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "score": 0.702,
+      "parts": {
+        "authority": 0.95,
+        "corroboration": 0.4,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "source": "Google DeepMind",
+          "category": "lab",
+          "published": "Tue, 15 Dec 2026 17:53:30 +0000",
+          "summary": ""
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "source": "Google AI",
+          "category": "lab",
+          "published": "Tue, 15 Dec 2026 17:30:00 +0000",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+          "thumbnail": {
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+            "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+            "credit": "Google DeepMind Science team",
+            "alt": "",
+            "provenance": "feed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4bea77cb7ad81175",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Anthropic Economic Index data release: December 2026",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "source": "Anthropic Research",
+          "category": "lab",
+          "published": "",
+          "summary": ""
+        },
+        {
+          "title": "Anthropic Economic Index report: Undercurrents",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source": "Anthropic Research",
+          "category": "lab",
+          "published": "",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "4474ad40f1555cd4",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI",
+          "category": "lab",
+          "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        }
+      ]
+    }
+  ]
 }

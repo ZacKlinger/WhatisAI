@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "windowDays": 7,
   "baselineDays": 28,
-  "daysOfHistory": 48,
-  "recentObservedDays": 6,
-  "baselineObservedDays": 26,
+  "daysOfHistory": 49,
+  "recentObservedDays": 7,
+  "baselineObservedDays": 25,
   "comparisonReady": false,
-  "itemsLastWeek": 2319,
+  "itemsLastWeek": 2394,
   "rising": [],
   "volume": [
     {
@@ -14,12 +14,11 @@
       "modules": [
         "agents-and-tools"
       ],
-      "recent": 433,
-      "base": 2933,
-      "share": 0.18671841310909876,
+      "recent": 448,
+      "base": 2802,
+      "share": 0.1871345029239766,
       "lift": null,
       "series": [
-        159,
         136,
         141,
         1,
@@ -46,7 +45,8 @@
         119,
         1,
         2,
-        25
+        25,
+        15
       ]
     },
     {
@@ -55,12 +55,11 @@
         "benchmarks",
         "evaluation-science"
       ],
-      "recent": 352,
-      "base": 2615,
-      "share": 0.15178956446744285,
+      "recent": 359,
+      "base": 2499,
+      "share": 0.14995822890559732,
       "lift": null,
       "series": [
-        140,
         103,
         129,
         2,
@@ -87,7 +86,8 @@
         123,
         1,
         0,
-        11
+        11,
+        7
       ]
     },
     {
@@ -95,12 +95,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 276,
-      "base": 1856,
-      "share": 0.11901681759379043,
+      "recent": 283,
+      "base": 1758,
+      "share": 0.11821219715956557,
       "lift": null,
       "series": [
-        84,
         75,
         93,
         1,
@@ -127,7 +126,8 @@
         74,
         0,
         0,
-        9
+        9,
+        7
       ]
     },
     {
@@ -135,12 +135,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 129,
-      "base": 687,
-      "share": 0.055627425614489,
+      "recent": 136,
+      "base": 660,
+      "share": 0.05680868838763575,
       "lift": null,
       "series": [
-        35,
         21,
         32,
         1,
@@ -167,7 +166,8 @@
         40,
         0,
         0,
-        11
+        11,
+        7
       ]
     },
     {
@@ -176,12 +176,11 @@
         "alignment-problem",
         "deception-and-scheming"
       ],
-      "recent": 93,
-      "base": 561,
-      "share": 0.040103492884864166,
+      "recent": 94,
+      "base": 530,
+      "share": 0.03926482873851295,
       "lift": null,
       "series": [
-        38,
         22,
         19,
         1,
@@ -208,7 +207,8 @@
         32,
         0,
         0,
-        5
+        5,
+        1
       ]
     },
     {
@@ -217,12 +217,11 @@
         "compute",
         "ai-supply-chain"
       ],
-      "recent": 81,
-      "base": 386,
-      "share": 0.03492884864165589,
+      "recent": 83,
+      "base": 371,
+      "share": 0.03467000835421888,
       "lift": null,
       "series": [
-        32,
         19,
         15,
         1,
@@ -249,7 +248,8 @@
         13,
         0,
         0,
-        7
+        7,
+        2
       ]
     },
     {
@@ -257,12 +257,11 @@
       "modules": [
         "measuring-progress"
       ],
-      "recent": 78,
-      "base": 561,
-      "share": 0.03363518758085381,
+      "recent": 82,
+      "base": 526,
+      "share": 0.034252297410192145,
       "lift": null,
       "series": [
-        34,
         28,
         21,
         2,
@@ -289,7 +288,8 @@
         19,
         0,
         0,
-        0
+        0,
+        4
       ]
     },
     {
@@ -297,12 +297,11 @@
       "modules": [
         "ai-supply-chain"
       ],
-      "recent": 71,
-      "base": 528,
-      "share": 0.030616645105648987,
+      "recent": 73,
+      "base": 496,
+      "share": 0.030492898913951544,
       "lift": null,
       "series": [
-        21,
         15,
         18,
         0,
@@ -329,7 +328,8 @@
         18,
         0,
         0,
-        0
+        0,
+        2
       ]
     },
     {
@@ -338,11 +338,10 @@
         "us-ai-policy"
       ],
       "recent": 60,
-      "base": 398,
-      "share": 0.0258732212160414,
+      "base": 380,
+      "share": 0.02506265664160401,
       "lift": null,
       "series": [
-        14,
         17,
         21,
         0,
@@ -369,7 +368,8 @@
         25,
         0,
         0,
-        2
+        2,
+        0
       ]
     },
     {
@@ -377,12 +377,11 @@
       "modules": [
         "system-cards"
       ],
-      "recent": 54,
-      "base": 352,
-      "share": 0.02328589909443726,
+      "recent": 60,
+      "base": 330,
+      "share": 0.02506265664160401,
       "lift": null,
       "series": [
-        18,
         20,
         13,
         2,
@@ -409,7 +408,8 @@
         17,
         2,
         1,
-        7
+        7,
+        6
       ]
     },
     {
@@ -418,12 +418,11 @@
         "agents-and-tools",
         "evidence-on-work"
       ],
-      "recent": 51,
-      "base": 390,
-      "share": 0.02199223803363519,
+      "recent": 57,
+      "base": 374,
+      "share": 0.023809523809523808,
       "lift": null,
       "series": [
-        26,
         21,
         12,
         1,
@@ -450,7 +449,8 @@
         14,
         0,
         0,
-        4
+        4,
+        6
       ]
     },
     {
@@ -459,11 +459,10 @@
         "dangerous-capabilities"
       ],
       "recent": 49,
-      "base": 325,
-      "share": 0.02112979732643381,
+      "base": 315,
+      "share": 0.02046783625730994,
       "lift": null,
       "series": [
-        12,
         14,
         13,
         1,
@@ -490,7 +489,8 @@
         11,
         0,
         0,
-        2
+        2,
+        0
       ]
     },
     {
@@ -500,11 +500,10 @@
         "sparse-autoencoders"
       ],
       "recent": 47,
-      "base": 410,
-      "share": 0.02026735661923243,
+      "base": 382,
+      "share": 0.019632414369256473,
       "lift": null,
       "series": [
-        15,
         15,
         18,
         0,
@@ -531,6 +530,7 @@
         19,
         0,
         0,
+        0,
         0
       ]
     },
@@ -541,11 +541,10 @@
         "benchmarks"
       ],
       "recent": 36,
-      "base": 161,
-      "share": 0.015523932729624839,
+      "base": 153,
+      "share": 0.015037593984962405,
       "lift": null,
       "series": [
-        7,
         4,
         8,
         0,
@@ -572,7 +571,8 @@
         12,
         0,
         0,
-        1
+        1,
+        0
       ]
     }
   ],
@@ -593,7 +593,7 @@
       "id": "openai",
       "name": "OpenAI",
       "ok": true,
-      "count": 1466
+      "count": 1470
     },
     {
       "id": "deepmind",
@@ -617,7 +617,7 @@
       "id": "hf-blog",
       "name": "Hugging Face",
       "ok": true,
-      "count": 937
+      "count": 939
     },
     {
       "id": "hf-papers",
@@ -743,7 +743,7 @@
       "id": "hn",
       "name": "Hacker News",
       "ok": true,
-      "count": 7
+      "count": 6
     }
   ]
 }

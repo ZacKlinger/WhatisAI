@@ -120110,5 +120110,305 @@
   "2d99a31436496cdd": {
     "first": "2026-12-15",
     "source": "hn"
+  },
+  "12a1b36de72cf296": {
+    "first": "2026-12-16",
+    "source": "anthropic-news"
+  },
+  "497001d711c5f3d4": {
+    "first": "2026-12-16",
+    "source": "anthropic-news"
+  },
+  "4bea77cb7ad81175": {
+    "first": "2026-12-16",
+    "source": "anthropic-research"
+  },
+  "a7c55c69828282dc": {
+    "first": "2026-12-16",
+    "source": "anthropic-research"
+  },
+  "3234257a61f6ade9": {
+    "first": "2026-12-16",
+    "source": "openai"
+  },
+  "4474ad40f1555cd4": {
+    "first": "2026-12-16",
+    "source": "openai"
+  },
+  "6276ecf02783ca15": {
+    "first": "2026-12-16",
+    "source": "openai"
+  },
+  "b998739adf02806a": {
+    "first": "2026-12-16",
+    "source": "openai"
+  },
+  "c89a305ded372f40": {
+    "first": "2026-12-16",
+    "source": "deepmind"
+  },
+  "c082269cff0e940c": {
+    "first": "2026-12-16",
+    "source": "deepmind"
+  },
+  "ff2380d1c0771a9f": {
+    "first": "2026-12-16",
+    "source": "deepmind"
+  },
+  "cfa097ca476c4874": {
+    "first": "2026-12-16",
+    "source": "google-ai"
+  },
+  "4655025a19186470": {
+    "first": "2026-12-16",
+    "source": "google-ai"
+  },
+  "a4534d543522bc17": {
+    "first": "2026-12-16",
+    "source": "google-ai"
+  },
+  "77ed80f7ef22c572": {
+    "first": "2026-12-16",
+    "source": "google-ai"
+  },
+  "0eed3d618a97cbf6": {
+    "first": "2026-12-16",
+    "source": "hf-blog"
+  },
+  "ba2aeecae33d96a7": {
+    "first": "2026-12-16",
+    "source": "hf-blog"
+  },
+  "7b1a45eb0a6a905c": {
+    "first": "2026-12-16",
+    "source": "hf-blog"
+  },
+  "1c1029e3ac6adc66": {
+    "first": "2026-12-16",
+    "source": "hf-blog"
+  },
+  "a914997cff1f97cb": {
+    "first": "2026-12-16",
+    "source": "hf-blog"
+  },
+  "7f286e52ee59d92c": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "8fe77cc20e5db79a": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "cfa5f4c852166e18": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "4008a31373304bcf": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "652e300431485d87": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "563e408d1afba1e4": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "4383f3395edd2c04": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "f3b4e4ab96ee90a1": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "c21225034e705d3e": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "80b37d1f6218c5b9": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "67fe6c2cea92c0cc": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "a70a12356275f2c2": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "e594a6def97a590f": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "094406536e38ad5d": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "adafc1e55abd754b": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "712ff14c69383db5": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "40902ebb25827f12": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "3f4189803277a6c1": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "47770d296d7778ec": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "ceb940a79422fffd": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "caf9639ea49af0cd": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "86c4aee86b7ce1cb": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "6fdabe1388fa073b": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "7a7925849a25fc00": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "04de41762b3c5f04": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "6d67acea2336961f": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "d7aa62aef69c0d7a": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "f3517b3c8be6b36c": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "c921494b5b176033": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "55d92d8e1a0a260b": {
+    "first": "2026-12-16",
+    "source": "hf-papers"
+  },
+  "003613e8777db9b7": {
+    "first": "2026-12-16",
+    "source": "simonw"
+  },
+  "b69a3a9d6ad24e4c": {
+    "first": "2026-12-16",
+    "source": "simonw"
+  },
+  "9c20c375d21def37": {
+    "first": "2026-12-16",
+    "source": "simonw"
+  },
+  "439485f14ad65dee": {
+    "first": "2026-12-16",
+    "source": "simonw"
+  },
+  "16a126c61ac6af0d": {
+    "first": "2026-12-16",
+    "source": "simonw"
+  },
+  "1c3a3fed495f9b11": {
+    "first": "2026-12-16",
+    "source": "fedreg"
+  },
+  "4be2f6ec4246bc84": {
+    "first": "2026-12-16",
+    "source": "techreview"
+  },
+  "940236a6ee9b6f58": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "4c8e7aa07bec6362": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "4afa42db7b1f7a2c": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "3765540da7d1ce82": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "797e8d8a06621d09": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "a06404bd8c7539b4": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "dd7b1108263f7069": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "ee0c297df332f2fd": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "650a8d19d1a514a3": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "f75bb34ebc0ef46f": {
+    "first": "2026-12-16",
+    "source": "verge-ai"
+  },
+  "cb71c3dff5b88970": {
+    "first": "2026-12-16",
+    "source": "wired-ai"
+  },
+  "ec5a269379cc7852": {
+    "first": "2026-12-16",
+    "source": "latent-space"
+  },
+  "ee80c8b267d0d138": {
+    "first": "2026-12-16",
+    "source": "hn"
+  },
+  "79155542d04e6473": {
+    "first": "2026-12-16",
+    "source": "hn"
+  },
+  "c469347ed2343b2a": {
+    "first": "2026-12-16",
+    "source": "hn"
+  },
+  "44f12bb84cfa625f": {
+    "first": "2026-12-16",
+    "source": "hn"
+  },
+  "467051d5f6b263c4": {
+    "first": "2026-12-16",
+    "source": "hn"
+  },
+  "8d286c5d2a39445b": {
+    "first": "2026-12-16",
+    "source": "hn"
   }
 }

@@ -1063,5 +1063,25 @@
     "China and AI": 1,
     "__items": 83,
     "__observed": true
+  },
+  "2026-12-16": {
+    "Alignment": 1,
+    "Model releases": 6,
+    "Agents": 15,
+    "AI for science": 4,
+    "Chips and compute": 2,
+    "Robotics": 7,
+    "Multimodal and video": 7,
+    "Coding assistants": 6,
+    "Evaluations": 7,
+    "Open-weight models": 2,
+    "Scaling": 1,
+    "Reasoning models": 1,
+    "State AI laws": 2,
+    "Jobs and labor": 1,
+    "Copyright and data": 1,
+    "AI safety": 1,
+    "__items": 75,
+    "__observed": true
   }
 }
