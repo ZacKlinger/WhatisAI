@@ -1139,5 +1139,922 @@
     "weight": 0.35,
     "format": "article",
     "trendOnly": false
+  },
+  {
+    "title": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "published": "",
+    "summary": "",
+    "id": "03613f4deef3f163",
+    "source": "anthropic-news",
+    "sourceName": "Anthropic",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "id": "bab42aca1526c7eb",
+    "source": "openai",
+    "sourceName": "OpenAI",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "id": "4c652b4198480763",
+    "source": "openai",
+    "sourceName": "OpenAI",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "published": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "summary": "",
+    "id": "1b0d3f6ab7d7354b",
+    "source": "deepmind",
+    "sourceName": "Google DeepMind",
+    "category": "lab",
+    "weight": 0.95,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "published": "Wed, 16 Dec 2026 16:00:35 +0000",
+    "summary": "",
+    "id": "486cd75f8f63632e",
+    "source": "deepmind",
+    "sourceName": "Google DeepMind",
+    "category": "lab",
+    "weight": 0.95,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "credit": "Raluca Ada Popa",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Wed, 16 Dec 2026 16:00:00 +0000",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "id": "49d14c1f92e54aec",
+    "source": "google-ai",
+    "sourceName": "Google AI",
+    "category": "lab",
+    "weight": 0.8,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "published": "Wed, 16 Dec 2026 12:20:44 GMT",
+    "summary": "",
+    "id": "19e31c1d63ba9b9d",
+    "source": "hf-blog",
+    "sourceName": "Hugging Face",
+    "category": "lab",
+    "weight": 0.6,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "summary": "",
+    "id": "f258e33b5eb5e3ad",
+    "source": "hf-blog",
+    "sourceName": "Hugging Face",
+    "category": "lab",
+    "weight": 0.6,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "url": "https://huggingface.co/papers/2612.22969",
+    "published": "2026-09-29T20:00:00.000Z",
+    "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters rei",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "20b771f3bc47f180",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "url": "https://huggingface.co/papers/2612.25075",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pr",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "40021c67cbf110ed",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+    "url": "https://huggingface.co/papers/2612.12715",
+    "published": "2026-12-07T19:00:00.000Z",
+    "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously improving such planners remains challenging: existing approaches rely on either costly simulation environments that suffer from sim-to-real gaps or fixed annotated video datasets that cannot adapt to a planner's evolving weaknesses. We propose STAMP, a two-stage proposer-planner co-evolution framework that adaptively synthesizes training tasks to address these limitations. In Stage",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "b6b5174e1d679a2e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+    "url": "https://huggingface.co/papers/2612.25078",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX bench",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "54f01e3444330186",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+    "url": "https://huggingface.co/papers/2612.12963",
+    "published": "2026-12-07T19:00:00.000Z",
+    "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track 3D objects by combining 2D tracking methods with single-frame 3D detection, independently estimating geometry in each frame fails to exploit information accumulated across observations. We introduce WildTrack3D, a model for promptable in-the-wild 3D object tracking that maintains both object identity and geometric information over time. WildTrack3D combines a promptable video t",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "20e8809cb721b16c",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Fish Audio Automatic Turn Detection Technical Report",
+    "url": "https://huggingface.co/papers/2612.21921",
+    "published": "2026-12-13T19:00:00.000Z",
+    "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable speculative reply drafting after semantically complete utterances and waits through brief mid-sentence pauses. During assistant playback, it separates backchannels such as \"mm-hmm\" from true barge-ins while ",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "aa36870ab79f971f",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+    "url": "https://huggingface.co/papers/2612.20089",
+    "published": "2026-12-11T19:00:00.000Z",
+    "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when late",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "ac2e9c828f3ae86f",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+    "url": "https://huggingface.co/papers/2612.18018",
+    "published": "2026-12-10T19:00:00.000Z",
+    "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model. We present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By an",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "5b5f86a54dd5e98a",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+    "url": "https://huggingface.co/papers/2612.20218",
+    "published": "2026-12-11T19:00:00.000Z",
+    "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They report one pooled accuracy per model, and guard against guessing with balanced answers, human references and text-only controls. By that measure the strongest models look close to solving the task. We show that a pooled score hides a failure those guards do not catch. These benchmarks ask where an object will be after a stated camera turn, and that turn alone rules out some answe",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "cecdc4e66b11eaec",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+    "url": "https://huggingface.co/papers/2612.24482",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features. While often effective, this design inherits assumptions from classical segmentation pipelines, namely that the extracted features are already well-suited to the downstream task. In this work, we show that this is not always the case across diverse Earth observation semantic segmentation tasks. We therefore revisit the downstream ada",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "ae64b553382ed3d4",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "url": "https://huggingface.co/papers/2612.15111",
+    "published": "2026-12-08T19:00:00.000Z",
+    "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamics and OpenPLX, it separates reusable physical models and robot assets from scene composition, task definitions, and learning workflows. The framework supports articulated machines interacting with obj",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "0e514436ddc38bcd",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "url": "https://huggingface.co/papers/2612.24280",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system g",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "4e4a32609a5a4319",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "url": "https://huggingface.co/papers/2612.24625",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value. We show that this assumption breaks whenever the evidence only partially orders the versions (a fact recorded late, an unverified report, an undated statement) or when a fact depends on another that has since ",
+    "engagement": {
+      "upvotes": 7
+    },
+    "id": "39dac41d03fa5425",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+    "url": "https://huggingface.co/papers/2612.24502",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental strea",
+    "engagement": {
+      "upvotes": 10
+    },
+    "id": "1cf53a62aab5e7e4",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+    "url": "https://huggingface.co/papers/2612.24271",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment.",
+    "engagement": {
+      "upvotes": 7
+    },
+    "id": "091414cd58225f16",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "url": "https://huggingface.co/papers/2612.07945",
+    "published": "2026-12-03T19:00:00.000Z",
+    "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, ",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "f79719391e68ad4b",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Finding scientific opportunities for artificial intelligence",
+    "url": "https://huggingface.co/papers/2612.23625",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported ",
+    "engagement": {
+      "upvotes": 19
+    },
+    "id": "de9ed562e8857a80",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+    "url": "https://huggingface.co/papers/2612.24195",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "126844352771060f",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+    "url": "https://huggingface.co/papers/2612.24370",
+    "published": "2026-12-13T19:00:00.000Z",
+    "summary": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within ",
+    "engagement": {
+      "upvotes": 7
+    },
+    "id": "8ec179df3d158a75",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+    "url": "https://huggingface.co/papers/2612.12933",
+    "published": "2026-12-07T19:00:00.000Z",
+    "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows across heads, and rescales each head's output projection to match the initial variance of uniform a",
+    "engagement": {
+      "upvotes": 7
+    },
+    "id": "3900540bc39a0227",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+    "url": "https://huggingface.co/papers/2612.24780",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "22f28762f8f92193",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "url": "https://huggingface.co/papers/2612.24932",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no ev",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "5a921f141edbb708",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+    "url": "https://huggingface.co/papers/2612.24999",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and exis",
+    "engagement": {
+      "upvotes": 13
+    },
+    "id": "cc28a62b65c28dc6",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+    "url": "https://huggingface.co/papers/2612.21700",
+    "published": "2026-12-13T19:00:00.000Z",
+    "summary": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect dispersed knowledge. Generating such reports presents two challenges: organizing this dispersed knowledge and recovering fine-grained visual evidence, such as boardwork and example explanations. To address these challenges, we introduce Educational Video Agent (EVA), a multimodal deep research framework with two complementary agents. The Memorizer dynamically synthesizes concepts, derivat",
+    "engagement": {
+      "upvotes": 8
+    },
+    "id": "d9faa085cd22ad71",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "datasette 1.0a49",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "published": "2026-12-16T05:30:37+00:00",
+    "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a ",
+    "id": "ab07df395bcbf72d",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+    "published": "2026-12-16",
+    "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+    "docType": "Notice",
+    "agencies": [
+      "Civil Rights Commission"
+    ],
+    "id": "2de4bd92838de3b4",
+    "source": "fedreg",
+    "sourceName": "US Federal Register",
+    "category": "policy",
+    "weight": 0.9,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity? -- by Karen J. Ye, Anya Samek, Keith Yoder, Jean Decety, Ali Hortaçsu, John A. List",
+    "url": "https://www.nber.org/papers/w36113#fromrss",
+    "published": "",
+    "summary": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity wa",
+    "id": "80f79474e4730756",
+    "source": "nber",
+    "sourceName": "NBER Working Papers",
+    "category": "economy",
+    "weight": 0.75,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubinsky",
+    "url": "https://www.nber.org/papers/w36129#fromrss",
+    "published": "",
+    "summary": "Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying t",
+    "id": "ae750514ff668385",
+    "source": "nber",
+    "sourceName": "NBER Working Papers",
+    "category": "economy",
+    "weight": 0.75,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Working from Home: Heterogeneous Gains and the Role of Managers -- by Alessandra Fenizia, Tom Kirchmaier",
+    "url": "https://www.nber.org/papers/w36132#fromrss",
+    "published": "",
+    "summary": "Evidence on how working from home (WFH) affects productivity is strikingly mixed. Using administrative data from a setting where workers rotate exogenously between home and office and an algorithm assigns tasks, we estimate the average and distributional effects of WFH. WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions. The average masks substantial heterogeneity: 29% of workers are less productive when assigned to WFH. When supervisors match tasks to work locations, productivity gains increase from 8% to 18%. Who works from ",
+    "id": "b22d5c7eefc37b81",
+    "source": "nber",
+    "sourceName": "NBER Working Papers",
+    "category": "economy",
+    "weight": 0.75,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo",
+    "url": "https://www.nber.org/papers/w36136#fromrss",
+    "published": "",
+    "summary": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1",
+    "id": "d7e8749e10e5e087",
+    "source": "nber",
+    "sourceName": "NBER Working Papers",
+    "category": "economy",
+    "weight": 0.75,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+    "url": "https://www.nber.org/papers/w36146#fromrss",
+    "published": "",
+    "summary": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 ",
+    "id": "bfc297dc4c2fb29d",
+    "source": "nber",
+    "sourceName": "NBER Working Papers",
+    "category": "economy",
+    "weight": 0.75,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "published": "Wed, 16 Dec 2026 14:00:00 +0000",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+    "id": "c2431685fe9b92cf",
+    "source": "techreview",
+    "sourceName": "MIT Technology Review",
+    "category": "media",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "published": "Wed, 16 Dec 2026 13:30:00 +0000",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+    "id": "e5d3209b734851b5",
+    "source": "techreview",
+    "sourceName": "MIT Technology Review",
+    "category": "media",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "published": "Wed, 16 Dec 2026 13:00:00 +0000",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+    "id": "466db88afb323358",
+    "source": "techreview",
+    "sourceName": "MIT Technology Review",
+    "category": "media",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "published": "2026-12-16T13:30:00-05:00",
+    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
+    "id": "ea7daf6e72e11bfe",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "published": "2026-12-16T13:20:59-05:00",
+    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+    "id": "2d5e1291902f1cd0",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "published": "2026-12-16T11:33:19-05:00",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
+    "id": "b58f395e0bf10354",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "published": "2026-12-16T10:45:27-05:00",
+    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
+    "id": "abd11cb3bd40f8e3",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "published": "2026-12-16T08:13:06-05:00",
+    "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+    "id": "c08d0e268cda34e0",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "published": "2026-12-16T08:00:00-05:00",
+    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+    "id": "3e457bc6400d79a1",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "published": "2026-12-16T07:00:00-05:00",
+    "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as [&#8230;]",
+    "id": "91d0dd82b0c343d6",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+    "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
+      "sourceUrl": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "credit": "Paresh Dave",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Wed, 16 Dec 2026 11:45:00 +0000",
+    "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+    "id": "07895c5580e4c666",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
+      "sourceUrl": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "credit": "Steven Levy",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Wed, 16 Dec 2026 11:00:00 +0000",
+    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+    "id": "466c26b8dc63a874",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "published": "Wed, 16 Dec 2026 05:10:37 GMT",
+    "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+    "id": "511354e88054fef8",
+    "source": "latent-space",
+    "sourceName": "Latent Space",
+    "category": "media",
+    "weight": 0.5,
+    "format": "podcast",
+    "trendOnly": false
+  },
+  {
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "discussion": "https://news.ycombinator.com/item?id=50921426",
+    "published": "2026-12-16T15:54:59Z",
+    "summary": "",
+    "engagement": {
+      "points": 422,
+      "comments": 170
+    },
+    "id": "418de61b1f0c3d67",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "discussion": "https://news.ycombinator.com/item?id=50921788",
+    "published": "2026-12-16T16:22:03Z",
+    "summary": "",
+    "engagement": {
+      "points": 306,
+      "comments": 219
+    },
+    "id": "bc9e82c2ed0c54f0",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "discussion": "https://news.ycombinator.com/item?id=50920909",
+    "published": "2026-12-16T15:19:06Z",
+    "summary": "",
+    "engagement": {
+      "points": 297,
+      "comments": 84
+    },
+    "id": "07fc61cf5d9f9304",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "discussion": "https://news.ycombinator.com/item?id=50921804",
+    "published": "2026-12-16T16:23:17Z",
+    "summary": "",
+    "engagement": {
+      "points": 193,
+      "comments": 80
+    },
+    "id": "a86a87e2bac1d83d",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "discussion": "https://news.ycombinator.com/item?id=50922254",
+    "published": "2026-12-16T16:53:55Z",
+    "summary": "",
+    "engagement": {
+      "points": 157,
+      "comments": 52
+    },
+    "id": "c0248bc467732a3f",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "discussion": "https://news.ycombinator.com/item?id=50921838",
+    "published": "2026-12-16T16:24:50Z",
+    "summary": "",
+    "engagement": {
+      "points": 144,
+      "comments": 144
+    },
+    "id": "85e46afb51ef57dd",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Toronto approves one-year data centre moratorium",
+    "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+    "discussion": "https://news.ycombinator.com/item?id=50923141",
+    "published": "2026-12-16T17:53:23Z",
+    "summary": "",
+    "engagement": {
+      "points": 72,
+      "comments": 59
+    },
+    "id": "a7aa3ea3e11aadd3",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "discussion": "https://news.ycombinator.com/item?id=50924467",
+    "published": "2026-12-16T19:15:05Z",
+    "summary": "",
+    "engagement": {
+      "points": 38,
+      "comments": 1
+    },
+    "id": "c2d84007833d23a2",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
   }
 ]

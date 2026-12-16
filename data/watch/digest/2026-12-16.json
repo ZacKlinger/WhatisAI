@@ -99,6 +99,26 @@
     ]
   },
   {
+    "id": "486cd75f8f63632e",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "score": 0.49,
+    "parts": {
+      "authority": 0.95,
+      "corroboration": 0.4,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "Google DeepMind",
+      "Google AI"
+    ]
+  },
+  {
     "id": "12a1b36de72cf296",
     "title": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -153,6 +173,25 @@
     "format": "article",
     "sources": [
       "OpenAI"
+    ]
+  },
+  {
+    "id": "03613f4deef3f163",
+    "title": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "score": 0.475,
+    "parts": {
+      "authority": 1,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "sources": [
+      "Anthropic"
     ]
   },
   {
@@ -251,6 +290,44 @@
     ]
   },
   {
+    "id": "40021c67cbf110ed",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "url": "https://huggingface.co/papers/2612.25075",
+    "score": 0.448,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.05
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "aa36870ab79f971f",
+    "title": "Fish Audio Automatic Turn Detection Technical Report",
+    "url": "https://huggingface.co/papers/2612.21921",
+    "score": 0.446,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.04
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
     "id": "37926a0fade0d5b6",
     "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
     "url": "https://huggingface.co/papers/2612.16782",
@@ -286,6 +363,44 @@
     "format": "article",
     "sources": [
       "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "2de4bd92838de3b4",
+    "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+    "score": 0.44,
+    "parts": {
+      "authority": 0.9,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "policy"
+    ],
+    "format": "article",
+    "sources": [
+      "US Federal Register"
+    ]
+  },
+  {
+    "id": "511354e88054fef8",
+    "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "score": 0.425,
+    "parts": {
+      "authority": 0.5,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "podcast",
+    "sources": [
+      "Latent Space"
     ]
   },
   {
@@ -346,9 +461,9 @@
     ]
   },
   {
-    "id": "6766033d8d609575",
-    "title": "Apple’s iOS 27.3 update expands Siri AI",
-    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "id": "abd11cb3bd40f8e3",
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
     "score": 0.407,
     "parts": {
       "authority": 0.45,
@@ -362,127 +477,6 @@
     "format": "article",
     "sources": [
       "The Verge"
-    ]
-  },
-  {
-    "id": "cfa097ca476c4874",
-    "title": "A more helpful creative agent in Google Flow",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "score": 0.405,
-    "parts": {
-      "authority": 0.8,
-      "corroboration": 0,
-      "impact": 0.5,
-      "engagement": 0
-    },
-    "categories": [
-      "lab"
-    ],
-    "format": "article",
-    "thumbnail": {
-      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "credit": "Anika Ahluwalia",
-      "alt": "",
-      "provenance": "feed"
-    },
-    "sources": [
-      "Google AI"
-    ]
-  },
-  {
-    "id": "3234257a61f6ade9",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "score": 0.387,
-    "parts": {
-      "authority": 1,
-      "corroboration": 0,
-      "impact": 0.15,
-      "engagement": 0
-    },
-    "categories": [
-      "lab"
-    ],
-    "format": "article",
-    "sources": [
-      "OpenAI"
-    ]
-  },
-  {
-    "id": "b998739adf02806a",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "score": 0.387,
-    "parts": {
-      "authority": 1,
-      "corroboration": 0,
-      "impact": 0.15,
-      "engagement": 0
-    },
-    "categories": [
-      "lab"
-    ],
-    "format": "article",
-    "sources": [
-      "OpenAI"
-    ]
-  },
-  {
-    "id": "596894ac2d3e333e",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "score": 0.387,
-    "parts": {
-      "authority": 1,
-      "corroboration": 0,
-      "impact": 0.15,
-      "engagement": 0
-    },
-    "categories": [
-      "lab"
-    ],
-    "format": "article",
-    "sources": [
-      "OpenAI"
-    ]
-  },
-  {
-    "id": "250fe17bbcbb989e",
-    "title": "Meet Skydive",
-    "url": "https://openai.com/index/meet-skydive",
-    "score": 0.387,
-    "parts": {
-      "authority": 1,
-      "corroboration": 0,
-      "impact": 0.15,
-      "engagement": 0
-    },
-    "categories": [
-      "lab"
-    ],
-    "format": "article",
-    "sources": [
-      "OpenAI"
-    ]
-  },
-  {
-    "id": "763f7b94f11864e5",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "url": "https://openai.com/index/preserving-human-understanding",
-    "score": 0.387,
-    "parts": {
-      "authority": 1,
-      "corroboration": 0,
-      "impact": 0.15,
-      "engagement": 0
-    },
-    "categories": [
-      "lab"
-    ],
-    "format": "article",
-    "sources": [
-      "OpenAI"
     ]
   }
 ]

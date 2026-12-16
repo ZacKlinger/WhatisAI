@@ -1424,6 +1424,306 @@
   "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": {
     "checkedAt": "2026-12-16"
   },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "credit": "Raluca Ada Popa",
+      "alt": "",
+      "provenance": "feed"
+    }
+  },
+  "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
+      "sourceUrl": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "credit": "Paresh Dave",
+      "alt": "",
+      "provenance": "feed"
+    }
+  },
+  "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
+      "sourceUrl": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "credit": "Steven Levy",
+      "alt": "",
+      "provenance": "feed"
+    }
+  },
+  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "credit": "Google DeepMind",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://www.anthropic.com/news/model-hardware-standard-arm": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "credit": "Anthropic",
+      "alt": "Collage of a technical drawing of a nut and bolt, an orange C-clamp, both ends of a wrench, a blue Ethernet cable, and an X-ray of a circuit board.",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.25075": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25075/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.25075",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.21921": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21921/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.21921",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200",
+      "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "credit": "The Verge",
+      "alt": "GenAI_Setting_Hero",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.21257": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21257/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.21257",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.04978": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04978/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.04978",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.10446": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10446/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.10446",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.17933": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17933/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.17933",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.22806": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22806/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.22806",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.18291": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18291/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.18291",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.06975": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06975/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.06975",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.04027": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04027/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.04027",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.22396": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22396/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.22396",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.16641": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16641/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.16641",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.20086": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20086/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.20086",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.18270": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18270/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.18270",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2607.27955": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.27955/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2607.27955",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.21959": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21959/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.21959",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.21727": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21727/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.21727",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.22942": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22942/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.22942",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.18693": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18693/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.18693",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.21036": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21036/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.21036",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://huggingface.co/papers/2612.21946": {
+    "checkedAt": "2026-12-16",
+    "thumbnail": {
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21946/gradient.png",
+      "sourceUrl": "https://huggingface.co/papers/2612.21946",
+      "credit": "Hugging Face Daily Papers",
+      "alt": "",
+      "provenance": "opengraph"
+    }
+  },
+  "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://www.allstate.com/serviceupdate": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://github.com/saadkamal/opensky": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://www.fast.ai/posts/2026-12-09-problem-finding/": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/": {
+    "checkedAt": "2026-12-16"
+  },
+  "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": {
+    "checkedAt": "2026-12-16"
+  },
   "https://deepmind.google/blog/nano-banana-2-combining-pro-capabilities-with-lightning-fast-speed/": {
     "checkedAt": "2026-12-15",
     "thumbnail": {
@@ -8424,319 +8724,5 @@
       "alt": "",
       "provenance": "opengraph"
     }
-  },
-  "https://huggingface.co/papers/2611.26408": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26408/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26408",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.25935": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.25935/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.25935",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26073": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26073/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26073",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.25279": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.25279/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.25279",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26617": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26617/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26617",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26590": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26590/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26590",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26248": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26248/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26248",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26107": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26107/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26107",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26268": {
-    "checkedAt": "2026-11-21",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26268/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26268",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://latent.space/p/cs146s/": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/515ad474-e013-48a0-b40f-739bca031d85/A.jpg?t=1794172002",
-      "sourceUrl": "https://latent.space/p/cs146s/",
-      "credit": "swyx .ai",
-      "alt": "",
-      "provenance": "feed"
-    }
-  },
-  "https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco/": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://i.ytimg.com/vi/dpY7YzZo4kE/maxresdefault.jpg",
-      "sourceUrl": "https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco/",
-      "credit": "Latent.Space",
-      "alt": "",
-      "provenance": "feed"
-    }
-  },
-  "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://media.wired.com/photos/6af88e4339637940f3ecc20a/master/pass/image%20(76).png",
-      "sourceUrl": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-      "credit": "Matt Burgess, Lily Hay Newman",
-      "alt": "",
-      "provenance": "feed"
-    }
-  },
-  "https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong/": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://media.wired.com/photos/6af209f8ab17b1a731ed42b4/master/pass/ai_aviation.gif",
-      "sourceUrl": "https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong/",
-      "credit": "Jeff Wise",
-      "alt": "",
-      "provenance": "feed"
-    }
-  },
-  "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://media.wired.com/photos/6af75c7bac6958eb8481a5e6/master/pass/Security_MicrosoftBackOnline_v1.jpg",
-      "sourceUrl": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/",
-      "credit": "Andrew Couts",
-      "alt": "",
-      "provenance": "feed"
-    }
-  },
-  "https://www.youtube.com/watch?v=IRK8h67ol7Q": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://i.ytimg.com/vi/IRK8h67ol7Q/hqdefault.jpg",
-      "sourceUrl": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
-      "credit": "Hacker News",
-      "alt": "",
-      "provenance": "youtube"
-    }
-  },
-  "https://openai.com/index/introducing-chatgpt-wallet": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia/": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://openai.com/business/customer-stories/amplitude": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.federalregister.gov/documents/2026/11/13/2026-23155/request-for-information": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://openai.com/business/customer-stories/gondola": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.anthropic.com/news/ipo-close": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "sourceUrl": "https://www.anthropic.com/news/ipo-close",
-      "credit": "Anthropic",
-      "alt": "Anthropic logo",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/blog/harness-adapters-at-scale": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
-      "sourceUrl": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "credit": "Hugging Face",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://www.federalregister.gov/documents/2026/11/20/2026-23650/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed": {
-    "checkedAt": "2026-11-20"
-  },
-  "https://huggingface.co/papers/2611.22115": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.22115/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.22115",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26627": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26627/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26627",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.23875": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.23875/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.23875",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.21885": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.21885/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.21885",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.21053": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.21053/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.21053",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.25567": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.25567/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.25567",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26540": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26540/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26540",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26211": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26211/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26211",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26511": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26511/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26511",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.26450": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26450/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.26450",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.25179": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.25179/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.25179",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://huggingface.co/papers/2611.19499": {
-    "checkedAt": "2026-11-20",
-    "thumbnail": {
-      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.19499/gradient.png",
-      "sourceUrl": "https://huggingface.co/papers/2611.19499",
-      "credit": "Hugging Face Daily Papers",
-      "alt": "",
-      "provenance": "opengraph"
-    }
-  },
-  "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/": {
-    "checkedAt": "2026-11-20"
   }
 }
