@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "threshold": 0.58,
   "candidates": [
     {
@@ -40,6 +40,33 @@
             "alt": "",
             "provenance": "feed"
           }
+        }
+      ]
+    },
+    {
+      "id": "2101c36419c47cc5",
+      "title": "Forensic Practices in Deepfake Detection",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+      "score": 0.62,
+      "parts": {
+        "authority": 0.9,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "policy"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Forensic Practices in Deepfake Detection",
+          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+          "source": "US Federal Register",
+          "category": "policy",
+          "published": "2026-12-17",
+          "summary": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including real-world experience with deepfakes, the limitations of current detection processes in achieving courtroom-ready analysis, and potential or existing tools, methodologies, and solutions available in this space. This effort is aligned with the goals and objectives described in Am",
+          "docType": "Notice"
         }
       ]
     },

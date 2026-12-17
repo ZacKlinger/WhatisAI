@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "windowDays": 7,
   "baselineDays": 28,
-  "daysOfHistory": 49,
+  "daysOfHistory": 50,
   "recentObservedDays": 7,
   "baselineObservedDays": 25,
   "comparisonReady": false,
-  "itemsLastWeek": 3162,
+  "itemsLastWeek": 3014,
   "rising": [],
   "volume": [
     {
@@ -14,12 +14,11 @@
       "modules": [
         "agents-and-tools"
       ],
-      "recent": 599,
-      "base": 2802,
-      "share": 0.1894370651486401,
+      "recent": 590,
+      "base": 2960,
+      "share": 0.1957531519575315,
       "lift": null,
       "series": [
-        136,
         141,
         1,
         1,
@@ -46,7 +45,8 @@
         1,
         2,
         25,
-        166
+        166,
+        156
       ]
     },
     {
@@ -55,12 +55,11 @@
         "benchmarks",
         "evaluation-science"
       ],
-      "recent": 466,
-      "base": 2499,
-      "share": 0.1473750790638836,
+      "recent": 442,
+      "base": 2625,
+      "share": 0.14664897146648972,
       "lift": null,
       "series": [
-        103,
         129,
         2,
         0,
@@ -87,7 +86,8 @@
         1,
         0,
         11,
-        114
+        114,
+        112
       ]
     },
     {
@@ -95,12 +95,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 366,
-      "base": 1758,
-      "share": 0.1157495256166983,
+      "recent": 346,
+      "base": 1854,
+      "share": 0.11479761114797611,
       "lift": null,
       "series": [
-        75,
         93,
         1,
         0,
@@ -127,7 +126,8 @@
         0,
         0,
         9,
-        90
+        90,
+        76
       ]
     },
     {
@@ -135,12 +135,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 174,
-      "base": 660,
-      "share": 0.05502846299810247,
+      "recent": 172,
+      "base": 697,
+      "share": 0.05706702057067021,
       "lift": null,
       "series": [
-        21,
         32,
         1,
         1,
@@ -167,7 +166,8 @@
         0,
         0,
         11,
-        45
+        45,
+        38
       ]
     },
     {
@@ -176,12 +176,11 @@
         "alignment-problem",
         "deception-and-scheming"
       ],
-      "recent": 113,
-      "base": 530,
-      "share": 0.03573687539531942,
+      "recent": 115,
+      "base": 555,
+      "share": 0.03815527538155276,
       "lift": null,
       "series": [
-        22,
         19,
         1,
         0,
@@ -208,47 +207,8 @@
         0,
         0,
         5,
-        20
-      ]
-    },
-    {
-      "term": "AI for science",
-      "modules": [
-        "measuring-progress"
-      ],
-      "recent": 107,
-      "base": 526,
-      "share": 0.033839342188488296,
-      "lift": null,
-      "series": [
-        28,
-        21,
-        2,
-        0,
-        23,
-        35,
         20,
-        32,
-        0,
-        0,
-        0,
-        0,
-        44,
-        35,
-        33,
-        25,
-        2,
-        1,
-        0,
-        85,
-        0,
-        37,
-        22,
-        19,
-        0,
-        0,
-        0,
-        29
+        28
       ]
     },
     {
@@ -256,12 +216,11 @@
       "modules": [
         "ai-supply-chain"
       ],
-      "recent": 102,
-      "base": 496,
-      "share": 0.03225806451612903,
+      "recent": 107,
+      "base": 512,
+      "share": 0.03550099535500995,
       "lift": null,
       "series": [
-        15,
         18,
         0,
         0,
@@ -288,7 +247,48 @@
         0,
         0,
         0,
-        31
+        31,
+        26
+      ]
+    },
+    {
+      "term": "AI for science",
+      "modules": [
+        "measuring-progress"
+      ],
+      "recent": 94,
+      "base": 561,
+      "share": 0.031187790311877902,
+      "lift": null,
+      "series": [
+        21,
+        2,
+        0,
+        23,
+        35,
+        20,
+        32,
+        0,
+        0,
+        0,
+        0,
+        44,
+        35,
+        33,
+        25,
+        2,
+        1,
+        0,
+        85,
+        0,
+        37,
+        22,
+        19,
+        0,
+        0,
+        0,
+        29,
+        24
       ]
     },
     {
@@ -297,12 +297,11 @@
         "compute",
         "ai-supply-chain"
       ],
-      "recent": 93,
-      "base": 371,
-      "share": 0.029411764705882353,
+      "recent": 86,
+      "base": 386,
+      "share": 0.028533510285335104,
       "lift": null,
       "series": [
-        19,
         15,
         1,
         0,
@@ -329,7 +328,8 @@
         0,
         0,
         7,
-        12
+        12,
+        18
       ]
     },
     {
@@ -337,12 +337,11 @@
       "modules": [
         "us-ai-policy"
       ],
-      "recent": 82,
-      "base": 380,
-      "share": 0.025932953826691967,
+      "recent": 85,
+      "base": 401,
+      "share": 0.028201725282017254,
       "lift": null,
       "series": [
-        17,
         21,
         0,
         0,
@@ -369,7 +368,8 @@
         0,
         0,
         2,
-        22
+        22,
+        24
       ]
     },
     {
@@ -378,12 +378,11 @@
         "agents-and-tools",
         "evidence-on-work"
       ],
-      "recent": 72,
-      "base": 374,
-      "share": 0.022770398481973434,
+      "recent": 75,
+      "base": 391,
+      "share": 0.02488387524883875,
       "lift": null,
       "series": [
-        21,
         12,
         1,
         0,
@@ -410,7 +409,8 @@
         0,
         0,
         4,
-        21
+        21,
+        20
       ]
     },
     {
@@ -418,12 +418,11 @@
       "modules": [
         "system-cards"
       ],
-      "recent": 70,
-      "base": 330,
-      "share": 0.022137887413029727,
+      "recent": 73,
+      "base": 339,
+      "share": 0.024220305242203054,
       "lift": null,
       "series": [
-        20,
         13,
         2,
         1,
@@ -450,47 +449,8 @@
         2,
         1,
         7,
+        16,
         16
-      ]
-    },
-    {
-      "term": "Security and jailbreaks",
-      "modules": [
-        "dangerous-capabilities"
-      ],
-      "recent": 66,
-      "base": 315,
-      "share": 0.020872865275142316,
-      "lift": null,
-      "series": [
-        14,
-        13,
-        1,
-        0,
-        10,
-        20,
-        21,
-        19,
-        0,
-        0,
-        0,
-        0,
-        31,
-        21,
-        12,
-        18,
-        0,
-        0,
-        0,
-        55,
-        0,
-        19,
-        17,
-        11,
-        0,
-        0,
-        2,
-        17
       ]
     },
     {
@@ -499,12 +459,11 @@
         "interpretability-foundations",
         "sparse-autoencoders"
       ],
-      "recent": 64,
-      "base": 382,
-      "share": 0.02024035420619861,
+      "recent": 69,
+      "base": 397,
+      "share": 0.02289316522893165,
       "lift": null,
       "series": [
-        15,
         18,
         0,
         0,
@@ -531,7 +490,48 @@
         0,
         0,
         0,
-        17
+        17,
+        20
+      ]
+    },
+    {
+      "term": "Security and jailbreaks",
+      "modules": [
+        "dangerous-capabilities"
+      ],
+      "recent": 62,
+      "base": 334,
+      "share": 0.0205706702057067,
+      "lift": null,
+      "series": [
+        13,
+        1,
+        0,
+        10,
+        20,
+        21,
+        19,
+        0,
+        0,
+        0,
+        0,
+        31,
+        21,
+        12,
+        18,
+        0,
+        0,
+        0,
+        55,
+        0,
+        19,
+        17,
+        11,
+        0,
+        0,
+        2,
+        17,
+        15
       ]
     },
     {
@@ -540,12 +540,11 @@
         "data",
         "governance-landscape"
       ],
-      "recent": 51,
-      "base": 291,
-      "share": 0.016129032258064516,
+      "recent": 54,
+      "base": 304,
+      "share": 0.017916390179163903,
       "lift": null,
       "series": [
-        11,
         13,
         0,
         0,
@@ -572,7 +571,8 @@
         0,
         0,
         2,
-        20
+        20,
+        16
       ]
     }
   ],
@@ -587,13 +587,13 @@
       "id": "anthropic-research",
       "name": "Anthropic Research",
       "ok": true,
-      "count": 23
+      "count": 22
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "ok": true,
-      "count": 1472
+      "count": 1473
     },
     {
       "id": "deepmind",
@@ -617,7 +617,7 @@
       "id": "hf-blog",
       "name": "Hugging Face",
       "ok": true,
-      "count": 941
+      "count": 943
     },
     {
       "id": "hf-papers",
@@ -629,19 +629,19 @@
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "ok": true,
-      "count": 197
+      "count": 166
     },
     {
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "ok": true,
-      "count": 389
+      "count": 394
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "ok": true,
-      "count": 453
+      "count": 359
     },
     {
       "id": "metr",
@@ -658,8 +658,8 @@
     {
       "id": "import-ai",
       "name": "Import AI",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 20
     },
     {
       "id": "simonw",
@@ -677,7 +677,7 @@
       "id": "eu-digital",
       "name": "European Commission (Digital Strategy)",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "id": "uk-aisi",
@@ -743,7 +743,7 @@
       "id": "hn",
       "name": "Hacker News",
       "ok": true,
-      "count": 11
+      "count": 2
     }
   ]
 }

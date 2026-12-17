@@ -1093,5 +1093,33 @@
     "Export controls": 1,
     "Data centers and energy": 3,
     "Productivity": 2
+  },
+  "2026-12-17": {
+    "Multimodal and video": 76,
+    "Model releases": 16,
+    "Evaluations": 112,
+    "Agents": 156,
+    "Interpretability": 20,
+    "Open-weight models": 26,
+    "Robotics": 38,
+    "Coding assistants": 20,
+    "Reasoning models": 12,
+    "Alignment": 28,
+    "Copyright and data": 16,
+    "US AI policy": 24,
+    "AI for science": 24,
+    "Chips and compute": 18,
+    "China and AI": 6,
+    "Hallucination": 2,
+    "Security and jailbreaks": 15,
+    "Scaling": 4,
+    "Jobs and labor": 5,
+    "Data centers and energy": 2,
+    "Dangerous capabilities": 3,
+    "EU AI Act": 1,
+    "Productivity": 2,
+    "State AI laws": 1,
+    "__items": 673,
+    "__observed": true
   }
 }
