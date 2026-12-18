@@ -1,7 +1,58 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "threshold": 0.58,
   "candidates": [
+    {
+      "id": "d0e0c3863b688bce",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "score": 0.71,
+      "parts": {
+        "authority": 0.95,
+        "corroboration": 0.4,
+        "impact": 1,
+        "engagement": 0.08
+      },
+      "categories": [
+        "lab",
+        "community"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Introducing Gemini Helium",
+          "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+          "source": "Google DeepMind",
+          "category": "lab",
+          "published": "Tue, 08 Dec 2026 14:20:38 +0000",
+          "summary": ""
+        },
+        {
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "source": "Hacker News",
+          "category": "community",
+          "published": "2026-12-18T16:33:12Z",
+          "summary": "",
+          "engagement": {
+            "points": 47,
+            "comments": 19
+          }
+        },
+        {
+          "title": "Gemini Helium",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+          "source": "Hacker News",
+          "category": "community",
+          "published": "2026-12-18T16:24:46Z",
+          "summary": "",
+          "engagement": {
+            "points": 14,
+            "comments": 1
+          }
+        }
+      ]
+    },
     {
       "id": "c082269cff0e940c",
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -40,6 +91,32 @@
             "alt": "",
             "provenance": "feed"
           }
+        }
+      ]
+    },
+    {
+      "id": "3aeade938fbaf241",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI",
+          "category": "lab",
+          "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
         }
       ]
     },
