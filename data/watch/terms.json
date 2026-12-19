@@ -1150,5 +1150,22 @@
     "Dangerous capabilities": 1,
     "__items": 866,
     "__observed": true
+  },
+  "2026-12-19": {
+    "AI safety": 1,
+    "Agents": 8,
+    "Model releases": 3,
+    "Open-weight models": 2,
+    "Chips and compute": 1,
+    "Security and jailbreaks": 1,
+    "Multimodal and video": 2,
+    "Copyright and data": 1,
+    "Evaluations": 2,
+    "Robotics": 1,
+    "AI for science": 1,
+    "Jobs and labor": 3,
+    "US AI policy": 1,
+    "__items": 34,
+    "__observed": true
   }
 }

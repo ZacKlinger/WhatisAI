@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "threshold": 0.58,
   "candidates": [
     {
@@ -54,13 +54,13 @@
       ]
     },
     {
-      "id": "c082269cff0e940c",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "score": 0.702,
+      "id": "1e81f7a864f175c4",
+      "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 0.62,
       "parts": {
-        "authority": 0.95,
-        "corroboration": 0.4,
+        "authority": 1,
+        "corroboration": 0,
         "impact": 1,
         "engagement": 0
       },
@@ -70,27 +70,38 @@
       "format": "article",
       "items": [
         {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "source": "Google DeepMind",
+          "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic",
           "category": "lab",
-          "published": "Tue, 15 Dec 2026 17:53:30 +0000",
+          "published": "",
           "summary": ""
-        },
+        }
+      ]
+    },
+    {
+      "id": "d0c14dbf5a76a849",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "score": 0.62,
+      "parts": {
+        "authority": 1,
+        "corroboration": 0,
+        "impact": 1,
+        "engagement": 0
+      },
+      "categories": [
+        "lab"
+      ],
+      "format": "article",
+      "items": [
         {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "source": "Google AI",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "source": "OpenAI",
           "category": "lab",
-          "published": "Tue, 15 Dec 2026 17:30:00 +0000",
-          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-          "thumbnail": {
-            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-            "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-            "credit": "Google DeepMind Science team",
-            "alt": "",
-            "provenance": "feed"
-          }
+          "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
         }
       ]
     },
@@ -144,66 +155,6 @@
           "published": "2026-12-17",
           "summary": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including real-world experience with deepfakes, the limitations of current detection processes in achieving courtroom-ready analysis, and potential or existing tools, methodologies, and solutions available in this space. This effort is aligned with the goals and objectives described in Am",
           "docType": "Notice"
-        }
-      ]
-    },
-    {
-      "id": "4bea77cb7ad81175",
-      "title": "Anthropic Economic Index data release: December 2026",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-      "score": 0.62,
-      "parts": {
-        "authority": 1,
-        "corroboration": 0,
-        "impact": 1,
-        "engagement": 0
-      },
-      "categories": [
-        "lab"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "Anthropic Economic Index data release: December 2026",
-          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-          "source": "Anthropic Research",
-          "category": "lab",
-          "published": "",
-          "summary": ""
-        },
-        {
-          "title": "Anthropic Economic Index report: Undercurrents",
-          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-          "source": "Anthropic Research",
-          "category": "lab",
-          "published": "",
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "4474ad40f1555cd4",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "score": 0.62,
-      "parts": {
-        "authority": 1,
-        "corroboration": 0,
-        "impact": 1,
-        "engagement": 0
-      },
-      "categories": [
-        "lab"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI",
-          "category": "lab",
-          "published": "Tue, 15 Dec 2026 18:00:00 GMT",
-          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
         }
       ]
     }
