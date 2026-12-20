@@ -1,0 +1,115 @@
+[
+  {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "published": "2026-12-19T23:56:01+00:00",
+    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+    "id": "0aef20c228a3368a",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Quoting Maciej Cegłowski",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "published": "2026-12-19T21:53:24+00:00",
+    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. - Maciej Cegłowski , Notes From Atop the AI Summit Tags: ",
+    "id": "bbc5bb7a87e2b81a",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "published": "2026-12-20T06:59:15-05:00",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+    "id": "c42d35410246bad7",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+      "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "credit": "Reece Rogers",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sun, 20 Dec 2026 10:30:00 +0000",
+    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "id": "77f0aee425cbb5da",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discussion": "https://news.ycombinator.com/item?id=50971112",
+    "published": "2026-12-19T22:47:07Z",
+    "summary": "",
+    "engagement": {
+      "points": 895,
+      "comments": 406
+    },
+    "id": "7bbd39d1de256f50",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discussion": "https://news.ycombinator.com/item?id=50976255",
+    "published": "2026-12-20T12:37:23Z",
+    "summary": "",
+    "engagement": {
+      "points": 732,
+      "comments": 334
+    },
+    "id": "293a93e68933a7aa",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Can Archives Remain Open in the Age of AI?",
+    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "discussion": "https://news.ycombinator.com/item?id=50974465",
+    "published": "2026-12-20T07:51:46Z",
+    "summary": "",
+    "engagement": {
+      "points": 40,
+      "comments": 12
+    },
+    "id": "a2b4f7a5334626c5",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]

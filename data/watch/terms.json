@@ -1167,5 +1167,14 @@
     "US AI policy": 1,
     "__items": 34,
     "__observed": true
+  },
+  "2026-12-20": {
+    "International governance": 1,
+    "Copyright and data": 1,
+    "Coding assistants": 1,
+    "AI for science": 1,
+    "Agents": 1,
+    "__items": 7,
+    "__observed": true
   }
 }
