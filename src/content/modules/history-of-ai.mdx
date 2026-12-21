@@ -1,22 +1,22 @@
 ---
-title: A short history of a long ambition
+title: How did computers learn from examples?
 track: t0
 order: 2
-summary: From Dartmouth's summer project to reasoning agents, the seventy-year story of AI and the one lesson it keeps teaching.
+summary: Start with a spam filter, then follow the ideas that took us from handwritten rules to chatbots.
 minutes: 22
 level: 1
 prerequisites: [welcome]
 objectives:
   - Place the major eras of AI (symbolic, statistical, deep learning, scaling) on a timeline.
-  - Explain why the field's progress has been driven mostly by compute and data rather than clever rules.
+  - Explain how more examples, faster computation, and better training methods helped AI improve.
   - Describe what changed between GPT-3, ChatGPT, and reasoning models.
 keyTerms:
   - term: Symbolic AI
-    def: The early approach of programming intelligence as explicit rules and logic, sometimes called GOFAI ("good old-fashioned AI").
+    def: An approach that uses explicit rules and logic to solve problems.
   - term: Machine learning
     def: Building systems that improve at a task by learning patterns from data instead of following hand-written rules.
   - term: Deep learning
-    def: Machine learning with neural networks of many layers, which learn their own internal representations of data.
+    def: Machine learning in which several layers of calculations work together to learn patterns in data.
   - term: AI winter
     def: A period of reduced funding and interest after expectations outran results. There were major winters in the 1970s and late 1980s.
   - term: The bitter lesson
@@ -52,70 +52,73 @@ sources:
     org: OpenAI
     year: 2020
     url: https://arxiv.org/abs/2005.14165
-updated: 2026-10-25
+updated: 2026-12-21
 ---
 
 import QuickCheck from '@/components/quiz/QuickCheck';
 import StaticFigure from '@/components/figures/registry';
 
-In the summer of 1955, four researchers asked for funding to spend two months at Dartmouth College. They believed that "every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it," and that "a significant advance can be made" in a summer. They named the project *artificial intelligence*. The ambition was right. The timeline was off by about seventy years.
+How would you teach an email app to spot spam? You could write a rule that blocks any message containing “free.” Now imagine a friend emails you, “Are you free for lunch?”
 
-The history of AI is worth knowing not for its trivia but for its pattern. Again and again, researchers tried to build intelligence by writing down what they knew, and again and again, methods that simply learned from more data with more computation overtook them.
+Another approach is to show the app thousands of messages labeled “spam” or “wanted.” A program can learn which combinations of words and other clues tend to appear in each group. That’s **machine learning**.
 
 ## The eras
 
+As you scan this timeline, pick two moments and ask what a person could actually see the computer do. Keep an eye out for the shift from following rules to learning patterns, then for what happened when computers could practice on a much larger scale.
+
 <Timeline events={[
-  { year: '1950', title: 'Turing asks whether machines can think', text: 'Alan Turing proposes the "imitation game" as a test, and predicts learning machines that are taught rather than programmed.' },
-  { year: '1956', title: 'The Dartmouth workshop', text: 'The field is named. Early programs prove theorems and play checkers, and optimism runs high.' },
-  { year: '1958', title: 'The perceptron', text: 'Frank Rosenblatt builds a machine that learns to classify simple images by adjusting weights, the ancestor of every neural network.' },
-  { year: '1969', title: 'Perceptrons, the book', text: 'Minsky and Papert prove the limits of single-layer perceptrons. Neural network research largely stalls for over a decade.' },
-  { year: '1973', title: 'The first winter', text: 'In the UK, the Lighthill report concludes that AI has failed its grand promises. Funding collapses on both sides of the Atlantic.' },
-  { year: '1980s', title: 'Expert systems boom and bust', text: 'Companies build rule-based systems encoding specialist knowledge. They prove brittle and costly to maintain, and a second winter follows.' },
-  { year: '1986', title: 'Backpropagation popularized', text: 'Rumelhart, Hinton and Williams show how multi-layer networks can learn internal representations, reviving neural networks.' },
-  { year: '1997', title: 'Deep Blue beats Kasparov', text: 'IBM\'s chess machine wins with massive search, not learning. A triumph of computation over cleverness.' },
-  { year: '2012', title: 'AlexNet', text: 'A deep network trained on GPUs cuts the ImageNet image-recognition error rate dramatically. The deep learning era begins.' },
-  { year: '2016', title: 'AlphaGo', text: 'DeepMind\'s system defeats Lee Sedol at Go, a game long considered too intuitive for machines, using deep networks and reinforcement learning.' },
-  { year: '2017', title: 'The transformer', text: 'Google researchers publish "Attention Is All You Need." The architecture will power nearly every frontier model that follows.' },
-  { year: '2020', title: 'GPT-3 and scaling laws', text: 'OpenAI shows a 175-billion-parameter model can learn new tasks from a few examples in its prompt, and that loss improves predictably with scale.' },
-  { year: '2022', title: 'ChatGPT', text: 'A language model fine-tuned to follow instructions is released as a free chat app on November 30 and becomes one of the fastest-adopted consumer products in history.' },
-  { year: '2024', title: 'Reasoning models and Nobel prizes', text: 'OpenAI\'s o1 is trained to think at length before answering. The physics Nobel goes to Hopfield and Hinton; the chemistry Nobel honors AlphaFold.' },
-  { year: '2025', title: 'Open reasoning and agents', text: 'DeepSeek-R1 shows reasoning can be trained openly and cheaply. Labs ship agents that write software, browse, and operate computers.' },
-  { year: '2026', title: 'Agents at work', text: 'Measured task horizons stretch from minutes to many hours. Governments move from principles to enforcement and fights over who regulates.' },
+  { year: '1950', title: 'Turing asks whether machines can think', text: 'Alan Turing describes an imitation game. Could a person exchanging written messages tell a computer from another person?' },
+  { year: '1956', title: 'The Dartmouth workshop', text: 'A group of researchers gathers to study what they call artificial intelligence. Early programs solve logic problems and play games.' },
+  { year: '1958', title: 'The perceptron', text: 'Frank Rosenblatt demonstrates an early system that learns to sort simple images by adjusting numbers inside it.' },
+  { year: '1969', title: 'Limits of the perceptron', text: 'Marvin Minsky and Seymour Papert show that certain patterns are beyond the reach of a simple, single-layer perceptron.' },
+  { year: '1970s', title: 'An AI winter', text: 'Early promises outpace results. Funding and enthusiasm fall, a period later called an AI winter.' },
+  { year: '1980s', title: 'Expert systems', text: 'Companies turn specialist knowledge into rules. Keeping up with every exception proves costly, and enthusiasm cools again.' },
+  { year: '1986', title: 'Backpropagation becomes popular', text: 'Researchers show how to use prediction errors to adjust the different layers of a neural network, a model made of connected calculations.' },
+  { year: '1997', title: 'Deep Blue beats Garry Kasparov', text: 'The chess computer combines chess knowledge with the ability to search through huge numbers of possible moves.' },
+  { year: '2012', title: 'AlexNet wins ImageNet', text: 'A model learns from labeled photos and makes far fewer mistakes than its competitors in an image recognition contest.' },
+  { year: '2016', title: 'AlphaGo', text: 'A system that learned from human games and played against itself defeats Lee Sedol at the board game Go.' },
+  { year: '2017', title: 'The transformer', text: 'Researchers introduce a design that lets a model weigh which words in a passage matter most to each other.' },
+  { year: '2020', title: 'GPT-3', text: 'A language model can often pick up a task from a few examples included in the request.' },
+  { year: '2022', title: 'ChatGPT', text: 'People can ask a question, get a reply, and ask a follow-up in the same conversation.' },
+  { year: '2024', title: 'Reasoning models', text: 'Models such as o1 can spend more time working through a problem before giving an answer.' },
+  { year: '2025', title: 'Tool-using assistants', text: 'More assistants can take several steps, such as looking up information and using it to fill in a spreadsheet.' },
 ]} />
 
 ## Rules versus learning
 
-For its first thirty years, mainstream AI was **symbolic**. Researchers wrote programs that manipulated symbols according to rules: if the patient has a fever and a rash, consider measles. This approach produced real successes, from theorem provers to medical expert systems, and it shares one fatal property. The world is too large and too messy to write down. Every rule has exceptions, every exception has exceptions, and the systems shattered on inputs their authors had not anticipated.
+Our “free” rule illustrates **symbolic AI**. You specify what a clue means and tell the program what to do about it. Rules work well when the boundaries are clear. They get harder to maintain when you need to account for all the ways people use language.
 
-**Machine learning** inverts the approach. Instead of writing the rules, you write a system that can adjust itself, show it many examples, and let it find the rules. For decades this was hampered by small datasets and slow computers. Then three things arrived together: the internet supplied data at unprecedented scale, graphics processors (GPUs) supplied cheap parallel computation, and a few algorithmic refinements made deep networks trainable.
+A learning system can pick up on the difference between “free for lunch” and “claim your free prize” from examples. Early systems often used statistics such as word counts. **Deep learning** uses many layers of calculations to learn combinations of clues.
 
-<Callout type="history" title="The 2012 moment">
-The ImageNet challenge asked systems to label photographs among a thousand categories. In 2012, AlexNet, a deep convolutional network trained on two consumer GPUs, achieved a top-5 error of about 15%, against roughly 26% for the next best entry. A gap that large, overnight, is rare in any science. Within a few years nearly every computer vision group had switched to deep learning.
+Three developments helped deep learning take off. The internet supplied large collections of examples. Graphics chips, or **GPUs**, could run many calculations at once. Researchers also found better ways to train networks with many layers.
+
+<Callout type="history" title="What did AlexNet actually improve?">
+In the 2012 ImageNet contest, a photo counted as a miss when the correct label was absent from a system’s top five guesses. For every 100 photos, AlexNet missed about 15. The runner-up missed about 26. That’s roughly 11 fewer misses per 100 photos.
 </Callout>
 
 ## The bitter lesson
 
-In 2019 the reinforcement learning pioneer Rich Sutton wrote a short essay with a long shadow. "The biggest lesson that can be read from 70 years of AI research," he argued, "is that general methods that leverage computation are ultimately the most effective, and by a large margin." Chess fell to search, not to encoded grandmaster wisdom. Speech recognition fell to statistics, not to linguistic rules. Vision fell to learned features, not to hand-designed edge detectors.
+In a 2019 essay, researcher Rich Sutton noticed a pattern across fields including chess, speech recognition, and vision. Methods that could take advantage of more computation, such as searching many possible moves or learning from many examples, repeatedly overtook systems built around rules experts wrote by hand.
 
-The lesson is bitter because researchers repeatedly invested in building their own understanding into systems, which helped in the short term and then plateaued, while methods that simply scaled with more compute kept improving.
+Why “bitter”? Researchers had spent years putting their own expertise into those rules. A more general approach could eventually outperform that work as computers got faster.
 
-<KeyIdea track="t0">The most reliable driver of AI progress has been scale: more data, more parameters, more computation, applied through general methods that can absorb them.</KeyIdea>
+<KeyIdea track="t0">When someone says a model improved with “scale,” ask what grew. Was it the amount of data, the size of the model, or the number of calculations it could do?</KeyIdea>
 
-You will meet this idea formally in the scaling laws module. Training compute for frontier models has grown by roughly four to five times per year since around 2010, a pace that dwarfs the historical doubling of chip performance.
+The chart tracks the number of calculations used to train selected models. Start with the dots on the left and follow them to the right. Each step up the numbered scale means **100 times** as much computation.
 
-<StaticFigure id="compute-trend" caption="Training compute of selected notable models, on a logarithmic axis. Each gridline is a hundredfold increase. Filled points are disclosed by the developers; hollow points are third-party estimates from Epoch AI. Dashed lines mark compute thresholds that appear in law." />
+<StaticFigure id="compute-trend" thresholds={false} caption="Each dot represents one model. Filled dots use figures reported by the developers. Hollow dots use estimates from Epoch AI." />
 
 ## From predicting text to an assistant
 
-The modern era rests on a surprisingly simple training task: given some text, predict the next piece of it. A model that does this well across the internet must, in some sense, learn grammar, facts, reasoning patterns, and styles of argument, because all of these help predict what comes next.
+Suppose you type “What time does the library close?” A model trained to continue text might follow your question with another question, just as a list of frequently asked questions would. What makes an assistant more likely to answer you?
 
-**GPT-3** (2020) showed that a large enough next-word predictor could perform tasks it was never explicitly trained on, given just a few examples in its prompt. But a raw predictor is an odd collaborator: ask it a question and it might continue with five more questions, because that is what text on the internet often does.
+**GPT-3** could often follow a pattern when given a few examples in the *prompt*, the text you send to a model. For instance, you could show it two questions paired with short answers and then add your own question.
 
-**ChatGPT** (2022) was the same family of model after additional training to follow instructions and to produce answers people preferred, a technique called reinforcement learning from human feedback. You will study it in Track IV. The technical change was modest; the change in usefulness was enormous.
+**ChatGPT** used a model that had received additional training to follow instructions. People demonstrated useful answers and compared possible replies. One way to train a model using those preferences is called *reinforcement learning from human feedback*.
 
-**Reasoning models** (2024 onward) are trained, with reinforcement learning on problems that have checkable answers, to produce long internal chains of thought before responding. They brought large gains in mathematics, science, and programming, and introduced a second scaling axis: spending more computation at the moment of answering, not only during training.
+**Reasoning models** can spend more computation on a problem while answering it. That gives them room to try several approaches to a math problem or check a proposed solution.
 
-**Agents** (2025 onward) place these models in loops with tools: a code interpreter, a web browser, a computer's mouse and keyboard. The question shifted from "can it answer?" to "how long a task can it carry out on its own?"
+**Agents** can also use tools and act on what comes back. A library assistant with a browser could find the branch’s website, check for holiday closures, and link you to the schedule. You can open the link to verify the answer.
 
 <QuickCheck client:visible item={{
   kind: 'order', id: 'q-era',
@@ -124,22 +127,18 @@ The modern era rests on a surprisingly simple training task: given some text, pr
   explain: 'Perceptron (1958), backpropagation (1986), AlexNet (2012), transformer (2017), ChatGPT (2022), o1 (2024).'
 }} />
 
-## Why the history matters for reading the corpus
+<h2 id="why-the-history-matters-for-reading-the-corpus">What changed, and how can you tell?</h2>
 
-Three patterns from this history will recur in nearly every document you read.
+Return to the spam filter. Imagine the company says its new system catches twice as much spam. Before you switch it on, what else would you want to know?
 
-**Hype cycles are real, and so is progress.** AI has endured two winters after promises outran results. Skepticism toward bold claims is therefore historically justified. But the deep learning era has also delivered, repeatedly, things experts had called decades away. Both "it's all hype" and "it changes everything tomorrow" have been reliably wrong. The skill is to weigh specific evidence.
+One good question is **“How many real messages does it hide?”** Catching more junk comes at a cost if you start missing lunch invitations. A history of better test scores can tell you a lot, but you still need to ask what matters in your own situation.
 
-**Capabilities often arrive before understanding.** The field learned to build systems that work well before it learned why they work. Interpretability research, which you will study in Track VI, is a late attempt to catch up.
+<h2 id="reading-the-corpus">Phrases you’ll see in AI reports</h2>
 
-**Scale changes the questions.** As systems grew more capable, debates moved from "can it recognize a cat?" to "can it help design a pathogen?" and "who is accountable when an agent acts?" The policy documents of the 2020s exist because of the scaling of the 2010s.
-
-## Reading the corpus
-
-| When a document says | It usually means |
+| When a report says | It usually means |
 | --- | --- |
-| "general-purpose AI" | A model useful across many tasks, not built for one; the EU AI Act uses this term in law |
-| "foundation model" | A large model trained on broad data that can be adapted to many uses (a term coined at Stanford in 2021) |
-| "emergent capability" | A skill that appears at larger scale and was absent or weak in smaller models; whether these are truly sudden is debated |
-| "post-training" | Everything done after next-token pretraining: instruction tuning, RLHF, reasoning training |
-| "open-weight model" | A model whose trained parameters are published for anyone to download and run |
+| “General-purpose AI” | A system useful for many kinds of tasks |
+| “Foundation model” | A model trained on a broad mix of data that can be adapted to different uses |
+| “Emergent capability” | A skill that becomes apparent as models grow, sometimes because of how the test is scored |
+| “Post-training” | Additional training after a model has learned basic patterns, often to help it follow instructions |
+| “Open-weight model” | A model whose learned numbers are available to download under its license terms |

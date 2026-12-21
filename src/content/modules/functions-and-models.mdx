@@ -1,8 +1,8 @@
 ---
-title: What a model is
+title: How does a model make a prediction?
 track: t1
 order: 1
-summary: Functions, parameters, and loss. The three ideas underneath every AI system ever built, from a straight line to a trillion-parameter model.
+summary: Estimate how long a bike ride will take, then adjust a line to see how a model learns from mistakes.
 minutes: 20
 level: 1
 prerequisites: [welcome]
@@ -14,11 +14,11 @@ keyTerms:
   - term: Function
     def: A rule that turns an input into an output. Same input, same output.
   - term: Model
-    def: A function with adjustable parameters, chosen so its outputs match data. In AI, the model is the trained artifact itself.
+    def: A rule for making predictions. In machine learning, the rule is fitted to examples.
   - term: Parameters (weights)
-    def: The adjustable numbers inside a model. Training sets their values. Frontier models have hundreds of billions to trillions of them.
+    def: Numbers that training adjusts to improve a model’s predictions.
   - term: Loss function
-    def: A single number measuring how wrong a model's outputs are on some data. Lower is better.
+    def: A rule for scoring how far predictions are from the observed answers. A lower score means a better fit by that measure.
   - term: Training
     def: The process of adjusting a model's parameters to reduce its loss on training data.
   - term: Inference
@@ -34,106 +34,107 @@ sources:
     org: Meta
     year: 2024
     url: https://arxiv.org/abs/2407.21783
-updated: 2026-10-26
+updated: 2026-12-21
 ---
 
 import QuickCheck from '@/components/quiz/QuickCheck';
 
-Before neural networks, before transformers, before anything that sounds like AI, there is a much older idea: the model. A model is a compact description of how one thing depends on another. Physicists use models of motion, economists use models of demand, and every AI system you have ever used is, underneath the interface, a model in exactly this sense. Understanding that is the first step to understanding everything else.
+A friend asks how long it will take you to bike three miles to a café. You usually ride a mile in about five minutes, and it takes another two minutes to unlock your bike and get going. What would you tell them?
 
-## Functions: machines that turn inputs into outputs
+Five minutes per mile for three miles gives you 15 minutes. Add two minutes to get ready and your estimate is **17 minutes**.
 
-A **function** is a rule that takes an input and produces an output. You use them constantly. A recipe turns ingredients into a dish. A tax table turns income into an amount owed. A thermostat turns a temperature reading into "heat on" or "heat off."
+You just used a **model**. You turned something you knew, the distance, into a prediction about something you wanted to know, the time. Now imagine using a record of past rides to improve that estimate. That’s where learning comes in.
 
-Mathematicians write a function like this:
+<h2 id="functions-machines-that-turn-inputs-into-outputs">What goes in and what comes out?</h2>
+
+A **function** is a rule that turns an input into an output. For the bike ride, the rule is “multiply the miles by five, then add two.” Try it with four miles. You should get 22 minutes.
+
+You’ll often see a function written this way.
 
 <Eq><i>y</i> = <i>f</i>(<i>x</i>)</Eq>
 
-Read it aloud as "*y* equals *f* of *x*": the output *y* is what you get when you feed the input *x* into the function *f*. Nothing more mysterious than that. The input could be a number, a photo, or a paragraph of text. The output could be a number, a label, or the next word of a sentence.
-
-Every AI system can be described this way:
+Read it aloud as “y equals f of x.” The letter *x* stands for the input, *f* names the rule, and *y* is the output. You can use that same idea with many types of data.
 
 | System | Input *x* | Output *y* |
 | --- | --- | --- |
-| Spam filter | An email | "spam" or "not spam" |
-| Image classifier | A photograph | "cat," "dog," or one of a thousand labels |
-| Language model | Some text | A probability for every possible next piece of text |
+| Bike ride estimate | Distance in miles | Time in minutes |
+| Spam filter | An email | “Spam” or “wanted” |
+| Image classifier | A photograph | A label such as “cat” or “dog” |
+| Language model | Some text | A probability for each possible next token |
 | Speech recognizer | A sound recording | A transcript |
 
-What makes these functions interesting is that nobody wrote them by hand. Nobody could. There is no rulebook precise enough to say which arrangement of pixels is a cat. Instead, these functions are *learned*.
+<h2 id="parameters-the-knobs-inside-the-machine">Which numbers can change?</h2>
 
-## Parameters: the knobs inside the machine
+Imagine timing a few trips. You might discover it takes you six minutes per mile or that you’re ready to ride in just one minute. Those two adjustable numbers are the model’s **parameters**.
 
-To learn a function, you start with a flexible family of functions, each member determined by some adjustable numbers. These numbers are called **parameters**, and in AI they are also called **weights**.
-
-The simplest example is a straight line:
+Here’s the same bike model in the language of a graph. Plot miles across the bottom and predicted minutes up the side. The predictions form a straight line.
 
 <Eq><i>ŷ</i> = <i>w</i> · <i>x</i> + <i>b</i></Eq>
 
-This model has two parameters. The slope *w* says how steeply the output rises with the input. The intercept *b* says where the line starts. The little hat on *ŷ* (said "y-hat") is a convention meaning "the model's prediction of *y*," as opposed to the true value. Every choice of *w* and *b* gives a different line, a different function. Learning means choosing the right ones.
+- **x** is the distance. In our example, it’s 3 miles.
+- **w** is the *slope*. Each extra mile adds 5 minutes.
+- **b** is the *intercept*. It’s the 2 minutes we allow before riding any distance.
+- **ŷ**, pronounced “y-hat,” is the prediction. Here, 5 × 3 + 2 gives us 17 minutes.
 
-<Callout type="insight" title="Why the notation matters">
-You will meet ŷ, w, and b in almost every machine learning paper. A hat means "predicted." The letter θ (theta) is often used to stand for all of a model's parameters at once, as in f(x; θ): "the function f applied to x, with parameters θ."
+<Callout type="insight" title="A shortcut for reading equations">
+A hat over a letter often means a prediction. If the clock says your trip took 19 minutes, the observed time is *y* = 19 and your prediction was *ŷ* = 17. You may also see θ, pronounced “theta,” as shorthand for all the model’s parameters together.
 </Callout>
 
-## Loss: measuring how wrong you are
+<h2 id="loss-measuring-how-wrong-you-are">How far off was the prediction?</h2>
 
-How do we decide which line is right? We need a way to score any choice of parameters. That score is called the **loss**, and it measures how far the model's predictions are from the truth on a set of examples.
+A **loss function** gives the model a score for its errors. One common choice is *mean squared error*. It sounds technical, but you can work it out with two rides.
 
-A common choice for numerical predictions is the **mean squared error**: for each example, take the gap between prediction and truth, square it (so that misses in either direction count, and big misses count a lot), then average.
+1. You predicted 17 minutes and took 19. The error was −2. Multiply −2 by itself to get **4**.
+2. You predicted 22 minutes and took 21. The error was 1. Multiply 1 by itself to get **1**.
+3. Average the two scores. That’s (4 + 1) ÷ 2, or **2.5**.
 
-<Eq>loss = average of (<i>ŷ</i> − <i>y</i>)<sup>2</sup> over all examples</Eq>
+Squaring makes early and late errors both count, and it gives bigger misses more weight. Here’s the same process in one line.
 
-In the [line-fitting simulation](#visual-practice), adjust the slope and intercept and watch the loss. The red lines are the errors. Then press "Let it learn" to watch an algorithm find good parameters on its own.
+<Eq>loss = average of (<i>ŷ</i> − <i>y</i>)<sup>2</sup></Eq>
 
-You just did, by hand, what every AI system does at enormous scale. Training is nothing more than this: **search for the parameters that make the loss small**. You will learn how that search works, by following the slope of the loss downhill, in the optimization module.
+Try a different set of numbers in the [line-fitting simulation](#visual-practice). Each dot is an observation. Move **Slope** to tilt the line and **Intercept** to shift it up or down. See if you can lower the mean squared error. Then choose **Let it learn**.
 
-<KeyIdea track="t1">A model is a function with knobs. Training turns the knobs to minimize a loss. Everything else is detail, though the details are where the magic and the danger live.</KeyIdea>
+<KeyIdea track="t1">Training adjusts a model’s parameters to bring down its loss. In the simulation, that means finding a line that stays close to the dots.</KeyIdea>
 
 ## From two knobs to a trillion
 
-The line has two parameters. How many does a frontier language model have?
+Our line has two parameters. A language model can have billions. Each one is still just a number that can be adjusted during training.
 
-- GPT-3, published by OpenAI in 2020, had **175 billion** parameters.
-- Meta's Llama 3.1, released in 2024 with full technical detail, came in versions with 8 billion, 70 billion, and **405 billion** parameters.
-- Most frontier labs no longer disclose parameter counts, but outside estimates for today's largest models run from hundreds of billions to several trillion.
+- OpenAI’s GPT-3 had **175 billion** parameters.
+- Meta’s Llama 3.1 came in versions with **8 billion**, **70 billion**, and **405 billion** parameters.
 
-Those numbers are hard to picture. If you wrote one parameter per second, without sleeping, it would take you over 5,500 years to write down GPT-3. Yet the principle is the same as your two-knob line. Each parameter is a number, and training nudges each one, billions of times, until the model's loss on its training data is low.
+On the slider below, each increase of one in the small raised number multiplies the value by ten. For example, 10⁹ is one billion and 10¹¹ is one hundred billion. A rough estimate is enough.
 
 <QuickCheck client:visible item={{
   kind: 'estimate', id: 'gpt3-params',
-  prompt: 'Without scrolling up: about how many parameters did GPT-3 have?',
+  prompt: 'About how many parameters did GPT-3 have?',
   min: 1e6, max: 1e13, log: true, answer: 175e9, tolerance: 3, format: 'sci',
-  explain: 'GPT-3 had 175 billion parameters, about 1.75 × 10^11. On a log scale, being within a factor of 3 is a good estimate.'
+  explain: 'GPT-3 had 175 billion parameters, or 1.75 × 10¹¹. This check accepts estimates within a factor of three.'
 }} />
 
 ## Training versus inference
 
-Two words describe the two lives of every model.
+**Training** happens when you use past rides to adjust the minutes per mile or the time it takes to get ready. Those two numbers change as you fit the model.
 
-**Training** is when the parameters change. The model is shown examples, its loss is computed, and its parameters are adjusted. For a frontier model this takes months on tens of thousands of specialized chips, and costs hundreds of millions of dollars or more.
+**Inference** happens when you use those numbers to predict the time for a new ride. The distance changes, but the model’s parameters stay the same.
 
-**Inference** is when the trained model is used. The parameters are frozen. You give it an input, it computes an output. Every time you send a message to an AI assistant, you are running inference. Each run costs a tiny fraction of a cent, but across billions of requests, inference becomes a major cost of its own.
-
-<Callout type="caution">
-A common misconception is that chatbots "learn" from each conversation. A deployed model's parameters do not change when you talk to it. It may use your earlier messages as context within a conversation, and companies may later use conversations as training data for a future model, but inference itself does not update the weights.
+<Callout type="insight" title="Why can a chatbot remember my name?">
+The assistant can include earlier messages in the input it uses to answer you. That context can change its reply while the model’s parameters stay fixed. Using conversation data later to train a model would be a separate step.
 </Callout>
 
-## Generalization: the real goal
+<h2 id="generalization-the-real-goal">Will it work on a new ride?</h2>
 
-There is a trap in "minimize the loss." A model could achieve zero loss by memorizing every training example, like a student who memorizes the answer key. What we actually want is a model that performs well on examples it has **never seen**. This is called **generalization**, and it is the central problem of machine learning. You will study it in Track II. For now, hold onto the distinction: the loss on training data is a means; performance on new data is the end.
+Suppose you timed ten rides in a flat neighborhood. Your model fits those trips beautifully. How well would it predict a ride up a steep hill?
 
-<Callout type="history" title="All models are wrong">
-The statistician George Box wrote that "all models are wrong, but some are useful." A model is a simplification. Its value lies not in being true but in predicting well. Language models are a vivid example: they do not contain a rulebook of English or a database of facts, and yet their predictions are often extraordinarily useful.
-</Callout>
+Performance on new examples is called **generalization**. One way to test it is to set aside a few rides before training, then compare your predictions with what actually happened on those trips. If the model keeps underestimating hilly routes, you’ve found a clue about what to improve. You could try including the climb as another input.
 
-## Reading the corpus
+<h2 id="reading-the-corpus">Phrases you’ll see in AI reports</h2>
 
-| When a document says | It means |
+| When a report says | It means |
 | --- | --- |
-| "a 70B model" | A model with about 70 billion parameters |
-| "θ" or "the weights" | All of the model's trainable parameters |
-| "we train on X and evaluate on Y" | Parameters were fit to X; performance was measured on separate data Y |
-| "training loss" / "validation loss" | Loss on the data used for fitting, versus loss on held-out data |
-| "inference cost" | The cost of running the trained model to answer requests |
-| "open weights" | The trained parameters themselves are published for download |
+| “A 70B model” | A model with about 70 billion parameters |
+| “θ” or “the weights” | The adjustable numbers inside a model |
+| “We train on X and evaluate on Y” | The model learns from X and is tested on Y |
+| “Training loss” and “validation loss” | Error scores on the examples used to fit the model and on a separate set of examples |
+| “Inference cost” | The cost of running the trained model to answer requests |
+| “Open weights” | The trained parameters are available to download under the model’s license |

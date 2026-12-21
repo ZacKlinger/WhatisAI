@@ -17,10 +17,11 @@ export function LessonBookmark({ moduleId, resources }: { moduleId: string; reso
   if (!hydrated) return null;
   const remaining = resources.filter(id => !progress.studiedSources?.[`${moduleId}/${id}`]);
   const done = resources.length - remaining.length;
+  const practice = moduleId === 'welcome' ? '#bring-it-back' : '#visual-practice';
   return <div className="lesson-bookmark">
     <span aria-live="polite">{done} of {resources.length} sources studied</span>
     <progress aria-label="Sources studied" value={done} max={resources.length} />
-    {done > 0 && <a className="link" href={remaining.length ? `#source-${remaining[0]}` : '#visual-practice'}>
+    {done > 0 && <a className="link" href={remaining.length ? `#source-${remaining[0]}` : practice}>
       {remaining.length ? 'Resume at next source' : 'Continue to practice'}</a>}
   </div>;
 }

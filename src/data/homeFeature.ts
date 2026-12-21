@@ -1,9 +1,9 @@
 export const homeFeature = {
   signal: '2026-11-21-riemann-proof',
   headline: 'The Riemann hypothesis',
-  summary: 'In 1859, Riemann connected the spacing of prime numbers to the zeros of a function. Levent Alpöge and Claude found a proof that every nontrivial zero lies on one line. On November 21, the Lean and Mathlib communities verified it.',
+  summary: 'How can you check a mathematical proof that AI helped write? Levent Alpöge worked with Claude on a puzzle about prime numbers. The Lean and Mathlib communities checked his proof. Try tracing the curve to see why a few examples could never settle the question.',
   question: {
-    prompt: 'Suppose the curve crosses zero a trillion times where you expect. What would establish the result for every nontrivial zero?',
+    prompt: 'What if you checked a trillion examples and every one fit the pattern? What would show that the pattern holds in every case?',
     choices: [
       { id: 'samples', label: 'Plot another trillion crossings.', feedback: 'More crossings extend the sample. A zero beyond the sample could still behave differently.' },
       { id: 'proof', label: 'Check a proof of the exact mathematical statement.', feedback: 'The statement specifies every nontrivial zero. A valid proof covers them all.' },

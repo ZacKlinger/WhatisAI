@@ -100,12 +100,38 @@ try {
   // The primary action follows a learner from the first visit into their next lesson.
   await visit('');
   const plan = page.getByRole('region', { name: 'Your learning plan' });
+  assert.equal(await page.title(), 'How does AI work? · WhatisAI');
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://zacklinger.github.io/WhatisAI/');
+  const beforeDemo = await page.evaluate(() => localStorage.getItem('whatisai:progress:v1'));
+  const demo = page.getByRole('region', { name: 'What word comes next?' });
+  await demo.getByRole('radio', { name: 'Rainy' }).focus();
+  for (const word of ['sunglasses', 'gloves', 'umbrella']) {
+    await page.keyboard.press('ArrowRight');
+    assert.equal(await demo.locator('.leading [data-word]').textContent(), word);
+    assert.equal(await demo.locator('.value').evaluateAll(els => els.reduce((n, el) => n + parseInt(el.textContent), 0)), 10);
+  }
+  assert.equal(await page.evaluate(() => localStorage.getItem('whatisai:progress:v1')), beforeDemo);
   const first = plan.getByRole('link', { name: 'Start first lesson' });
   assert.equal(await first.getAttribute('href'), '/WhatisAI/learn/welcome/');
   await first.click();
-  await page.getByRole('button', { name: 'Mark lesson complete' }).waitFor();
+  const practice = page.locator('#visual-practice');
+  assert.equal(await practice.count(), 1);
+  assert(await practice.evaluate(e => !!(e.compareDocumentPosition(document.querySelector('#learn-with')) & Node.DOCUMENT_POSITION_FOLLOWING)));
+  await practice.scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => !document.querySelector('#visual-practice astro-island').hasAttribute('ssr'));
+  await practice.getByRole('button', { name: 'Next word', exact: true }).click();
+  assert.match(await practice.locator('[aria-live="polite"]').first().textContent(), /tonight at (six|eight|nine)/);
+  await page.locator('#source-brief').getByRole('button', { name: /^Mark as studied/ }).click();
+  await page.getByText('1 of 2 sources studied').waitFor();
   await visit('');
-  await plan.getByRole('link', { name: 'Resume lesson' }).click();
+  const resume = plan.getByRole('link', { name: 'Resume lesson' });
+  assert.equal(await resume.getAttribute('href'), '/WhatisAI/learn/welcome/#source-4d');
+  await resume.click();
+  await page.locator('#source-4d').getByRole('button', { name: /^Mark as studied/ }).click();
+  await page.getByText('2 of 2 sources studied').waitFor();
+  await visit('');
+  assert.equal(await resume.getAttribute('href'), '/WhatisAI/learn/welcome/#bring-it-back');
+  await resume.click();
   await page.getByRole('button', { name: 'Mark lesson complete' }).click();
   await visit('');
   const nextLesson = plan.getByRole('link', { name: 'Start next lesson' });
@@ -113,12 +139,47 @@ try {
   assert.equal(await plan.getByRole('progressbar').getAttribute('value'), '1');
   console.log('PASS homepage starts, resumes, and advances the learning plan');
   await page.evaluate(() => localStorage.removeItem('whatisai:progress:v1'));
+  // Try the welcome check on a phone, make one mistake, and review it.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await visit('learn/welcome/#mastery');
+  const quiz = page.locator('#mastery');
+  await quiz.getByRole('button', { name: 'Start', exact: true }).click();
+  const answer = async (choice, last = false) => {
+    if (choice) await quiz.getByRole('button', { name: choice }).click();
+    await quiz.getByRole('button', { name: '70%', exact: true }).click();
+    await quiz.getByRole('button', { name: last ? 'See results' : 'Next question' }).click();
+  };
+  await answer(/Ask it to sound more confident/);
+  await answer(/Did the test include/);
+  for (const [left, right] of [
+    [/Frontier lab/, /Publish a system card/], [/Independent evaluator/, /Run a separate test/],
+    [/EU AI Office/, /Explain how a law applies/], [/Labor economists/, /Study changes in pay/],
+  ]) {
+    await quiz.getByRole('button', { name: left }).click();
+    await quiz.getByRole('button', { name: right }).click();
+  }
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await answer();
+  await answer(/Trying to recall/);
+  await answer(/higher than their accuracy/, true);
+  await quiz.getByRole('heading', { name: 'Lesson mastered' }).waitFor();
+  assert.equal(await quiz.locator('.display').textContent(), '80%');
+  await quiz.locator('summary').click();
+  assert.match(await quiz.locator('details').innerText(), /library closes/);
+  await quiz.getByRole('button', { name: 'Retake' }).click();
+  await quiz.getByRole('heading', { name: 'Question 1 of 5' }).waitFor();
+  await page.reload({ waitUntil: 'networkidle' });
+  await quiz.getByText('Mastered · 80%', { exact: true }).waitFor();
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  console.log('PASS first lesson quiz, matching, feedback, mastery, retake and saved score');
+
   // A story, its question, and its deeper lesson stay connected without grading progress.
   await visit('');
   await page.locator('.story-question').waitFor();
   const beforeStory = await page.evaluate(() => localStorage.getItem('whatisai:progress:v1'));
   const explanation = page.getByRole('button', { name: 'See the explanation' });
   assert(await explanation.isDisabled());
+  await page.locator('#latest').scrollIntoViewIfNeeded();
   const height = page.getByRole('slider', { name: 'Height t' });
   await height.fill('0');
   await page.getByRole('button', { name: 'Find next zero' }).click();
@@ -336,10 +397,19 @@ try {
     }
     await visit(''); await shot(`homepage-${width}`);
     if (width <= 390) {
+      const primary = await plan.locator('.btn-primary').boundingBox();
+      const options = await demo.locator('.weather-options').boundingBox();
+      assert(primary && primary.y + primary.height <= 480, `mobile lesson action within reach at ${width}px`);
+      assert(options && options.y + options.height <= 800, `mobile experiment within reach at ${width}px`);
+      await page.locator('#latest').evaluate(el => el.scrollIntoView({ block: 'start' }));
       const graph = await page.locator('.zeta-trace svg').boundingBox();
-      assert(graph && graph.y + graph.height <= 600, `mobile graph visible on arrival at ${width}px`);
+      assert(graph && graph.y >= 0 && graph.y + graph.height <= 730, `mobile graph visible within the featured story at ${width}px`);
     }
     if (width <= 920) {
+      await page.getByRole('button', { name: 'Open menu' }).click();
+      await page.getByRole('button', { name: 'Close menu' }).waitFor();
+      await page.keyboard.press('Escape');
+      assert.equal(await page.locator(':focus').getAttribute('id'), 'menu-toggle');
       await page.getByRole('button', { name: 'Open menu' }).click();
       await page.locator('#mobile-menu').getByRole('link', { name: 'Explore', exact: true }).click();
       await page.getByRole('heading', { name: 'What do you want to make sense of?' }).waitFor();

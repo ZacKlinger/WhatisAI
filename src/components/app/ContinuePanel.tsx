@@ -1,3 +1,4 @@
+import ActivityCalendar from './ActivityCalendar';
 import { brier, dueReviews, isDone, streakDays } from '@/lib/progress';
 import { useHydrated, useProgress } from '@/lib/useProgress';
 import { goalPlan } from '@/lib/goals.mjs';
@@ -28,25 +29,37 @@ export default function ContinuePanel({ modules, base, returningOnly = false, la
     const sources = modules.find(m => m.id === lesson?.id)?.sources ?? [];
     const studied = (id: string) => p.studiedSources?.[`${lesson?.id}/${id}`];
     const nextSource = sources.find(id => !studied(id));
-    const bookmark = resume && sources.some(studied) ? (nextSource ? `#source-${nextSource}` : '#visual-practice') : '';
+    const practice = lesson?.id === 'welcome' ? '#bring-it-back' : '#visual-practice';
+    const bookmark = resume && sources.some(studied) ? (nextSource ? `#source-${nextSource}` : practice) : '';
     const action = resume ? 'Resume lesson' : fresh && completed === 0 ? 'Start first lesson' : 'Start next lesson';
-    return <div className="plan-card">
-      <div className="plan-lesson">
-        <span className="small muted">{lesson ? `${resume ? 'In progress' : 'Up next'} · ${lesson.minutes} min` : 'Complete'}</span>
-        <h2>{lesson?.title ?? (plan ? 'You reached your goal' : 'You finished the learning path')}</h2>
+    if (fresh && !plan && lesson) {
+      return <div className="first-visit">
+        <h1>How does <em>AI</em> work?</h1>
+        <p className="intro">See how a chatbot picks its next word. Learn why it can sound confident and still be wrong, and how to check its answers.</p>
+        <div className="plan-actions">
+          <a className="btn btn-primary" href={`${base}/learn/${lesson.id}/`}>Start first lesson <span aria-hidden="true">→</span></a>
+          <a className="link" href="#choose-path">Pick a topic</a>
+        </div>
+        <p className="start-note">Free · No sign-up or coding needed</p>
+      </div>;
+    }
+    return <div className="returning">
+      <p className="resume-label">{lesson ? `${resume ? 'In progress' : 'Up next'} · ${lesson.minutes} min` : 'Complete'}</p>
+      <h1>{lesson?.title ?? (plan ? 'You reached your goal' : 'You finished the learning path')}</h1>
+      <div className="plan-actions">
         {lesson
-          ? <a className="btn btn-primary" href={`${base}/learn/${lesson.id}/${bookmark}`}>{action}</a>
+          ? <a className="btn btn-primary" href={`${base}/learn/${lesson.id}/${bookmark}`}>{action} <span aria-hidden="true">→</span></a>
           : <a className="btn btn-primary" href={`${base}/review/`}>Review what you learned</a>}
+        <a className="link" href={`${base}/path/`}>View full path</a>
       </div>
-      <div className="plan-outline">
-        <strong>{plan?.type.title ?? 'Full learning path'}</strong>
-        <progress aria-label="Learning plan progress" value={completed} max={total} />
-        <a className="link small muted" href={`${base}/progress/`} aria-label={`Your progress, ${completed} of ${total} lessons ${plan ? 'verified' : 'complete'}`}>{completed} of {total} lessons {plan ? 'verified' : 'complete'}</a>
-        <nav className="small" aria-label="Learning plan options">
-          <a className="link" href={`${base}/path/`}>View full path</a>
+      <div className="plan-progress small">
+        <div className="row">
+          <a className="link" href={`${base}/progress/`}>{completed} of {total} lessons {plan ? 'verified' : 'complete'}</a>
           <a className="link" href={`${base}/progress/#goals`}>{plan ? 'View your goal' : 'Set a goal'}</a>
-        </nav>
+        </div>
+        <progress aria-label="Learning plan progress" value={completed} max={total} />
       </div>
+      <ActivityCalendar base={base} />
     </div>;
   }
   const goalSummary = currentGoal ? <a className="card card-soft hoverable" style={{ display: 'block', marginBottom: 20 }} href={`${base}/progress/#goals`}>

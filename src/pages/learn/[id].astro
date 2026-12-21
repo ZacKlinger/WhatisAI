@@ -23,6 +23,7 @@ export async function getStaticPaths() {
 const { entry, prev, next } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
+const welcome = entry.id === 'welcome';
 const track = trackById[d.track];
 const modules = await getModules();
 const titles = Object.fromEntries(modules.map((m) => [m.id, m.data.title]));
@@ -38,15 +39,18 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
   <div class="read-progress" aria-hidden="true"><span id="read-bar"></span></div>
 
   <header class={`module-hero aura ${track.aura}`}>
-    <div class="container-read" style="padding-block: clamp(48px, 8vw, 96px) clamp(36px, 5vw, 56px);">
+    <div class="container-read" style="padding-block: clamp(24px, 4vw, 52px) clamp(24px, 4vw, 44px);">
       <a href={url(`/path/#${track.id}`)} class="eyebrow" style="color:var(--fg)">
-        <span>Track {track.numeral} · {track.title}</span><span class="faint">·</span><span class="muted">Module {position} of {inTrack.length}</span>
+        <span>{track.title}</span><span aria-hidden="true">/</span><span>Lesson {position} of {inTrack.length}</span>
       </a>
       <h1 style="margin-top:14px">{d.title}</h1>
-      <p class="lead" style="margin:16px 0 0;color:var(--fg);opacity:.78">{d.summary}</p>
+      <p class="lead" style="margin:16px 0 0;color:var(--fg)">{d.summary}</p>
       <div class="row small" style="margin-top:22px;gap:8px">
-        <span class="pill" style="background:color-mix(in srgb,var(--bg) 55%,transparent)">{d.minutes} min</span>
-        <span class="pill" style="background:color-mix(in srgb,var(--bg) 55%,transparent)">{levelLabel}</span>
+        {welcome ? <span>2 min to try it · {d.minutes} min for the full lesson</span> : <>
+          <span>{d.minutes} min · {levelLabel}</span>
+          <span aria-hidden="true">·</span>
+          <a href="#supporting-notes" class="link">Read the explanation</a>
+        </>}
       </div>
     </div>
   </header>
@@ -55,21 +59,26 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
     <aside class="module-side hide-sm">
         <nav class="toc" aria-label="On this page">
           <div class="xsmall faint" style="margin-bottom:8px;padding-left:12px">On this page</div>
-          <a href="#learn-with" data-slug="learn-with">Curated learning sequence</a>
+          {welcome && <>
+            <a href="#supporting-notes" data-slug="supporting-notes">The library example</a>
+            <a href="#visual-practice" data-slug="visual-practice">Try the model</a>
+            <a href="#what-fluency-means" data-slug="what-fluency-means">Check a claim</a>
+          </>}
+          <a href="#learn-with" data-slug="learn-with">{welcome ? 'Watch the videos' : 'Learning materials'}</a>
           <a href="#bring-it-back" data-slug="bring-it-back">Put it into words</a>
-          <a href="#supporting-notes" data-slug="supporting-notes">Notes & simulations</a>
-          <a href="#mastery" data-slug="mastery">Mastery check</a>
+          {!welcome && <a href="#supporting-notes" data-slug="supporting-notes">Notes & simulations</a>}
+          <a href="#mastery" data-slug="mastery">Check your understanding</a>
+          {d.keyTerms.length > 0 && <a href="#terms" data-slug="terms">Key terms</a>}
         </nav>
     </aside>
 
     <article class="module-main">
-      <div style="margin-block:28px 8px">
-        <ModuleStatus client:load id={entry.id} prerequisites={d.prerequisites} titles={titles} base={base} />
-      </div>
+      {welcome && <section class="welcome-lesson prose" id="supporting-notes" aria-label="The library example">
+        <Content components={mdxComponents} />
+      </section>}
 
-      <ActivityCalendar client:load base={base} />
       <details class="lesson-objectives">
-        <summary>Lesson objectives</summary>
+        <summary>What you’ll learn</summary>
         <ul class="objectives">
           {d.objectives.map((o) => <li>{o}</li>)}
         </ul>
@@ -77,17 +86,22 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
 
       <LearningSequence moduleId={entry.id} />
       <FluencyPractice moduleId={entry.id} />
-      <details class="supporting-notes" id="supporting-notes">
-        <summary><strong>Supporting notes & simulations</strong><span class="small muted">Open for a worked explanation, extra context, or hands-on practice.</span></summary>
+      {!welcome && <details class="supporting-notes" id="supporting-notes">
+        <summary><strong>Notes & simulations</strong><span class="small muted">Open for a worked explanation, extra context, or hands-on practice.</span></summary>
         <div class="prose"><Content components={mdxComponents} /></div>
-      </details>
+      </details>}
 
-      <section style="margin-top:56px">
-        <MasteryCheck client:visible moduleId={entry.id} items={items[entry.id] ?? []} nextHref={next ? moduleUrl(next.id) : undefined} nextTitle={next?.data.title} />
+      <section class="lesson-finish" id="mastery" aria-labelledby="finish-heading">
+        <h2 class="h3" id="finish-heading">Check your understanding</h2>
+        <p class="small muted finish-instructions">Try the questions below or mark the lesson complete and move on. You can come back for practice anytime.</p>
+        <noscript><p>The interactive questions and saved progress need JavaScript. You can still read the lesson, visit its sources and continue to the next lesson.</p></noscript>
+        <ModuleStatus client:load id={entry.id} prerequisites={d.prerequisites} titles={titles} base={base} next={next?.id} />
+        <MasteryCheck client:load moduleId={entry.id} items={items[entry.id] ?? []} nextHref={next ? moduleUrl(next.id) : undefined} nextTitle={next?.data.title} />
       </section>
 
+      <ActivityCalendar client:load base={base} />
       {d.keyTerms.length > 0 && (
-        <section style="margin-top:64px">
+        <section id="terms" style="margin-top:48px">
           <h2 class="h3">Key terms</h2>
           <dl class="terms">
             {d.keyTerms.map((t) => (
@@ -117,7 +131,7 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
 
       {signals.length > 0 && (
         <section style="margin-top:56px">
-          <h2 class="h3">In the world now</h2>
+          <h2 class="h3">Related stories</h2>
           <div class="grid" style="gap:10px;margin-top:16px">
             {signals.map((s) => (
               <a class="card hoverable" href={url(`/signals/${s.id}/`)} style="padding:18px 20px">
@@ -131,7 +145,7 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
 
       {unlocks.length > 0 && (
         <p class="small muted" style="margin-top:24px">
-          Unlocks: {unlocks.map((u, i) => <><a class="link" href={moduleUrl(u.id)}>{u.data.title}</a>{i < unlocks.length - 1 ? ', ' : ''}</>)}.
+          More lessons that build on this one — {unlocks.map((u, i) => <><a class="link" href={moduleUrl(u.id)}>{u.data.title}</a>{i < unlocks.length - 1 ? ', ' : ''}</>)}.
         </p>
       )}
 
@@ -154,6 +168,20 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
 </BaseLayout>
 
 <style>
+  .module-hero .eyebrow { flex-wrap: wrap; }
+  .module-hero .eyebrow:hover { text-decoration: underline; }
+  .welcome-lesson { margin-top: clamp(24px, 4vw, 42px); }
+  .welcome-lesson :global(> p:nth-child(2)) { font: 480 clamp(1.5rem, 3vw, 2.25rem)/1.25 var(--font-serif); letter-spacing: -.026em; margin-top: 12px; }
+  .welcome-lesson :global(h2) { margin-top: 1.6em; }
+  .welcome-lesson :global(.keyidea) { margin-top: 24px; }
+  :global(.no-js) .finish-instructions,
+  :global(.no-js) .lesson-finish :global(astro-island),
+  :global(.no-js) .welcome-lesson :global(.item-view),
+  :global(.no-js) .welcome-lesson :global(#visual-practice button),
+  :global(.no-js) .welcome-lesson :global(#visual-practice .controls) { display: none; }
+  .lesson-finish { margin-block: 42px 24px; }
+  .lesson-finish > p { margin: 10px 0 18px; }
+  #mastery, #terms, #supporting-notes { scroll-margin-top: calc(var(--nav-h) + 24px); }
   .module-hero { border-bottom: 1px solid var(--line); }
   .module-grid { display: grid; grid-template-columns: 220px minmax(0, var(--read)) 1fr; gap: 48px; }
   .module-side { padding-top: 40px; }
@@ -163,7 +191,7 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
   .supporting-notes summary span { display: block; margin-top: 8px; }
   .supporting-notes[open] summary { margin-bottom: 28px; }
   @media (max-width: 1100px) { .module-grid { grid-template-columns: minmax(0, 1fr); max-width: calc(var(--read) + 2 * var(--gutter)); } .module-side { display: none; } }
-  .lesson-objectives { margin-top: 14px; color: var(--fg-2); }
+  .lesson-objectives { margin-top: 28px; color: var(--fg-2); }
   .lesson-objectives summary { cursor: pointer; width: fit-content; }
   .lesson-objectives[open] summary { margin-bottom: 10px; }
   .objectives { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
@@ -177,7 +205,11 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
   .sources li::marker { color: var(--fg-3); font-size: 0.86rem; }
   .source-title { font-weight: 550; text-decoration: underline; text-decoration-color: var(--line-3); text-underline-offset: 3px; }
   .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 56px; }
-  .pager .card { padding: 18px 20px; }
+  .pager .card { padding: 18px 20px; overflow-wrap: anywhere; }
+  @media (max-width: 550px) {
+    .pager { grid-template-columns: minmax(0, 1fr); }
+    .pager > span { display: none; }
+  }
 </style>
 
 <script>

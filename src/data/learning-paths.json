@@ -9,11 +9,11 @@
       {
         "resource": "4d",
         "minutes": 12,
-        "focus": "Watch the 4D overview. Pick one decision a person makes before generation and one they make afterward."
+        "focus": "Think of a message you might ask a chatbot to draft. What should you decide before it starts? What would you check before sending it?"
       }
     ],
     "practiceMinutes": 6,
-    "reflection": "What can you now explain about AI, and which claim would you still need evidence to judge?"
+    "reflection": "A chatbot says the library closes at eight. Why might it have picked that time? How could you check before you leave home?"
   },
   "history-of-ai": {
     "steps": [

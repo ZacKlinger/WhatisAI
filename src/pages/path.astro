@@ -29,29 +29,34 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advanced', 'Frontier'];
 ---
 
-<BaseLayout title="The path" description="Every module on the path to mastery of AI, from first principles to the frontier research corpus." active="path">
-  <section class="container" style="padding-top:clamp(48px,8vw,96px)">
-    <h1 style="max-width:18ch">Ten tracks. One climb.</h1>
-    <p class="lead" style="margin-top:16px;max-width:60ch">Learn through curated videos, visual explanations, interactive tools, and original research. Follow the sequence, then test what you can explain.</p>
-    <section class="course-time" aria-labelledby="course-time-title">
-      <h2 class="h3" id="course-time-title">About {studyDuration(total)} from start to finish</h2>
-      <p>{modules.length} lessons · About {Math.ceil(total / 300)} weeks at 5 hours a week</p>
-      <div class="time-bar" aria-hidden="true">{formats.map(f => <span style={{ flex: f.minutes, background: f.color }} />)}</div>
-      <ul>{formats.map(f => <li><i aria-hidden="true" style={{ background: f.color }} />{f.label} <strong>{studyDuration(f.minutes)}</strong></li>)}</ul>
-      <p class="small muted">Estimates cover the assigned excerpts, exploration, reflection and mastery checks. Optional notes, full-length sources and later review add time.</p>
-    </section>
-    <p class="small muted" style="margin-top:16px">Here to use AI in your own work? <a class="link" href={moduleUrl('ai-fluency')}>Start with the 4Ds: Delegation, Description, Discernment, and Diligence →</a></p>
-    <div class="row" style="margin-top:24px;flex-wrap:wrap">
-      <a class="btn btn-primary" href={moduleUrl(modules[0].id)}>Start</a>
-      <a class="btn btn-ghost" href={url('/placement/')}>Placement exam</a>
-      <a class="btn btn-ghost" href={url('/progress/#goals')}>Set a learning goal</a>
+<BaseLayout title="All lessons" description="Start with a real example of how a chatbot works, or browse AI lessons by topic. You can learn at your own pace and come back anytime." active="path">
+  <section class="container course-start">
+    <h1>All lessons</h1>
+    <p class="lead">New to AI? Start with a two-minute example about a library’s closing time. You can follow the lessons in order or jump to a topic that interests you.</p>
+    <div class="row">
+      <a class="btn btn-primary" href={moduleUrl(modules[0].id)}>Start first lesson</a>
+      <a class="btn btn-ghost" href={url('/explore/')}>Explore by interest</a>
+      <a class="link small" href={url('/progress/#goals')}>Set a learning goal</a>
     </div>
-  </section>
-
-  <section class="container section-tight">
-    <div class="card" style="padding:clamp(12px,2vw,24px)">
+    <nav class="topics" aria-label="Jump to a topic">
+      {tracks.map(t => <a class="chip" href={`#${t.id}`}>{t.title}</a>)}
+    </nav>
+    <details class="course-tools">
+      <summary>Course length and study time</summary>
+      <section class="course-time" aria-labelledby="course-time-title">
+        <h2 class="h3" id="course-time-title">About {studyDuration(total)} from start to finish</h2>
+        <p>{modules.length} lessons · About {Math.ceil(total / 300)} weeks at 5 hours a week</p>
+        <div class="time-bar" aria-hidden="true">{formats.map(f => <span style={{ flex: f.minutes, background: f.color }} />)}</div>
+        <ul>{formats.map(f => <li><i aria-hidden="true" style={{ background: f.color }} />{f.label} <strong>{studyDuration(f.minutes)}</strong></li>)}</ul>
+        <p class="small muted">Estimates include selected sections of each source and time for practice. Exploring full sources, extra notes or later review will take longer.</p>
+      </section>
+    </details>
+    <details class="course-tools">
+      <summary>See how the lessons connect</summary>
+      <p class="small muted">Each dot opens a lesson. Lines connect it to the earlier lessons it builds on.</p>
       <Constellation client:visible modules={summaries} tracks={tracks.map((t) => ({ id: t.id, numeral: t.numeral, title: t.title }))} base={base} />
-    </div>
+    </details>
+    <p class="small muted">Already know the basics? <a class="link" href={url('/placement/')}>Try the optional placement quiz</a>.</p>
   </section>
 
   <section class="container">
@@ -74,12 +79,12 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
               <li>
                 <a href={moduleUrl(m.id)} class="module-row" data-module={m.id}>
                   <span class="idx mono">{String(i + 1).padStart(2, '0')}</span>
-                  <span class="status-dot" data-status-for={m.id}></span>
+                  <span class="status-dot" aria-hidden="true" data-status-for={m.id}></span>
                   <span class="mr-body">
-                    <span class="mr-title">{m.data.title}</span>
+                    <span class="mr-title">{m.data.title}<span class="lesson-status sr-only"></span></span>
                     <span class="mr-summary">{m.data.summary}</span>
                   </span>
-                  <span class="mr-meta xsmall faint hide-sm">{levelLabel[m.data.level]} · {m.data.minutes} min</span>
+                  <span class="mr-meta small muted">{levelLabel[m.data.level]} · {m.data.minutes} min</span>
                 </a>
               </li>
             ))}
@@ -91,13 +96,30 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
 </BaseLayout>
 
 <style>
-  .course-time { margin-block: 26px; max-width: 780px; padding-block: 20px; border-block: 1px solid var(--line-2); }
+  .course-start { padding-top: clamp(30px, 4vw, 60px); }
+  .course-start .lead { max-width: 60ch; margin: 16px 0 24px; }
+  .course-start .row { gap: 12px 18px; }
+  .topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 32px 0 24px; }
+  .topics a { min-height: 42px; font-size: .9rem; }
+  .course-tools { border-top: 1px solid var(--line-2); padding-block: 4px; }
+  .course-tools:last-of-type { border-bottom: 1px solid var(--line-2); }
+  .course-tools summary { cursor: pointer; padding-block: 10px; font-weight: 520; }
+  .course-time { max-width: 780px; padding-block: 16px; }
+  @media (max-width: 600px) {
+    .topics { margin: 24px 0 18px; gap: 6px; }
+    .topics a { font-size: .84rem; padding-inline: 12px; }
+    .track-section .module-row { grid-template-columns: 12px minmax(0, 1fr); padding-inline: 0; gap: 10px; }
+    .module-row .idx { display: none; }
+    .module-row .mr-meta { display: block; grid-column: 2; }
+    .track-section .track-banner-inner { grid-template-columns: 1fr; padding: 24px; }
+    .track-section .numeral { display: none; }
+  }
   .course-time p { margin: 8px 0 0; }
   .time-bar { display: flex; gap: 3px; overflow: hidden; height: 12px; border-radius: 3px; margin-block: 18px 12px; }
   .course-time ul { display: flex; gap: 8px 18px; flex-wrap: wrap; padding: 0; list-style: none; margin: 0 0 12px; }
   .course-time li { font-size: .88rem; }
   .course-time i { display: inline-block; width: .65rem; height: .65rem; margin-right: 5px; border-radius: 2px; }
-  .track-section { margin-top: clamp(48px, 7vw, 88px); scroll-margin-top: calc(var(--nav-h) + 16px); }
+  .track-section { margin-top: clamp(30px, 5vw, 64px); scroll-margin-top: calc(var(--nav-h) + 16px); }
   .track-banner { border-radius: var(--radius-lg); color: #0d0d0d; }
   :global(:root[data-theme='dark']) .track-banner { color: #f2f2f4; }
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .track-banner { color: #f2f2f4; } }
@@ -113,14 +135,17 @@ const levelLabel = ['', 'Foundational', 'Introductory', 'Intermediate', 'Advance
 </style>
 
 <script>
-  try {
-    const raw = localStorage.getItem('whatisai:progress:v1');
-    if (raw) {
-      const s = JSON.parse(raw);
-      document.querySelectorAll<HTMLElement>('[data-status-for]').forEach((el) => {
-        const st = s.modules?.[el.dataset.statusFor!]?.status;
-        if (st) el.classList.add(st);
-      });
-    }
-  } catch {}
+  import { getState, subscribe } from '@/lib/progress';
+  const reflectProgress = () => {
+    const { modules } = getState();
+    document.querySelectorAll<HTMLElement>('[data-status-for]').forEach((dot) => {
+      const status = modules[dot.dataset.statusFor!]?.status;
+      dot.className = status ? `status-dot ${status}` : 'status-dot';
+      dot.title = status === 'placed' ? 'Placed out' : status === 'started' ? 'In progress' : status ?? '';
+      const label = dot.nextElementSibling?.querySelector('.lesson-status');
+      if (label) label.textContent = dot.title ? ` · ${dot.title}` : '';
+    });
+  };
+  reflectProgress();
+  subscribe(reflectProgress);
 </script>

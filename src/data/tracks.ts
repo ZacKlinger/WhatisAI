@@ -11,16 +11,16 @@ export const tracks: Track[] = [
   {
     id: 't0',
     numeral: '0',
-    title: 'Prologue',
+    title: 'Getting started',
     aura: 'aura-t0',
-    outcome: 'Orient yourself in AI, read a paper in three passes, and use the 4Ds to guide practical collaboration.',
+    outcome: 'Try a tiny chatbot, trace how AI developed and learn what to check before using an answer.',
   },
   {
     id: 't1',
     numeral: 'I',
     title: 'Foundations',
     aura: 'aura-t1',
-    outcome: 'Read the equations and charts in an ML paper without flinching.',
+    outcome: 'Learn how graphs, numbers and simple equations help explain what a model does.',
   },
   {
     id: 't2',

@@ -1,0 +1,93 @@
+---
+/* Counts in three illustrative sets of ten sentences. No model or network
+   request is needed. Keep word order fixed so comparisons are easy to follow. */
+const words = ['umbrella', 'sunglasses', 'gloves'];
+const examples = [
+  { weather: 'rainy', counts: [8, 1, 1] },
+  { weather: 'sunny', counts: [2, 7, 1] },
+  { weather: 'snowy', counts: [1, 3, 6] },
+];
+const first = examples[0];
+---
+<section class="next-word" aria-labelledby="next-word-title">
+  <h2 id="next-word-title">What word comes next?</h2>
+  <p class="sentence">“It’s <em data-weather>{first.weather}</em>. I’ll bring my <span class="blank" aria-label="blank">___</span>”</p>
+  <fieldset>
+    <legend>Change the weather to see the guesses shift.</legend>
+    <div class="weather-options">
+      {examples.map(({ weather, counts }, i) => (
+        <label>
+          <input class="sr-only" type="radio" name="weather" value={weather} checked={i === 0} data-counts={JSON.stringify(counts)} />
+          <span>{weather}</span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+  <ul aria-label="Next word in ten made-up examples">
+    {words.map((word, i) => (
+      <li class:list={{ leading: i === 0 }}>
+        <span data-word>{word}</span>
+        <span aria-hidden="true" class="track"><span class="fill" style={`width:${first.counts[i] * 10}%`}></span></span>
+        <span class="value">{first.counts[i]} in 10</span>
+      </li>
+    ))}
+  </ul>
+  <p class="explanation" aria-live="polite" aria-atomic="true"><span data-result>In our made-up rainy-day examples, “umbrella” comes up most often.</span> A chatbot also learns from patterns in text.</p>
+</section>
+
+<script>
+  const demo = document.querySelector<HTMLElement>('.next-word')!;
+  const rows = Array.from(demo.querySelectorAll('li'));
+  for (const option of demo.querySelectorAll<HTMLInputElement>('input[name="weather"]')) {
+    const show = () => {
+      const counts: number[] = JSON.parse(option.dataset.counts!);
+      const best = counts.indexOf(Math.max(...counts));
+      const word = rows[best].querySelector('[data-word]')!.textContent;
+      demo.querySelector('[data-weather]')!.textContent = option.value;
+      rows.forEach((row, index) => {
+        row.classList.toggle('leading', index === best);
+        row.querySelector<HTMLElement>('.fill')!.style.width = counts[index] * 10 + '%';
+        row.querySelector('.value')!.textContent = counts[index] + ' in 10';
+      });
+      demo.querySelector('[data-result]')!.textContent =
+        `In our made-up ${option.value}-day examples, “${word}” comes up most often.`;
+    };
+    if (option.checked) show();
+    option.addEventListener('change', show);
+  }
+</script>
+
+<style>
+  .next-word { min-width: 0; background: var(--bg-elev); padding: clamp(22px, 3.2vw, 40px); border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 15px 50px -22px #31296d38; }
+  h2 { font-size: 1rem; font-weight: 600; letter-spacing: -.02em; }
+  .sentence { font: 460 clamp(1.5rem, 2.4vw, 2.08rem)/1.26 var(--font-serif); letter-spacing: -.038em; margin: 16px 0 22px; text-wrap: balance; }
+  .sentence em, .blank, .leading { color: var(--ink); }
+  .sentence em { font-weight: 560; }
+  .blank { letter-spacing: 0; }
+  fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+  :global(.no-js) fieldset { display: none; }
+  legend, .explanation { font-size: .9rem; line-height: 1.55; color: var(--fg-2); }
+  legend { padding: 0; margin-bottom: 10px; }
+  .weather-options { display: flex; background: var(--bg-muted); padding: 4px; gap: 4px; border-radius: 13px; }
+  label { flex: 1; cursor: pointer; }
+  label span { min-height: 44px; display: grid; place-items: center; border-radius: 10px; font-size: .92rem; font-weight: 510; text-transform: capitalize; }
+  label:hover span { background: var(--line); }
+  input:checked + span { background: var(--ink); color: var(--bg); }
+  input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
+  ul { list-style: none; margin: 24px 0; padding: 0; display: grid; gap: 12px; }
+  li { display: grid; grid-template-columns: 5.75rem 1fr auto; align-items: center; gap: 14px; font-size: .91rem; }
+  .leading { font-weight: 620; }
+  .track, .fill { height: 12px; border-radius: 4px; display: block; }
+  .track { background: var(--bg-muted); }
+  .fill { background: color-mix(in srgb, var(--ink) 55%, var(--bg-elev)); transition: width .42s var(--ease), background .25s; }
+  .leading .fill { background: var(--ink); }
+  .value { font-variant-numeric: tabular-nums; font-size: .85rem; }
+  .explanation { margin: 0; padding-top: 16px; border-top: 1px solid var(--line-2); }
+  @media (max-width: 540px) {
+    .next-word { padding: 20px; border-radius: 18px; }
+    .sentence { margin: 12px 0 16px; }
+    ul { margin: 18px 0; gap: 8px; }
+    li { gap: 8px; font-size: .875rem; grid-template-columns: 5.25rem 1fr auto; }
+    .explanation, legend { font-size: .85rem; }
+  }
+</style>

@@ -282,12 +282,13 @@
     "reviewed": "2026-10-29"
   },
   "nist": {
-    "title": "AI Risk Management Framework",
+    "title": "AI Risk Management Framework 1.0",
     "creator": "NIST",
     "kind": "policy",
-    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-    "note": "Official framework and supporting materials. Separate voluntary guidance from legal obligations.",
-    "reviewed": "2026-10-29"
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf#page=25",
+    "note": "See Figure 5 on printed page 20 for the four functions in the 2023 framework.",
+    "reviewed": "2026-12-21",
+    "alternativeUrl": "https://www.nist.gov/itl/ai-risk-management-framework"
   },
   "eu": {
     "title": "AI Act",
@@ -350,18 +351,18 @@
     "creator": "Brynjolfsson, Rock & Syverson · NBER",
     "kind": "paper",
     "url": "https://www.nber.org/papers/w25148",
-    "note": "Working-paper landing page and paper link; some downloads may depend on provider access.",
-    "reviewed": "2026-10-29",
-    "alternativeUrl": "https://www.nber.org/system/files/working_papers/w25148/w25148.pdf"
+    "note": "The alternative is the full working paper hosted by MIT. Begin with the abstract and introduction.",
+    "reviewed": "2026-12-21",
+    "alternativeUrl": "https://ide.mit.edu/sites/default/files/publications/jcurve.pdf"
   },
   "work": {
     "title": "Generative AI at Work",
     "creator": "Brynjolfsson, Li & Raymond · NBER",
     "kind": "paper",
     "url": "https://www.nber.org/papers/w31161",
-    "note": "Study of a specific customer-support setting; check who benefits and how performance was measured.",
-    "reviewed": "2026-10-29",
-    "alternativeUrl": "https://www.nber.org/system/files/working_papers/w31161/w31161.pdf"
+    "note": "The alternative is the authors’ paper on arXiv. Compare the results for new and experienced customer support staff.",
+    "reviewed": "2026-12-21",
+    "alternativeUrl": "https://arxiv.org/pdf/2304.11771"
   },
   "chinchilla": {
     "title": "Training Compute-Optimal Large Language Models",

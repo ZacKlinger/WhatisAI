@@ -1,24 +1,28 @@
 ---
-title: How to master a moving field
+title: What is AI, and how can you tell when it’s right?
 track: t0
 order: 1
-summary: What fluency in AI actually means, who shapes the field, and how this path is designed to get you there.
+summary: Try predicting the next word in a sentence. Then use four questions to check a claim about what AI can do.
 minutes: 14
 level: 1
 prerequisites: []
 objectives:
-  - Define what it means to read the AI research corpus fluently, as four concrete questions.
-  - Name the main kinds of institutions that produce the field's documents and what each one wants.
-  - Explain the learning science behind mastery checks, confidence wagers, and spaced review.
+  - Explain why a chatbot can give a convincing answer that turns out to be wrong.
+  - Ask four questions about a claim and identify who made it.
+  - Use practice questions to see what you remember and how sure you are.
 keyTerms:
+  - term: Language model
+    def: A system that learns patterns in language. A chatbot uses one to predict what text could come next.
+  - term: Token
+    def: A piece of text a model works with, such as a word, part of a word, or punctuation.
   - term: Frontier model
-    def: One of the most capable general-purpose AI models in existence at a given moment, typically trained with the largest compute budgets.
+    def: One of the most capable general-purpose AI models at a particular time.
   - term: Frontier lab
-    def: An organization that trains frontier models, such as Anthropic, OpenAI, or Google DeepMind.
+    def: An organization that builds frontier models.
   - term: Retrieval practice
-    def: Learning by recalling information from memory rather than re-reading it. One of the most robust findings in cognitive science.
+    def: Trying to recall something from memory before looking up the answer.
   - term: Calibration
-    def: The match between how confident you are and how often you are right. A calibrated person who says "70% sure" is right about 70% of the time.
+    def: How closely your confidence matches your accuracy over many answers.
 sources:
   - title: "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention"
     authors: Roediger & Karpicke
@@ -40,86 +44,76 @@ sources:
     org: PNAS
     year: 2014
     url: https://doi.org/10.1073/pnas.1319030111
-updated: 2026-10-25
+updated: 2026-12-21
 ---
 
 import QuickCheck from '@/components/quiz/QuickCheck';
+import Decoder from '@/components/interactive/Decoder';
 
-Every week, a new paper, system card, or policy text claims something important about artificial intelligence. Most people meet these claims secondhand, compressed into a headline. This path exists so that you can meet them firsthand: open the original document on the morning it appears, and understand it well enough to judge it.
+Try finishing this sentence in your head.
 
-That is a high bar, and a reachable one. The field's documents are written in a dialect, but it is a learnable dialect, built from perhaps a few hundred core ideas. You will learn those ideas in order, practice them until they are yours, and then read the real thing.
+**“The library closes tonight at ___.”**
+
+Maybe you picked six. Maybe you picked eight. Both sound reasonable. To know which one is right, you’d need to check the hours for that particular library.
+
+**Artificial intelligence (AI)** is a broad name for computer systems that can do things like recognize speech, sort photos, or write a reply. A chatbot uses a kind of AI called a **language model**. It learns patterns from examples of text, then uses those patterns to predict what could come next, one piece at a time. Each piece is called a **token**. It can be a word, part of a word, or a punctuation mark.
+
+**Try it yourself.** Guess how this tiny model will finish the library sentence, then choose **Next word**. Each percentage tells you how likely the model is to pick that word. Does the most likely choice have to be true?
+
+<div id="visual-practice"><Decoder client:load /></div>
+
+<KeyIdea track="t0">A chatbot can write a perfectly natural sentence about a library it has never looked up. If you’re about to make the trip, check the library’s own hours.</KeyIdea>
 
 ## What fluency means
 
-Fluency is not knowing every acronym. It is being able to answer four questions about any document in the field, quickly and correctly:
+Imagine a headline says **“AI answers 90% of customer questions correctly.”** Would you let it answer questions for your library? Here’s how to check the claim in this made-up example.
 
-1. **What is claimed?** Not what the headline says, but what the authors actually assert, with its qualifiers intact.
-2. **How was it measured?** What experiment, benchmark, dataset, or legal mechanism stands behind the claim.
-3. **How strong is the evidence?** Whether the effect is large relative to its noise, whether the comparison is fair, and what the authors could not rule out.
-4. **What follows from it?** For technology, for safety, for work, for policy, and for what you should believe next.
+1. **What did the authors claim?** Their chatbot answered 90 out of 100 questions correctly.
+2. **How did they measure it?** Staff checked the answers against the library’s website.
+3. **How strong is the evidence?** All 100 questions came from the same list of frequently asked questions. Nobody tried an unusual request or asked about a holiday closure.
+4. **What follows?** You might try it on routine questions. You’d want another test before trusting it with holiday hours.
 
-<KeyIdea track="t0">A fluent reader does not ask "is this impressive?" but "what would have to be true for this to be wrong?"</KeyIdea>
+That’s what fluency looks like here. You can explain what the evidence supports and ask, **“What would change my mind?”**
 
-You will practice these four questions throughout. By the final track, you will apply them to landmark papers on scaling, interpretability, alignment, and law.
+<h2 id="who-writes-the-corpus">Who wrote the report?</h2>
 
-## Who writes the corpus
+Different people can study the same chatbot and ask very different questions.
 
-The documents you will learn to read come from a small number of institutions, and each has its own incentives. Knowing who wrote a document is the first step in reading it well.
+- **Frontier labs** build some of the most capable AI models. A lab might publish a *system card*, a report on what it tested and where its model struggled.
+- **Independent evaluators** such as METR run their own tests. They might try tasks the lab left out.
+- **Government offices** such as the European Commission’s AI Office explain how rules apply and help enforce them.
+- **Labor economists** study what changes at work. They might use payroll records or run a trial to see whether the chatbot saves staff time.
 
-**Frontier labs** train the most capable models. Anthropic, OpenAI, and Google DeepMind publish research papers, *system cards* that describe a model's evaluations before release, and *safety frameworks* that commit them to precautions as capabilities grow. Meta, xAI, and Chinese labs such as DeepSeek, Alibaba's Qwen team, and Moonshot AI are also at or near the frontier, several of them releasing *open-weight* models anyone can download. Labs have deep expertise and unique access, and also commercial and reputational stakes in what they report.
+Before you rely on a report, check who wrote it, when, and what they were trying to find out.
 
-**Academic and independent researchers** test, replicate, and critique. Universities, along with independent evaluation organizations such as METR and Apollo Research, often measure what labs would rather not, or measure it differently.
+<h2 id="how-this-path-is-built">How the practice questions work</h2>
 
-**Government bodies** both study and regulate. The UK AI Security Institute and the US Center for AI Standards and Innovation evaluate frontier models. The European Commission's AI Office enforces the EU AI Act. NIST writes voluntary frameworks. The OECD and the International AI Safety Report synthesize evidence across countries.
+**Recall.** Look away and try to name one thing the library test left out. That small effort is called *retrieval practice*. It can help you remember more a week later than simply reading the same paragraph again.
 
-**Economists and social scientists** measure effects on work and wealth, using payroll records, randomized trials, and data on how people actually use AI.
+**Review.** After a lesson check, the questions come back for practice on later days. Spreading practice over time helps memories stick.
 
-<Callout type="insight" title="A habit worth forming now">
-When you open any document, before reading a single sentence of the argument, note who wrote it, when, and for whom. A lab's system card, a regulator's guidance, and a university replication can describe the same model and reach different conclusions. All three can be honest.
-</Callout>
+**Confidence.** When asked how sure you are, pick your honest estimate. If you say “90% sure” ten times, you’d expect to get about nine of those answers right. If you consistently get six right, you’re more confident than your results suggest. The match between confidence and accuracy is called *calibration*.
 
-## How this path is built
-
-The design of this path follows a few of the most replicated findings in the science of learning. You will feel them as small frictions. They are deliberate.
-
-**Retrieval practice.** Trying to recall something strengthens memory far more than re-reading it. In a classic experiment, students who practiced recalling a passage remembered substantially more a week later than students who studied it repeatedly, even though the re-readers *felt* more confident. That is why every module ends in a mastery check, and why quick checks appear mid-lesson.
-
-**Spacing.** Practice spread over days beats the same practice crammed into one session. A large review of the literature found the benefit across hundreds of studies. Every question you answer joins your review deck and returns at widening intervals, timed to arrive just before you would forget.
-
-**Calibration.** Before each answer is revealed, you will wager a confidence: 50%, 70%, 90%, or 99%. The site keeps a record and shows you, over time, whether your 90% really means 90%. Calibration is the core skill of reading research. A confident wrong belief is far more dangerous than an uncertain one, because it stops you from looking further.
-
-**Active manipulation.** Many lessons contain instruments: a neural network you train, a tokenizer you watch learn, a scaling law you spend compute against. A meta-analysis of 225 studies found that active learning reduced failure rates in STEM courses by about a third compared with lecturing. You learn a mechanism by touching it.
-
-<Callout type="caution" title="The fluency illusion">
-Reading a clear explanation feels like understanding. It is not. Feeling that something makes sense while reading it predicts almost nothing about whether you can use it later. The only reliable test is to close the page and try. That is what the checks are for.
-</Callout>
-
-<QuickCheck client:visible item={{
+<QuickCheck client:load item={{
   kind: 'mc', id: 'q1',
-  prompt: 'A student re-reads a chapter three times and feels confident. Another reads it once and then tries to write down everything they remember. Which is likely to remember more a week later?',
-  choices: ['The re-reader, because repetition builds memory', 'The one who practiced recall', 'Both about the same', 'It depends entirely on intelligence'],
+  prompt: 'You want to remember this lesson next week. What would help most after you finish reading?',
+  choices: ['Read the same page again immediately', 'Close the page, explain the library example from memory, then check what you missed', 'Highlight the title'],
   answer: 1,
-  explain: 'Retrieval practice reliably beats re-reading for long-term retention, even though re-reading feels more effective in the moment.'
+  explain: 'Trying to explain it from memory gives you retrieval practice. Checking afterward helps you fill in the gaps.'
 }} />
 
-## How to use this place
+<h2 id="how-to-use-this-place">Where to go next</h2>
 
-There are three ways in, and you can use all of them.
+Try the [lesson check](#mastery) whenever you’re ready. A score of 80% earns a mastery mark. You can retake it or keep exploring, whatever your score.
 
-- **The path.** Ten tracks, from foundations to guided readings of real frontier documents. Each module takes ten to forty minutes and ends with a mastery check. Pass it at 80% or above and the module is mastered.
-- **The placement exam.** If you already know some of this, the adaptive placement exam will find the edge of your knowledge in each track and mark what you can skip. It is optional, and you can retake it.
-- **Signals.** A watcher reads the field every morning: lab announcements, new papers, regulatory actions, labor data, and notable media. It publishes only when something significant happens, and it links each signal to the modules that explain it. When a signal arrives that you are now equipped to read, the site will tell you.
+The next lesson looks at how computers went from following rules to learning from examples. If you’re short on time, take one question with you today. **When a chatbot gives me an answer, how could I check it?**
 
-The first track ahead is short: a history of how we got here, and a guide to the anatomy of research papers, system cards, and policy texts. After that the climb begins, starting with the mathematics of meaning. It assumes no math beyond what you used to balance a checkbook, and builds everything else.
+<h2 id="reading-the-corpus">Phrases you’ll see in AI reports</h2>
 
-## Reading the corpus
-
-Every module ends with a short translation guide: phrases you will meet in real documents, and what they mean. Here are the first.
-
-| When a document says | It usually means |
+| When a report says | What to look for |
 | --- | --- |
-| "frontier model" | One of the most capable models available at the time of writing |
-| "we find that" | An empirical result from the authors' own experiments, with whatever limits those experiments had |
-| "suggests" or "is consistent with" | The evidence fits the claim but does not prove it; other explanations remain |
-| "state of the art" (SOTA) | The best published result on a particular benchmark, which may not mean best in practice |
-| "system card" | A lab's account of a model's capabilities, evaluations, and safety measures at release |
+| “Frontier model” | Which models were available when the report came out? |
+| “We find that” | What did the authors actually measure? |
+| “Suggests” or “is consistent with” | What other explanations could fit the evidence? |
+| “State of the art” | Which test did it do best on, and does that test match your task? |
+| “System card” | What did the lab test before release? What did it leave out? |

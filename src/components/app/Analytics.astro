@@ -1,18 +1,25 @@
 ---
 import { url } from '@/lib/url';
 ---
-<div id="analytics-controls" hidden>
-  <div class="container analytics-settings"><button type="button" class="btn btn-ghost btn-sm" id="analytics-settings">Analytics preferences</button><span class="xsmall muted" id="analytics-status" role="status"></span></div>
-  <section id="analytics-banner" class="analytics-banner card" aria-label="Optional analytics" hidden>
-    <h2 class="h4" tabindex="-1">Help improve WhatisAI</h2>
-    <p class="small muted">Allow anonymous visitor and activity statistics through PostHog? We don’t send your name, answers, or scores, or record your screen. Your choice won’t affect learning. <a class="link" href={url('/privacy/')}>Privacy details</a></p>
+<div id="analytics-controls" class="container" hidden>
+  <div class="analytics-settings">
+    <button type="button" class="link small" id="analytics-settings" aria-expanded="false" aria-controls="analytics-banner">Analytics preferences</button>
+    <span class="small muted" id="analytics-status" role="status"></span>
+  </div>
+  <section id="analytics-banner" class="analytics-banner" aria-label="Optional analytics" hidden>
+    <p class="small muted">May we use PostHog to count visits and see which lessons people use? We don’t share your name, answers or scores, or record your screen. You can learn either way. <a class="link" href={url('/privacy/')}>Privacy details</a></p>
     <div class="row"><button type="button" class="btn btn-secondary btn-sm" id="analytics-decline">Decline analytics</button><button type="button" class="btn btn-secondary btn-sm" id="analytics-accept">Allow analytics</button></div>
   </section>
 </div>
 <style>
-  .analytics-settings { padding-block: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-  .analytics-banner { position: fixed; z-index: 100; inset: auto 16px 16px; margin-inline: auto; max-width: 600px; max-height: 70dvh; overflow: auto; padding: 22px; background: var(--bg); box-shadow: 0 6px 40px #0003; }
-  .analytics-banner p { margin-block: 12px 16px; }
+  #analytics-controls { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+  .analytics-settings { border-top: 1px solid var(--line); padding-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+  #analytics-settings { min-height: 44px; }
+  .analytics-banner { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 32px; padding-block: 6px 12px; }
+  .analytics-banner p { margin: 0; flex: 1 1 420px; max-width: 74ch; }
+  .analytics-banner button { min-height: 44px; }
+  .analytics-banner .row { gap: 8px; }
+  @media (max-width: 380px) { .analytics-banner button { padding-inline: 10px; font-size: .8125rem; } }
   [hidden] { display: none !important; }
 </style>
 <script>
@@ -22,15 +29,20 @@ import { url } from '@/lib/url';
   const banner = document.getElementById('analytics-banner')!;
   const status = document.getElementById('analytics-status')!;
   const settings = document.getElementById('analytics-settings')!;
+  const showChoices = (open: boolean) => {
+    banner.hidden = !open;
+    settings.setAttribute('aria-expanded', String(open));
+  };
   const render = () => {
     controls.hidden = !analyticsAvailable();
-    banner.hidden = analyticsChoice() !== null;
+    showChoices(analyticsChoice() === null);
     status.textContent = analyticsChoice() === 'accepted' ? 'Analytics allowed' : 'Analytics off';
   };
   render();
   window.addEventListener('analytics-choice', render);
-  settings.addEventListener('click', () => { banner.hidden = false; banner.querySelector('h2')?.focus(); });
+  settings.addEventListener('click', () => showChoices(banner.hidden));
   for (const choice of ['accept', 'decline'] as const) document.getElementById(`analytics-${choice}`)?.addEventListener('click', () => {
-    setAnalyticsChoice(choice === 'accept' ? 'accepted' : 'declined'); settings.focus();
+    setAnalyticsChoice(choice === 'accept' ? 'accepted' : 'declined');
+    settings.focus({ preventScroll: true });
   });
 </script>

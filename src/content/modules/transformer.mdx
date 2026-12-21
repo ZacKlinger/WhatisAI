@@ -61,7 +61,7 @@ You now know every ingredient: tokens, embeddings, matrices, nonlinear layers, a
 
 ## The shape of the machine
 
-A frontier language model is a **decoder-only transformer**. "Decoder-only" means it generates text from left to right, with causal attention, as you saw in the previous module. Click on each part of the diagram to orient yourself, then read on.
+A frontier language model is a **decoder-only transformer**. "Decoder-only" means it generates text from left to right, with causal attention, as you saw in the previous module. Start at the bottom of the diagram and follow the arrows from a word fragment to the next prediction.
 
 <StaticFigure id="transformer-block" caption="A decoder-only transformer. A token enters at the bottom as an embedding, travels up the residual stream through N repeated blocks of attention and MLP, and leaves at the top as probabilities for the next token." />
 

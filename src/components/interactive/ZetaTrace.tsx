@@ -26,7 +26,7 @@ export default function ZetaTrace() {
   return <figure className="zeta-trace">
     <svg viewBox="0 0 480 365" role="img" aria-labelledby="zeta-graph-title zeta-graph-description">
       <title id="zeta-graph-title">Riemann’s zeta function on the critical line</title>
-      <desc id="zeta-graph-description">The horizontal axis is the real output and the vertical axis is the imaginary output. Each loop crossing the origin marks a zero.</desc>
+      <desc id="zeta-graph-description">The input is ½ + it. The horizontal axis is the real output and the vertical axis is the imaginary output. Each loop crossing the origin marks a zero.</desc>
       <defs>
         <pattern id="zeta-grid" width="44" height="44" x="1" y="7" patternUnits="userSpaceOnUse"><circle cx="0.8" cy="0.8" r=".85" fill="#b3c5f3" opacity=".35" /></pattern>
         <linearGradient id="zeta-spectrum" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
@@ -53,7 +53,7 @@ export default function ZetaTrace() {
       <circle cx={cx} cy={cy} r="10" fill="#ffdea9" opacity=".19" />
       <circle cx={cx} cy={cy} r="4" fill="#fff0ca" />
     </svg>
-    <figcaption>Fix the real part of the input at ½ and vary its height t. The glowing point shows the output. At the center of the crosshairs, the function equals zero.</figcaption>
+    <figcaption>Each time the glowing point reaches the center, the function equals zero. {ready && <>Move the slider or choose “Find next zero” to see it happen.</>}</figcaption>
     {ready && <div className="zeta-controls">
       <div className="zeta-readout"><label htmlFor="zeta-height">Height <i>t</i></label>
         <output htmlFor="zeta-height">{height.toFixed(3)}</output>

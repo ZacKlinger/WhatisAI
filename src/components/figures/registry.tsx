@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useId, type ReactNode } from 'react';
 import type { FigureSpec } from '@/lib/items';
 import { Axis, HALO, fmtPow10, linear, log, palette, path } from '@/components/interactive/chart';
 
@@ -122,7 +122,7 @@ function TransformerBlock(fp: FigureProps) {
   return (
     <Frame label="Diagram of a transformer" w={W} h={H}>
       <defs>
-        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <marker id={String(fp.markerId)} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M0,0 L10,5 L0,10 z" style={{ fill: 'var(--fg-3)' }} />
         </marker>
       </defs>
@@ -130,7 +130,7 @@ function TransformerBlock(fp: FigureProps) {
       <Region id="residual" fp={fp} label="Residual stream">
         <rect x={cx - 14} y={46} width={28} height={300} rx={14} style={{ fill: 'transparent' }} />
         <HL fp={fp} id="residual" x={cx - 14} y={46} w={28} h={300} r={14} />
-        <line x1={cx} y1={346} x2={cx} y2={52} style={{ stroke: 'var(--fg-3)', strokeWidth: 3 }} markerEnd="url(#arr)" />
+        <line x1={cx} y1={346} x2={cx} y2={52} style={{ stroke: 'var(--fg-3)', strokeWidth: 3 }} markerEnd={`url(#${fp.markerId})`} />
         <text x={cx - 22} y={200} textAnchor="end" style={{ ...T, fontSize: 11 }} transform={`rotate(-90 ${cx - 22} 200)`}>residual stream</text>
         <Ring fp={fp} id="residual" x={cx - 16} y={44} w={32} h={304} r={16} />
       </Region>
@@ -140,9 +140,9 @@ function TransformerBlock(fp: FigureProps) {
       {box('mlp', 'MLP', 'transform each position', cx + 40, 108, 250, 58, palette[3])}
       {box('unembed', 'Unembedding', 'vector → next-token probabilities', cx - 120, 0, 240, 40, palette[4])}
       <path d={`M${cx},292 H${cx + 40}`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} />
-      <path d={`M${cx + 100},270 V254`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} markerEnd="url(#arr)" />
-      <path d={`M${cx + 40},225 H${cx + 8}`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} markerEnd="url(#arr)" />
-      <path d={`M${cx + 40},137 H${cx + 8}`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} markerEnd="url(#arr)" />
+      <path d={`M${cx + 100},270 V254`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} markerEnd={`url(#${fp.markerId})`} />
+      <path d={`M${cx + 40},225 H${cx + 8}`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} markerEnd={`url(#${fp.markerId})`} />
+      <path d={`M${cx + 40},137 H${cx + 8}`} style={{ stroke: 'var(--fg-3)', fill: 'none' }} markerEnd={`url(#${fp.markerId})`} />
       <text x={cx + 300} y={190} style={{ ...T, fontSize: 11 }} textAnchor="end">× N layers</text>
       <text x={30} y={230} style={{ ...T, fontSize: 11, maxWidth: 200 }}>each sublayer reads from</text>
       <text x={30} y={246} style={{ ...T, fontSize: 11 }}>and adds back into the stream</text>
@@ -658,11 +658,12 @@ export const figures: Record<string, (p: FigureProps) => ReactNode> = {
 };
 
 export function Figure({ spec, selected, onSelect, reveal }: { spec: FigureSpec; selected?: string | null; onSelect?: (id: string) => void; reveal?: string }) {
+  const markerId = useId();
   const F = figures[spec.id];
   if (!F) return <div className="empty small">Missing figure: {spec.id}</div>;
   return (
     <div className="figure-frame" style={{ background: 'var(--bg-soft)', borderRadius: 'var(--radius)', padding: '14px 12px', overflowX: 'auto' }}>
-      {F({ ...(spec.props ?? {}), selected, onSelect, reveal })}
+      {F({ ...(spec.props ?? {}), selected, onSelect, reveal, markerId })}
     </div>
   );
 }

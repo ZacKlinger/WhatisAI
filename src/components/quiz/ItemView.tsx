@@ -13,7 +13,7 @@ export interface ItemResult {
 interface Props {
   item: Item;
   seed?: string;
-  /** Ask for a confidence wager before revealing the answer. */
+  /** Ask how sure the learner is before revealing the answer. */
   wager?: boolean;
   /** Show the explanation after answering. */
   explain?: boolean;
@@ -124,7 +124,7 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
     onResult?.(r);
   }
 
-  const optionClass = (i: number, selected: boolean, isAnswer: boolean) => {
+  const optionClass = (selected: boolean, isAnswer: boolean) => {
     if (!submitted) return `quiz-option${selected ? ' selected' : ''}`;
     if (isAnswer) return 'quiz-option correct';
     if (selected) return 'quiz-option wrong';
@@ -139,7 +139,7 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
       body = (
         <div className="stack" style={{ ['--stack' as string]: '8px' }}>
           {item.choices.map((c, i) => (
-            <button key={i} type="button" className={optionClass(i, choice === i, i === item.answer)} disabled={submitted} onClick={() => setChoice(i)} aria-pressed={choice === i}>
+            <button key={i} type="button" className={optionClass(choice === i, i === item.answer)} disabled={submitted} onClick={() => setChoice(i)} aria-pressed={choice === i}>
               <span className="key">{KEYS[i]}</span>
               <span>{c}</span>
             </button>
@@ -154,7 +154,7 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
           {item.choices.map((c, i) => {
             const sel = multi.includes(i);
             return (
-              <button key={i} type="button" className={optionClass(i, sel, item.answers.includes(i))} disabled={submitted} aria-pressed={sel}
+              <button key={i} type="button" className={optionClass(sel, item.answers.includes(i))} disabled={submitted} aria-pressed={sel}
                 onClick={() => setMulti((m) => (sel ? m.filter((x) => x !== i) : [...m, i]))}>
                 <span className="key" style={{ borderRadius: 5 }}>{sel ? '✓' : ''}</span>
                 <span>{c}</span>
@@ -169,19 +169,21 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
       Object.entries(pairs).forEach(([l, r]) => usedRight.set(r, Number(l)));
       body = (
         <div>
-          <div className="xsmall faint" style={{ marginBottom: 10 }}>Tap an item, then its match.</div>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+          <div className="small muted" style={{ marginBottom: 10 }} aria-live="polite">
+            {submitted ? 'Matching numbers show the pairs you chose.' : activeLeft !== null ? <>Choose the match on the right for <strong>{item.pairs[activeLeft][0]}</strong>.</> : complete ? 'All paired. Choose an item on the left to change its match.' : 'Choose an item on the left, then its match on the right.'}
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 10, overflowWrap: 'anywhere' }}>
             <div className="stack" style={{ ['--stack' as string]: '8px' }}>
               {item.pairs.map((p, i) => {
                 const paired = pairs[i] !== undefined;
                 const color = paired ? pairColors[i % pairColors.length] : undefined;
                 const ok = submitted && rightShuffled[pairs[i]] === p[1];
                 return (
-                  <button key={i} type="button" disabled={submitted}
+                  <button key={i} type="button" disabled={submitted} aria-pressed={activeLeft === i}
                     className={`quiz-option${activeLeft === i ? ' selected' : ''}${submitted ? (ok ? ' correct' : ' wrong') : ''}`}
-                    style={{ borderLeft: color ? `4px solid ${color}` : undefined, minHeight: 52 }}
+                    style={{ borderLeft: color ? `4px solid ${color}` : undefined, minHeight: 52, padding: '12px 10px' }}
                     onClick={() => setActiveLeft(i)}>
-                    <span>{p[0]}</span>
+                    <span><strong>{i + 1}.</strong> {p[0]}</span>
                   </button>
                 );
               })}
@@ -191,21 +193,19 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
                 const owner = usedRight.get(j);
                 const color = owner !== undefined ? pairColors[owner % pairColors.length] : undefined;
                 return (
-                  <button key={j} type="button" disabled={submitted}
+                  <button key={j} type="button" disabled={submitted || activeLeft === null}
                     className="quiz-option"
-                    style={{ borderRight: color ? `4px solid ${color}` : undefined, minHeight: 52, opacity: activeLeft === null && owner === undefined && !submitted ? 0.85 : 1 }}
+                    style={{ borderRight: color ? `4px solid ${color}` : undefined, minHeight: 52, padding: '12px 10px' }}
                     onClick={() => {
                       if (activeLeft === null) return;
-                      setPairs((ps) => {
-                        const next: Record<number, number> = {};
-                        for (const [l, rr] of Object.entries(ps)) if (rr !== j && Number(l) !== activeLeft) next[Number(l)] = rr;
-                        next[activeLeft] = j;
-                        return next;
-                      });
-                      const nextLeft = item.pairs.findIndex((_, i) => i !== activeLeft && pairs[i] === undefined);
+                      const next = { ...pairs };
+                      if (owner !== undefined) delete next[owner];
+                      next[activeLeft] = j;
+                      setPairs(next);
+                      const nextLeft = item.pairs.findIndex((_, i) => next[i] === undefined);
                       setActiveLeft(nextLeft >= 0 ? nextLeft : null);
                     }}>
-                    <span>{r}</span>
+                    <span>{owner !== undefined && <strong>{owner + 1}. </strong>}{r}</span>
                   </button>
                 );
               })}
@@ -313,12 +313,12 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
       {!submitted && (
         <div style={{ marginTop: 18 }}>
           {wager ? (
-            <div style={{ opacity: complete ? 1 : 0.45, transition: 'opacity .3s' }}>
-              <div className="small muted" style={{ marginBottom: 8 }}>How likely is your whole answer to be correct?</div>
-              <div className="chip-row">
+            <div>
+              <div className="small muted" style={{ marginBottom: 8 }}>How sure are you? Choose a percentage to check your answer.</div>
+              <div className="chip-row" role="group" aria-label="How sure are you?">
                 {CONFIDENCES.map((c) => (
-                  <button key={c} type="button" className="chip" disabled={!complete} onClick={() => submit(c)}>
-                    {c === 0.99 ? 'Certain · 99%' : `${Math.round(c * 100)}%`}
+                  <button key={c} type="button" className="chip" style={{ minHeight: 44, opacity: complete ? 1 : 0.5 }} disabled={!complete} onClick={() => submit(c)}>
+                    {Math.round(c * 100)}%
                   </button>
                 ))}
               </div>
@@ -331,14 +331,12 @@ export default function ItemView({ item, seed = item.id, wager = false, explain 
 
       {submitted && result && (
         <div style={{ marginTop: 18 }} className="stack">
-          <div className={`feedback ${result.correct ? 'good' : 'bad'}`}>
+          <div role="status" className={`feedback ${result.correct ? 'good' : 'bad'}`}>
             <strong>
               {result.correct ? 'Correct.' : result.credit > 0 ? `Partly right (${Math.round(result.credit * 100)}%).` : 'Not quite.'}
               {confidence !== null && (
                 <span style={{ fontWeight: 400 }} className="muted">
-                  {' '}You wagered {Math.round(confidence * 100)}%.
-                  {!result.correct && confidence >= 0.9 ? ' A confident miss.' : ''}
-                  {result.correct && confidence <= 0.5 ? ' A correct answer at lower confidence.' : ''}
+                  {' '}You were {Math.round(confidence * 100)}% sure.
                 </span>
               )}
             </strong>

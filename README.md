@@ -1,6 +1,6 @@
 # WhatisAI
 
-A professional learning environment with a path to mastery of AI: from first principles to fluently reading the frontier research corpus, meaning papers from Anthropic and OpenAI, system cards, and policy texts from bodies such as the European Commission, NIST, and the UK AI Security Institute.
+[WhatisAI](https://zacklinger.github.io/WhatisAI/) is a free, self-paced introduction to AI. Start by changing a sentence and watching a prediction change. Then try the [first lesson](https://zacklinger.github.io/WhatisAI/learn/welcome/) to see why a plausible answer still needs checking. No account is required.
 
 It is adaptive (an optional placement exam, mastery checks, spaced review, and readiness tracking) and current (a daily watcher scrapes the field and publishes only when something significant happens).
 
@@ -8,9 +8,9 @@ It is adaptive (an optional placement exam, mastery checks, spaced review, and r
 
 | Area | What it is |
 | --- | --- |
-| **Discovery challenge** | A three-minute, account-free prediction → experiment → takeaway on the homepage. Uses the existing lesson’s seeded polynomial simulation, with text results, keyboard controls, and a credited research caveat. It does not call a model or award mastery. |
-| **Explore** | Four intent-based routes at `/explore/`: understand AI, read research and safety, put AI to work, and anticipate change. Each links three existing lessons and a practical activity; module references are checked at build time. |
-| **The path** | 10 tracks, 53 modules, about 24 hours. Prologue → Foundations (math from zero) → Learning Machines → Language Models → From Model to Assistant → Measuring Minds → Inside the Machine → AI and the Economy → Governing AI → The Frontier (guided readings). |
+| **First visit** | The homepage includes a next-word experiment and a direct link to the first lesson. The [three-minute challenge](https://zacklinger.github.io/WhatisAI/discover/) asks which model will do better on new examples. Both leave course progress untouched. |
+| **Explore** | Four routes of three or four lessons each cover how chatbots work, using AI at work, checking research claims and anticipating changes in a field. |
+| **Lessons** | 54 lessons across 10 tracks, from familiar examples to guided readings of original research. The lesson list includes time estimates, a topic index and an expandable course map. |
 | **Interactives** | 20+ instruments: a neural network trained live in the browser, a BPE tokenizer that learns its merges live, an attention explorer, a Chinchilla scaling-law calculator, a real toy model of superposition, an RLHF rater game, and more. |
 | **Assessment** | ~265 items: multiple choice, select-all, matching, ordering, log-scale estimates, and figure hotspots, every one with a confidence wager. |
 | **Placement exam** | Optional. Binary-searches each track for the edge of your knowledge (about 3 questions per track), with confidence wagers, an "I don't know" option, and a constellation results map. |

@@ -4,20 +4,27 @@ import { SourceCheck, LessonBookmark } from '@/components/app/SourceProgress';
 import LessonLab from '@/components/app/LessonLab.astro';
 interface Props { moduleId: string }
 const plan = getLearningPlan(Astro.props.moduleId);
+const welcome = Astro.props.moduleId === 'welcome';
 ---
 <section class="learning-sequence" id="learn-with" aria-labelledby="learning-heading">
-  <h2 id="learning-heading">Study with the creators</h2>
-  <p class="study-time small">{plan.externalMinutes} min with sources · {plan.practiceMinutes} min for practice and a mastery check</p>
+  <h2 id="learning-heading">{welcome ? 'See how a chatbot works' : 'Learn from the sources'}</h2>
+  <p>{welcome
+    ? 'Watch how a model predicts words, then decide which parts of a task you’d trust it to do. Mark each video as studied to save your place in this browser.'
+    : 'Start with the first item below. Mark each one as studied so you can pick up where you left off.'}</p>
+  <div class="study-time small">
+    <span>{plan.externalMinutes} min {welcome ? 'with videos' : 'with sources'} · {plan.practiceMinutes} min of practice</span>
+    <a class="link" href={welcome ? '#bring-it-back' : '#visual-practice'}>Skip to practice</a>
+  </div>
   <LessonBookmark client:load moduleId={Astro.props.moduleId} resources={plan.steps.map(s => s.resource)} />
   <ol class="resource-sequence">
     {plan.steps.map((step, index) => {
       const href = step.startSeconds ? `${step.url}&t=${step.startSeconds}s` : step.url;
       return (
         <li class="resource-card" id={`source-${step.resource}`}>
-          <div class="resource-meta"><span class="resource-number mono">{String(index + 1).padStart(2, '0')}</span><span>{step.kind} · {step.minutes} min study</span></div>
+          <div class="resource-meta"><span class="resource-number mono">{String(index + 1).padStart(2, '0')}</span><span>{step.kind} · {step.minutes} min</span></div>
           <h3 class="h3"><a href={href} target="_blank" rel="noopener noreferrer">{step.title}<span class="external-mark" aria-label="opens in a new tab"> ↗</span></a></h3>
           <p class="resource-credit small">{step.creator}</p>
-          <p class="resource-focus"><strong>Your focus</strong>{step.focus}</p>
+          <p class="resource-focus"><strong>What to look for</strong>{step.focus}</p>
           {step.youtubeId && (
             <div class="video-slot" data-video={step.youtubeId} data-start={step.startSeconds} data-title={step.title}>
               <button type="button" class="video-load" hidden>
@@ -32,25 +39,25 @@ const plan = getLearningPlan(Astro.props.moduleId);
           </div>
           <details class="source-details small"><summary>About this source{step.alternativeUrl ? ' & alternatives' : ''}</summary>
             <p>{step.note}</p>
-            {step.alternativeUrl && <a class="link small" href={step.alternativeUrl} target="_blank" rel="noopener noreferrer">{step.youtubeId ? 'Reading alternative' : 'Alternative source format'} ↗</a>}
+            {step.alternativeUrl && <a class="link small" href={step.alternativeUrl} target="_blank" rel="noopener noreferrer">{step.youtubeId ? 'Reading alternative' : step.alternativeUrl.endsWith('.pdf') ? 'Read the full paper (PDF)' : 'Alternative source format'} ↗</a>}
             {step.licenseUrl && <a class="link xsmall" href={step.licenseUrl} target="_blank" rel="noopener noreferrer">Source license: CC BY-NC-SA 4.0</a>}
           </details>
         </li>
       );
     })}
   </ol>
-  <div id="visual-practice"><LessonLab moduleId={Astro.props.moduleId} /></div>
+  {!welcome && <div id="visual-practice"><LessonLab moduleId={Astro.props.moduleId} /></div>}
   <section id="bring-it-back" class="reflection card card-soft" aria-labelledby="reflection-heading">
     <h2 class="h3" id="reflection-heading">Try it from memory</h2>
     <p>{plan.reflection}</p>
-    <div class="row"><a class="link small" href="#supporting-notes">Supporting notes & simulations</a><a class="link small" href="#mastery">Go to mastery check →</a></div>
+    <div class="row"><a class="link small" href="#supporting-notes">{welcome ? 'Revisit the example' : 'Notes & simulations'}</a><a class="link small" href="#mastery">Try the questions →</a></div>
   </section>
 </section>
 <style>
   .learning-sequence { margin-block: 40px; scroll-margin-top: 100px; }
   .learning-sequence > h2 { margin-top: 12px; font-size: clamp(1.8rem, 4vw, 2.5rem); }
   .learning-sequence > p { margin-top: 14px; }
-  .study-time { padding-block: 12px; border-block: 1px solid var(--line); }
+  .study-time { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; margin-block: 16px; padding-block: 12px; border-block: 1px solid var(--line); }
   .resource-sequence { list-style: none; padding: 0; margin: 28px 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .resource-card { min-width: 0; border: 1px solid var(--line-2); border-radius: 16px; padding: clamp(18px, 4vw, 30px); background: var(--bg); overflow-wrap: anywhere; }
   .resource-meta { display: flex; align-items: center; gap: 12px; color: var(--fg-2); font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
