@@ -1,0 +1,1199 @@
+[
+  {
+    "title": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "published": "",
+    "summary": "",
+    "id": "02568edd5c6a3ae3",
+    "source": "anthropic-news",
+    "sourceName": "Anthropic",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "published": "",
+    "summary": "",
+    "id": "fc4ec8457aa96033",
+    "source": "anthropic-research",
+    "sourceName": "Anthropic Research",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "How AI is changing AI research",
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "published": "",
+    "summary": "",
+    "id": "2c9a7b41a611c361",
+    "source": "anthropic-research",
+    "sourceName": "Anthropic Research",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "id": "28d968d7b7b008c0",
+    "source": "openai",
+    "sourceName": "OpenAI",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "id": "1c9692f315920718",
+    "source": "openai",
+    "sourceName": "OpenAI",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "id": "996a2b0ffaad8494",
+    "source": "openai",
+    "sourceName": "OpenAI",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Firmware Vulnerability Research With Codex",
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "published": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+    "id": "2217be69bc002c56",
+    "source": "openai",
+    "sourceName": "OpenAI",
+    "category": "lab",
+    "weight": 1,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "thumbnail": {
+      "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "credit": "Google DeepMind",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "id": "f3e7113f70edab9f",
+    "source": "deepmind",
+    "sourceName": "Google DeepMind",
+    "category": "lab",
+    "weight": 0.95,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "credit": "Molly McHugh-Johnson",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Mon, 21 Dec 2026 16:00:00 +0000",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "id": "7bf8937b38a7eda9",
+    "source": "google-ai",
+    "sourceName": "Google AI",
+    "category": "lab",
+    "weight": 0.8,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "ITDRBench: An Agent in a China Shop",
+    "url": "https://huggingface.co/papers/2612.18871",
+    "published": "2026-12-10T19:00:00.000Z",
+    "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it ch",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "fc1b3d718cab83c6",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+    "url": "https://huggingface.co/papers/2612.24815",
+    "published": "2026-12-14T19:00:00.000Z",
+    "summary": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, while the final hidden states and predictions at the positions that stay masked, and the state of the ",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "78ea110e1b1e68fe",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "url": "https://huggingface.co/papers/2612.35519",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unifie",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "ee34442b6ec41118",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Intellect-4",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope",
+    "engagement": {
+      "upvotes": 16
+    },
+    "id": "eb2809781a8ecd0e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+    "url": "https://huggingface.co/papers/2612.33998",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the ru",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "6ebfa4438964b3a3",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Large language models tailor political information to users' stated and inferred beliefs",
+    "url": "https://huggingface.co/papers/2612.29217",
+    "published": "2026-12-16T19:00:00.000Z",
+    "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims,",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "6164599b3853d23b",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+    "url": "https://huggingface.co/papers/2612.30011",
+    "published": "2026-12-17T19:00:00.000Z",
+    "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capaci",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "9a177ac701b62200",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "url": "https://huggingface.co/papers/2612.33656",
+    "published": "2026-12-19T19:00:00.000Z",
+    "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved",
+    "engagement": {
+      "upvotes": 36
+    },
+    "id": "39bef7636b46de18",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+    "url": "https://huggingface.co/papers/2612.31817",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from s",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "3f6e07e83dfa5162",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+    "url": "https://huggingface.co/papers/2612.35160",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions affect detectability. To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humaniz",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "665b7ed29e2a7ffa",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+    "url": "https://huggingface.co/papers/2612.32383",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside monolithic acoustic models, which scales poorly under spoken disfluency, or train collaborative architectures with tens of thousands of hours of supervised fine-tuning and costly reinforcement learning.",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "6b67107179938dc7",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "url": "https://huggingface.co/papers/2612.35038",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding a",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "3421a386152543e6",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "url": "https://huggingface.co/papers/2612.31362",
+    "published": "2026-12-17T19:00:00.000Z",
+    "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organi",
+    "engagement": {
+      "upvotes": 28
+    },
+    "id": "71c858f37b9ef52e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+    "url": "https://huggingface.co/papers/2612.34300",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, w",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "8369ef80bdde6646",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "url": "https://huggingface.co/papers/2612.34622",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visual",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "ab70d9835e616eaf",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+    "url": "https://huggingface.co/papers/2612.35267",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MAT",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "050be4079ad5dacb",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+    "url": "https://huggingface.co/papers/2612.34078",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode th",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "6d8a8495f8db24f7",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "SyncStream: Implicit Two-View Video Streaming",
+    "url": "https://huggingface.co/papers/2612.35477",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose rewar",
+    "engagement": {
+      "upvotes": 12
+    },
+    "id": "92f378d971534175",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
+    "url": "https://huggingface.co/papers/2612.32148",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage's neighbors in the corpus answer it just as well. When they do, the retriever is pushed to separate passages that are equally relevant, and the generator can learn to answer from plausibility instead of evidence, a failure that surfaces only once it meets the near misses a real retriever returns. We introduce ANCHOR, which instead makes unique support the acceptance criterion, requiring that an answer f",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "5ba3fc39c79eefa8",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+    "url": "https://huggingface.co/papers/2612.34082",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observ",
+    "engagement": {
+      "upvotes": 15
+    },
+    "id": "9d03b111969d68f7",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+    "url": "https://huggingface.co/papers/2612.31544",
+    "published": "2026-11-22T19:00:00.000Z",
+    "summary": "Recent advances in generative models and agentic workflows make it increasingly feasible to automate game creation. Existing systems, however, mostly produce isolated assets, scenes, or games built around a single gameplay pattern, and a scene that looks right is often not playable. We present GameCrafter, an agentic framework that turns a prompt into an editable Unreal Engine world in which exploration and boss combat run in one shared runtime and can be viewed from first-person, third-person, and 2.5D cameras. GameCrafter coordinates specialist agents and tools (Tripo, Blender, and Unreal En",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "3fd6918a40a9bacc",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+    "url": "https://huggingface.co/papers/2612.33947",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explor",
+    "engagement": {
+      "upvotes": 16
+    },
+    "id": "6a73d131bd0d2b52",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.33907",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "9a90d963c97c61e8",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+    "url": "https://huggingface.co/papers/2612.35146",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires ne",
+    "engagement": {
+      "upvotes": 14
+    },
+    "id": "5e752b88547b9778",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Keep Moving, Robot",
+    "url": "https://huggingface.co/papers/2612.35234",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework fo",
+    "engagement": {
+      "upvotes": 37
+    },
+    "id": "1f1f118694940171",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+    "url": "https://huggingface.co/papers/2612.33102",
+    "published": "2026-12-19T19:00:00.000Z",
+    "summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion ",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "0d3ed940b99af82d",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+    "url": "https://huggingface.co/papers/2612.35187",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we ev",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "aac7435e8125c6a8",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+    "url": "https://huggingface.co/papers/2612.32063",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip ",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "f1bf8bcd37680504",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "url": "https://huggingface.co/papers/2612.34628",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrato",
+    "engagement": {
+      "upvotes": 168
+    },
+    "id": "87b9db5b84a0d146",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+    "url": "https://huggingface.co/papers/2612.34577",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We r",
+    "engagement": {
+      "upvotes": 34
+    },
+    "id": "aec8191d6f34481d",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "url": "https://huggingface.co/papers/2612.29342",
+    "published": "2026-12-16T19:00:00.000Z",
+    "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances d",
+    "engagement": {
+      "upvotes": 33
+    },
+    "id": "67de81ff16cb2b67",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+    "url": "https://huggingface.co/papers/2612.32296",
+    "published": "2026-11-25T19:00:00.000Z",
+    "summary": "A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having a large language model (LLM) write code that a weight-free deterministic engine (e.g., Manim, Remotion, Blender) renders locally. We show that for this code-rendered paradigm, AI involvement leaves no generator trace in the distributed pixels, so governance anchored on the finished artifact (post-hoc detection, pixel watermarking, service-side implicit labels) is aimed at the wrong place rather than merely underpowered. Because deterministic rendering is many-to-one, programs ",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "3bb7cce43fb62a9a",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+    "url": "https://huggingface.co/papers/2612.34071",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geom",
+    "engagement": {
+      "upvotes": 36
+    },
+    "id": "ddb05600e6418121",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Ichnia: From General to Medical Deep Research",
+    "url": "https://huggingface.co/papers/2612.34550",
+    "published": "2026-12-20T19:00:00.000Z",
+    "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, a",
+    "engagement": {
+      "upvotes": 43
+    },
+    "id": "65b9b4c7e45b6d65",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+    "url": "https://huggingface.co/papers/2612.33569",
+    "published": "2026-12-19T19:00:00.000Z",
+    "summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refine",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "298001175bcbeb79",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+    "url": "https://huggingface.co/papers/2612.32326",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymize",
+    "engagement": {
+      "upvotes": 19
+    },
+    "id": "6ab65f98c4e5086e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+    "url": "https://huggingface.co/papers/2612.32252",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations ",
+    "engagement": {
+      "upvotes": 13
+    },
+    "id": "8f567e769550bad8",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+    "url": "https://huggingface.co/papers/2612.31529",
+    "published": "2026-12-17T19:00:00.000Z",
+    "summary": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximi",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "36743026a775826e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "url": "https://huggingface.co/papers/2612.33053",
+    "published": "2026-12-19T19:00:00.000Z",
+    "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness real",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "3085b07b7c1bcd56",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+    "url": "https://huggingface.co/papers/2612.32684",
+    "published": "2026-12-19T19:00:00.000Z",
+    "summary": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing ",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "c6c1bd403eeb31e4",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+    "url": "https://huggingface.co/papers/2612.19876",
+    "published": "2026-12-11T19:00:00.000Z",
+    "summary": "Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical execution separately from action generation can improve control, reduce reliance on frequent upstream infere",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "1704c1ab3a30c7f5",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "url": "https://huggingface.co/papers/2612.18102",
+    "published": "2026-12-10T19:00:00.000Z",
+    "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate reposi",
+    "engagement": {
+      "upvotes": 135
+    },
+    "id": "52693e90d2d25975",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2612.26994",
+    "published": "2026-12-16T12:18:49.000Z",
+    "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in ",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "7f3471413db92cb8",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+    "url": "https://huggingface.co/papers/2612.19105",
+    "published": "2026-11-29T19:00:00.000Z",
+    "summary": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer",
+    "engagement": {
+      "upvotes": 13
+    },
+    "id": "ba960ba74107f69b",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Waifu2D: We Animate Illustrations For You",
+    "url": "https://huggingface.co/papers/2612.20310",
+    "published": "2026-12-11T19:00:00.000Z",
+    "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the ",
+    "engagement": {
+      "upvotes": 8
+    },
+    "id": "9979a54688fd8aeb",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+    "url": "https://huggingface.co/papers/2612.25624",
+    "published": "2026-12-12T19:00:00.000Z",
+    "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenanc",
+    "engagement": {
+      "upvotes": 10
+    },
+    "id": "dc64749605586388",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+    "url": "https://huggingface.co/papers/2612.30218",
+    "published": "2026-12-17T19:00:00.000Z",
+    "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each ne",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "0bd81eb5ffaf2750",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Summary of METR's review of evidence regarding Amazon Ergo December 22, 2026 A summary of METR's review of Amazon's evidence on loss-of-control risks posed by Amazon Ergo Read more",
+    "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+    "published": "",
+    "summary": "",
+    "id": "db1f4c85f82de7a4",
+    "source": "metr",
+    "sourceName": "METR",
+    "category": "research",
+    "weight": 0.85,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Quoting Artificial Analysis",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "published": "2026-12-21T23:59:32+00:00",
+    "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). - Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+    "id": "c051e19295ca2576",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "published": "2026-12-21T23:47:39+00:00",
+    "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretra",
+    "id": "8afd950883a73fe2",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "published": "2026-12-21T20:27:51+00:00",
+    "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+    "id": "71cca59d69581f24",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "published": "Tue, 22 Dec 2026 10:00:00 +0000",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+    "id": "454545459dcac2b5",
+    "source": "techreview",
+    "sourceName": "MIT Technology Review",
+    "category": "media",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "published": "2026-12-22T08:27:18-05:00",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+    "id": "4f1781f0ccba0930",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Meta Muses can now talk to each other",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "published": "2026-12-22T05:41:22-05:00",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+    "id": "ea13722bb6763dac",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "published": "2026-12-21T18:05:26-05:00",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+    "id": "73718ec6f837737c",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "credit": "Angela Watercutter",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Tue, 22 Dec 2026 11:00:00 +0000",
+    "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "id": "1276c88183ba4c27",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "sourceUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "credit": "Paresh Dave",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Mon, 21 Dec 2026 21:52:38 +0000",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "id": "15c463d157b859c8",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+    "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+    "published": "Tue, 22 Dec 2026 17:17:06 GMT",
+    "summary": "Watch now (71 mins) | The most important and neglected trend in AI.",
+    "id": "3a7f556b66288217",
+    "source": "dwarkesh",
+    "sourceName": "Dwarkesh Podcast",
+    "category": "media",
+    "weight": 0.55,
+    "format": "podcast",
+    "trendOnly": false
+  },
+  {
+    "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "published": "Tue, 22 Dec 2026 03:18:21 GMT",
+    "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+    "id": "f152510a41c092c5",
+    "source": "latent-space",
+    "sourceName": "Latent Space",
+    "category": "media",
+    "weight": 0.5,
+    "format": "podcast",
+    "trendOnly": false
+  },
+  {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "discussion": "https://news.ycombinator.com/item?id=51002442",
+    "published": "2026-12-22T06:05:14Z",
+    "summary": "",
+    "engagement": {
+      "points": 1456,
+      "comments": 447
+    },
+    "id": "c20d3e9977166506",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "discussion": "https://news.ycombinator.com/item?id=51000839",
+    "published": "2026-12-22T02:18:16Z",
+    "summary": "",
+    "engagement": {
+      "points": 1099,
+      "comments": 551
+    },
+    "id": "139e0500aea2892f",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "url": "https://news.ycombinator.com/item?id=51004044",
+    "discussion": "https://news.ycombinator.com/item?id=51004044",
+    "published": "2026-12-22T09:36:14Z",
+    "summary": "",
+    "engagement": {
+      "points": 1098,
+      "comments": 486
+    },
+    "id": "1d334f1fc6a5af9c",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "discussion": "https://news.ycombinator.com/item?id=51002896",
+    "published": "2026-12-22T07:21:28Z",
+    "summary": "",
+    "engagement": {
+      "points": 939,
+      "comments": 416
+    },
+    "id": "4df21df891e249af",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "discussion": "https://news.ycombinator.com/item?id=51000903",
+    "published": "2026-12-22T02:25:42Z",
+    "summary": "",
+    "engagement": {
+      "points": 776,
+      "comments": 120
+    },
+    "id": "beabcd4d735eb0f7",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "discussion": "https://news.ycombinator.com/item?id=51008586",
+    "published": "2026-12-22T15:58:09Z",
+    "summary": "",
+    "engagement": {
+      "points": 471,
+      "comments": 102
+    },
+    "id": "5ac4b853eee3b163",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "discussion": "https://news.ycombinator.com/item?id=51009951",
+    "published": "2026-12-22T17:21:32Z",
+    "summary": "",
+    "engagement": {
+      "points": 174,
+      "comments": 86
+    },
+    "id": "817f3317d116ac41",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "A Language Model Built by Hand",
+    "url": "https://www.vals.ai/research/hand-built-language-model",
+    "discussion": "https://news.ycombinator.com/item?id=51005287",
+    "published": "2026-12-22T11:50:33Z",
+    "summary": "",
+    "engagement": {
+      "points": 75,
+      "comments": 27
+    },
+    "id": "9d8cbdf8c4077913",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]

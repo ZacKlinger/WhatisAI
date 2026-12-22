@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sources": {
     "anthropic-news": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "openai": {
       "ok": true,
-      "count": 1484
+      "count": 1488
     },
     "deepmind": {
       "ok": true,
@@ -35,19 +35,19 @@
     },
     "arxiv-cl": {
       "ok": true,
-      "count": 161
+      "count": 419
     },
     "arxiv-lg": {
       "ok": true,
-      "count": 422
+      "count": 950
     },
     "arxiv-ai": {
       "ok": true,
-      "count": 399
+      "count": 910
     },
     "metr": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "epoch": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 5
+      "count": 9
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "threshold": 0.58,
   "candidates": [
     {
@@ -42,9 +42,9 @@
       ]
     },
     {
-      "id": "1e81f7a864f175c4",
-      "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "id": "1c9692f315920718",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "score": 0.62,
       "parts": {
         "authority": 1,
@@ -58,19 +58,19 @@
       "format": "article",
       "items": [
         {
-          "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "Anthropic",
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "source": "OpenAI",
           "category": "lab",
-          "published": "",
-          "summary": ""
+          "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
         }
       ]
     },
     {
-      "id": "d0c14dbf5a76a849",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "id": "996a2b0ffaad8494",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "score": 0.62,
       "parts": {
         "authority": 1,
@@ -84,12 +84,12 @@
       "format": "article",
       "items": [
         {
-          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "url": "https://openai.com/business/customer-stories/qodo",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
           "source": "OpenAI",
           "category": "lab",
-          "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+          "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
         }
       ]
     }
