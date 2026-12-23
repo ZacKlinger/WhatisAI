@@ -1237,5 +1237,33 @@
     "System cards": 1,
     "__items": 1566,
     "__observed": true
+  },
+  "2026-12-23": {
+    "Model releases": 17,
+    "Alignment": 31,
+    "AI safety": 4,
+    "US AI policy": 27,
+    "Evaluations": 107,
+    "Robotics": 44,
+    "Agents": 170,
+    "Scaling": 3,
+    "Open-weight models": 28,
+    "Multimodal and video": 83,
+    "Hallucination": 9,
+    "Coding assistants": 21,
+    "International governance": 1,
+    "AI for science": 28,
+    "Chips and compute": 20,
+    "Copyright and data": 22,
+    "Reasoning models": 15,
+    "Security and jailbreaks": 15,
+    "Jobs and labor": 7,
+    "Interpretability": 16,
+    "China and AI": 2,
+    "Data centers and energy": 6,
+    "State AI laws": 2,
+    "EU AI Act": 1,
+    "__items": 812,
+    "__observed": true
   }
 }
