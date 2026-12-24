@@ -1,46 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "threshold": 0.58,
   "candidates": [
-    {
-      "id": "6c6bf9729b708b2e",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "score": 0.794,
-      "parts": {
-        "authority": 1,
-        "corroboration": 0.4,
-        "impact": 1,
-        "engagement": 0.74
-      },
-      "categories": [
-        "lab",
-        "community"
-      ],
-      "format": "article",
-      "items": [
-        {
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI",
-          "category": "lab",
-          "published": "Mon, 21 Dec 2026 14:00:00 GMT",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
-        },
-        {
-          "title": "OpenAI Voyager",
-          "url": "https://openai.com/index/voyager/",
-          "source": "Hacker News",
-          "category": "community",
-          "published": "2026-12-21T13:58:01Z",
-          "summary": "",
-          "engagement": {
-            "points": 443,
-            "comments": 341
-          }
-        }
-      ]
-    },
     {
       "id": "aeb6ccc70b9b6bc6",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
