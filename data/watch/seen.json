@@ -145174,5 +145174,2561 @@
   "d2d3b7129bf97ec3": {
     "first": "2026-12-24",
     "source": "hn"
+  },
+  "6b4cd57652d99795": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "d144207aa9adcb1e": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "a606fa3835d02db5": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "706eaddfb133b922": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "3c2fa4cedd3cda13": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "77c2399013439cef": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "afb42c83a1e47ffa": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "2b4425a3c1052650": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "8dd061481ae7d09e": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "c92643a24b9e732a": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "5525c8ee1b862997": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "5a53b84fc443fae4": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "13bcdd2ad0f9d7db": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "c98b5b128d2e1d00": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "83b17b5b4ddbd608": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "95301c1b13f87f9f": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "11f4d86d8a365ae1": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "f7e09e7efffca1d4": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "86d6cffcc0156201": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "8e5ef20b609b4bc1": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "478721b0edcbef4f": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "e92dc4703556ac94": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "2752bb168cd6c521": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "c5749e815fbde32c": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "c6f08e844603ae79": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "8cedc7ed0d0ec396": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "d8d96cee75efced6": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "06d65145c251eccd": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "fcdb9cd2553c49e9": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "1cf455f9815fe1ff": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "e840e3153a4d77a0": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "19ae94870f5b7306": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "95dc4fce684b98c5": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "5b8895fbfce42b75": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "257287419ed0cdc9": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "6f748f9ce50deba2": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "65c6d5a1f624405d": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "209c14c97a9d3695": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "4e3d89fc57a0aed8": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "21978f3af2643f91": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "049b85d44394b08b": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "39272a8c8a66beff": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "a6022b32f0a576dc": {
+    "first": "2026-12-25",
+    "source": "hf-papers"
+  },
+  "1ac5fc03cecc59b5": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "eabb06de47221432": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "6d71c6c048986d14": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "acd3497ed9d41668": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "1f025b68f62feaa5": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "cf6e610fc68a6d94": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "723b4c30438b3b0e": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "576328b8c7a10dc9": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "635d5d28366c7580": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "a6c9a44f524871c1": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f23f87c396efe042": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "7ff74199947ba550": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "57ea0589c8a51cd5": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "3cbd52fb1c0cd079": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2e74ed178ade182f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "23389019f2c52179": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "1b8169900b296196": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "7dc10b10252f2e69": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "7c86fbcbcd3e64a6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c29b9d235ed9d4bd": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "74729c75153cb3cc": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "847516f57d56b86e": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e1dd0d3afa23bbf9": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e5aae2c444f9aaca": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "ed0cd3a9fd0764fd": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "42dc704972c70546": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2d2f6656f5259da7": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8323f258ff3a8d55": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "9f6555d912425583": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "837437a1d4e080c1": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "45abc5446631e813": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "239d5023b24ffbf9": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "903188a507e43f25": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c79b16b0f2cfe0cb": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "1de62b480d53e6f9": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "af710f81be06501f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "9102a04e0a77f040": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "33744a183a7c26a4": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e514b3f5852460d0": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "781dfe3e8c5a3f56": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "01899f18abbf96f6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "489654a302a61842": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "848fb2b2c319c1d7": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "746f6cac4caa108b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "874ee5893f20846b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "bbd786158e3e0ce8": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "9a6d989f2aa1cbe4": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e19e966b7589fd38": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f63de214d711b627": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "0b7d174be13cefe0": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "ca9739015d51dd81": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b7bf774c14f8fb1e": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "3aaab59b0c10e22c": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "451df6722bf0ccda": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "010f12d1cf3f822a": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8eff0ae84aa726ff": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b4b468568e0061c0": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b42388c76ab33421": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "d95f3dda24514bbc": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e2c0ff4a88e26192": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "ad353c80c06b7253": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "ebb34b3a2fa45c24": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f3d20beeed142964": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "1f4bb05c2423bd93": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e55aaf350b12c883": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "a7b134e2fb6e4500": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "37ee59171c04be24": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "a61b93e2a8075ac6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "0e7c13b93b677ac6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "333ac5b4c8040831": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "7d185925fedf0eed": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "5b98837b9d159938": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "96b25153a090759e": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f0b65bf9ed301459": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c946ff155ee2644b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "332051dfb66a505f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "dd9b833c5a9a9a7d": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "898b294b059e81f2": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b68e38d59dea6d50": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "18067c9b3919528c": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "085408be3f5a9c69": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b702c3e6c206ed5f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8f488c7180f9b6a8": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e4f4437aee7c84f6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8ab4d89aac44daa4": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "973bf1b1b8f37c5b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2259d9905446e141": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c3a996974886ab82": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "9fa7073c1edc51f1": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "85ef8a0a529602e6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f7ff036fd97a0278": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "bb79ad2248c4fc26": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2c7567b25c2aff3f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "5496b9be571fd20b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "245e9e4a3b4caf48": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e62302f412caa365": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "dfee42051acf5e56": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "4c05cf9d4e86e706": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "46c73295661b8a00": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "3565d3a02f45e15b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b16705a682eb51fd": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "927f39094dfba419": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "5c1e55270789d279": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "99865572612de362": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "7becc01421142bb8": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "508f625946c9de9d": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "d8e9ff7f0f91efc6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "573e793ddee9b0cb": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e331c1253cffc916": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "9a26d6175766451d": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "19adae058aedcec0": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e803307dbd6a7458": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b5716cd031545fe7": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "47139dc1c9329e78": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "181f1364bd28aafc": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "38fa169f457ca0c1": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "743a36c62123da9a": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c5cf251c0ebdbf8e": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "7fcc2150a0eb6650": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2a94c5d1a8984a21": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8c9ce31a506385fa": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e19cb7cce8145f96": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f32dbf6d544ab250": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "21aa4aeddf87ce80": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "bd9d31606ce2c576": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b0447f3448e2af1b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "65681294c6e88e1d": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "1434ef974efac85f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "26c47d7a7ca94e6b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2e84f0552b9aec37": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8e0fed98c8da0056": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "edf6828534fccb38": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "8daea09ab4d0a903": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "d22dff58e94af753": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f4bfd62873cc4339": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "01da2e097ef76b90": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "4639fc54d765647c": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "0a63f92e2a995e94": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "e6d6654660d1aaab": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "d29bfcda53d872e5": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "d132ded5a804a63a": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "86c1c232bdf39483": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "56fd069f84f9c53f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "01ed4c0158a758df": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "3ce816e102d421fd": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "f9d737ad437e7cbd": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "43d91d9af4092316": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "121f3889c3e54e0f": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "25adc8c3b528199b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b6c560829af10469": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "5f90e9b359e4a282": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "89ed59c8771649f4": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "98184b68ca2a97f9": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "01f5cf744bcb9eb4": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "b273f1c8e3900446": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "2043d8ef439d9aa2": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c982f5d3fa157492": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "a1725a76e8c4afae": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "c828b31f4f847c2b": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "519d9517984f8dd7": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "bf7d04ef4594cd32": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "db75c51729d61afe": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "89e45e1e2d9d2565": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "3bc469872d8dba24": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "1e5d53e38c4dbad6": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "6f574ef840f114b7": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "57c5bd7e2ee5045a": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "0c45978b0b9a9cc7": {
+    "first": "2026-12-25",
+    "source": "arxiv-cl"
+  },
+  "3fe07798b3d8972f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f8849b6427f65d22": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c324b44fadb1498a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "1f2a4750b97f00f1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "59eced7fe3c64b7e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b3350795ce222e3b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2187be271638a5a1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e5643f71c8801156": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "ce7799b744c40902": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "98b7969f7cd990da": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "87c0323eb933d724": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e5e94e8203bf6a7f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c03613d5935fe381": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a4b35b1440cecd07": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "bfc2af0314048df1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c45fc97cf4147cb3": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "91f19ab84a8a031a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "146c8eedaeee25e4": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8b91097c8e981b40": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0f832d9d31eca17d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "4dea7abd00756a07": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e27b025bc3b74bf2": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "aa470a07341aef8b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "9c24c85622c4b3c6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "bfaf59cd77ab850e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "793de527c531bd0e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "efdcb10e6ca3bb58": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "78c8c2f0c1f4ce5c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "eca8f8bfedfdba29": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8a17bc4f38c1a462": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "6f4bb562abca0230": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "27bf287a4d9de45a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8a2cc39179af8a4c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "766b133898303a68": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "73350bab3d8b9003": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e6b5d3d7121b5f1e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d8c367efe566d3b6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "63e4152465f09e2a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c363e2fbfce9b821": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "dd44947d895308c7": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b5de29729c91f716": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8bc8c54973791ab8": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "326b2363959a7421": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "88fbe11d4018ae4d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a9263389bd98a3a1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d37e8f2aeaf6a104": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0f98f27028e74b6a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "19ecb2f20d0a1fbf": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "45593833a690cf89": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "725a38df8eb1ec32": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "5f58808c8b91ee87": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e8b3b2ad3a17b71b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a364b5b7c6f6fd4c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0462a88d6f994d85": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f5245725e29222aa": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0a60d070c55cd9e6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b34904aa1b03b1ba": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0881fc3c40ae67ab": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e184b8f6dde3238d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c3e44e43ba1d0e0e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "18b84659599c3b77": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "525dae38510175eb": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "487cce681e79db15": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b54a3f6212361639": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "aa22f98f5edbd646": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "743414148bcde0b2": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "eb14753635125d0f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "25dec984f8bbbd33": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "53e20caab543d5c0": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f29609db006b5150": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "ddee67b4e09914c9": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f3b01652d9c20d45": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "df6f3a1f348c7fd1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3b54bae76bfa999f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "28a0aef076dd0955": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d86ccedd799bd0a4": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "44c4846a06fcb3c8": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a4ba0304adc2078f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f7d5d07e7cf3cf4b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d05ef9026aa618c6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "58dec250750b05fa": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "94512d4cce519458": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "bd60678c36e8f849": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "de9e121e062bcaa1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "1dea1ef70a1a5ced": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "dd7cca6c3e2d7af8": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c55ede68c038b437": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0dbdbe04e223085b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7a3023fd41e7115d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "94315f44bf0bdef8": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2d6ccd93fbdc2b5f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "9faf5400b153afb4": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "4852f23a386aa5ed": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "37ca748d0f156f4b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "9a58041aaa239946": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e883d011cc000b04": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "30eead0b8bf916bc": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a7373729ddc80fa3": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "ce18ae2f9cee9ed0": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e831cca4e70abbf4": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8426cdd1963193bb": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "433c5827b7d31405": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2a98e972db24b779": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8ae9d75ba456e436": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "073293a1883d84be": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "18a024383b480dc1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c66d1626a375b9d9": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "5194746c8d91fa72": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "8738e0ef95de508c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "769e8f9ad2d41568": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "17fc96c442a1fc06": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "001c127622b2bd44": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "272379c771d7da95": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a6b38bca3d3a29fd": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f802e430281edefa": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f35bd37a05f3526d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "304eace8d44a449b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "6fbe8fec43cdc32d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e1b26acd75aea045": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "ee12425fca03a3fb": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "82077475345c5aeb": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e170300df98b299a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "1397046d3086e1a5": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "07117f881b65edc1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "905536cb483a6e79": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "bfe985ff2ec4f960": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "6db9cd4c68954641": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c1fb22aed96bdd1d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "017abd1a82c6b5dd": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7cc327c5e7923936": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "686d93a3ea08c83d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "bc26a43dc333d98f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "43f2c14b6086d5f9": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d5782e4803113442": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "1e1cfc59f285a49f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "127dd680d08016e9": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "877e0d40dd21334a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "daf6531e5722ac01": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "6b8bf129364b1109": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "6d39b18fde606815": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "da198a18cf0dff20": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "19799ce6a9447067": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "90a1f14bf5342f6a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "49b13615502cbce3": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0a4fb0b40be65570": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "fc1f70086baf4720": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e570108daee2836c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "1e99dc24e9bcc33c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "28059ad58f574af3": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7a9078dc58c34b88": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3e19ccbe09cde5da": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a399d7934fb85cf6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "23582c5bc0955755": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7b92b4ef649bf6c6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b4b8ea4e0417e052": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "30d3cf6b3045af33": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a89919d175a43a94": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "88a952f040437e42": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "fb0f339b3c7b94af": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7f7dc67044870317": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a348e60f78d2fc2b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f5a5599f2e04ff69": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2c1092a9262725c5": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "ddef78e910fa073d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e75d60f8db2ef768": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "88acf496d413c0d2": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "6990587219eae149": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "71776305499c2fae": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d1a69cd2bd9c96b7": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "470de16ec398f4c1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3b9029a800e40b64": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "9c1dd268bc1b5aa7": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "faca6e95c3e8c6aa": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c9a9328229ebba01": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "901077edc366878c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b11b4d8c23968ad6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "06c2abc720280513": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "128fb137b3aa05e6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e238440846091717": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "981ab9738e61b720": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "df19a83674ff8cc2": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "549e7f324f51feb3": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "592211904e62f128": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "12ad773a7e89d488": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b7ec49fe3b14df3c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3962031ca988cf6f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "295454e3f3cd0772": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "b25f07c7fa001953": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c431e4b7105c4e2d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "65c37979b8d125d6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d8f9cc419b0e7c52": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c382674f310a506b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "884638ca9af87782": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c81cf6cafa5a39a1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "52c290520723935a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f912fe8cbe4baa9d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "62a82bc5753fbdf6": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2ab4adaa757178af": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e361a71c81c57c78": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "5b97b6c225887074": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "96846d99eed74d2e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "ad5ece02cfaba0b4": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0858f0f579a506e7": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3dcd2cf6ac70cb9e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0e025045e4aca8e1": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e7c3d77c1d91e6a7": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3f33755663f7c719": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "87de0dc1c8b2c61e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0b38ca569b8b2802": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "fb19d2f89069c0d0": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "4e3314d73ba5b0d2": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2fa2a4c17206bafc": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "cb179aa2a026049c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "9109013a9693590a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "250d07dcb05bca3b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "300585b8fd25f71c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "99c2ba18f341edd4": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "214eb0c52c508a43": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "64aae6d62a15fe1f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "31cd7c48043a52fe": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "87828c1a5da10aca": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "3627bd459ce7706a": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2ead682152af9f8e": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "30ebc83b52b5a206": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "2d5a46c78af95ceb": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7ab4807c6e3ac873": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "e2c0d2913b9ede47": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "893c6ee2c8d53308": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "c210553e5c041177": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "0b15db5e574a696c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f50de5201731df3b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "900de32cbfcaa64b": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d84997e91215acd2": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "a13d16cf49b36737": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "53074c264bd7a618": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f77a285fb79a8e1f": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "d9fa7162861b509d": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "515c74649d933670": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "f390255b5497e61c": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7257197418a7c923": {
+    "first": "2026-12-25",
+    "source": "arxiv-lg"
+  },
+  "7cb98c2562b7ebc9": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c55a64ea4f5cad7c": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "69c613addd642f44": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "6f1393e4097e8239": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c3ab9206bcbac865": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ff03cc83455289fa": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f2e7e6b23171dddd": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "8fa6db100dfd8310": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "17eb4b7ccf77e349": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "7a66666c13609e98": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "d4c6ddb9f1d065e5": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "558a6cc2c722ba30": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f6ac976cbe52db96": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c4096ca692bb4aab": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "0c8ca8f19c030719": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ae58422066b66d98": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3b68e81b3fa2123e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "2dd9556936aac642": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "161a4bce94a2f747": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "b8238b913cb4f701": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "b086787b2fc31389": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "31e8d802e65c92f7": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "5ca0fa86be3e140f": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "21730e9d55601606": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "29d03fd9b1aa26ff": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3f2c60d65e84d086": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c3db8eef6f2ed948": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "8b705c338b0d2452": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "6f23ab377b57d6df": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "8996da5ea6dd8a4d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "5b5a1de6f5e4cccc": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "44e964cf2e48588d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "de0eb9869e83e76c": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c1b1e69b442a47dd": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "8a7e740443e2bd94": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c02b843a790366dc": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3b154912ba882275": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "53edf9facf1d91e7": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "63b5ac1ede92d09d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "bb79bd74a964cb43": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4318907c8262589d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "b9d3b8d2a3f7aeed": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "085a2c54ffa76f36": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "2b87e2c8d776e52c": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "9ec1b0b832ad5eaa": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "dfa8db60fe7bd13e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ede1f1bf9f198119": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "9a4abe7fb3e65eaa": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "9d0e9de444633400": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "bddd6bff15980c0e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4f02f8526ecd218a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f283c1bad5980783": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "76ded5cd95a5c670": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4b94d9815923e3ad": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4a24cbe37bb1ebb8": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "57ec2fb1c79a108d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "d49abf1f3a3ca956": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "633030080b24fec6": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "438f2bb7392ab8d5": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "104b421cae9c536e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "44e425a6787fdc0a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "459bdede24c60cec": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f1c1e5e2336fcc34": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "01e2357f6474109f": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "93438c2a8d38825d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "52461cb1eb8df391": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4428f36a3715fe69": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "29a9cba206f7c3a0": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "80b7668d88fba9bc": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "d7eb3cfa5eaa947e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c6c01f5c83c53862": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "64687da76ac813de": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "32591a2d94147a6e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "da5273e32b5dc2e8": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ea1a569f570d9baa": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a930b0dad6677287": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "814b8cfda6c6d72e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3f0da5dd61929f2b": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "7681da5d0dcb83a2": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4b85cae7f7d42627": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f1f2d92857527862": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f372441b524351b7": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "0aa14ef385eeb378": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "69a45df69164b54a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c91e3d8da17fa498": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4e9ac3b87a0423c6": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "968c4ccd74a6169d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "efe9a79229dbc917": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "e4309b6202bc29b1": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "7d6d667caa81a96c": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a8bc248d8f4d5c82": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "cfb6c738f4fbe34d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a33228a63f3c1d8e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4dc9aeff61af48c0": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "1264cd587a45f76a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c6783f6fc1d72893": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f72edab3638c864f": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "116b34964e417850": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c914474841077fde": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4136e743983a78af": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "1e6582ec31211dbc": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "82c72333fd90fb3e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f47f19f6cb5f2c9e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "b4587b1870d2ed38": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a090ea6c07506a7a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "7bb4eaa8176ea2e0": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "905a59e097dd719d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fb7e6ea631fb272b": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "71ad35a7968d691d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "9e60431359e019e8": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "66d4e214b264f8ff": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "e2aea8a1e2ef42d0": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "445e2f29112e93a1": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "891ada2824522b4e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "9c632e11bd121c22": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "32bfb4e41a8f6f79": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "5aecf23524f1416c": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "51dc6dfc3b335a6a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c3b529fb31a91fcc": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fb0c39ff94d37015": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fd99afa7f4d63a82": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "5ebd87de968a90bb": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "0c3652951f954884": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "0b63a57778854fd9": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fdacf2ffa871e7ae": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ac69e637bafef634": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3d6fb82333589006": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f7d37ef314a3c185": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "7c279fe6cffdff7c": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c999819c4007dfc9": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "81a1120a957ed422": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "1f974a0cbdd54464": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "4a1b8f32f24499ea": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3a6ac2084d35b910": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "b2f2c135cc39fc85": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "d77e0a42b1be645d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a0f76688cacc9fa2": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a7a7cdb4854870b3": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "6abd6f992d01f697": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "1874076d849e073d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "1a1ba1e088fd215a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "a55c3e5fcc2a4406": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f74b1e1641e94e90": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "2ebe0731306ede0d": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "306afaf908315ff5": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "aa6367dcb25ec771": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "da3aced9d12f84b5": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "0f201d240ba1320e": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "04a3f64c7418e822": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "beafc3098d44a9d8": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "b0b96298c43e29ca": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "154a069b42dd1265": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ad7ae55b7184a117": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "7d943839f601504a": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "da7e84bb7d30ddc2": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ae8809c539bc1865": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "65cfff620bc601be": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "d4eee5ccae7e6d79": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fe5f3faaccfb1931": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "74627c2f055a06a6": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "300094c4fa2a73e8": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "8fad43128b0cf008": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "663aff45a7fa3ca7": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fd6f27d8dedabcb4": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "c73a233567cf1f36": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "00203b9dc6adadba": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "3f798b83ee169388": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "5b414064ec383b08": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "fbb8f3ba082ba408": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "e24c444d12591b07": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f591947a5e26824f": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "f8dbb16937510ae3": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ad2cbba4cf27e4db": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "191a05eab94fa019": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "e0a7590cd546e419": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "37ba2302a432b4dc": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "ac34b397be193b2b": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "82722145f1ec6af7": {
+    "first": "2026-12-25",
+    "source": "arxiv-ai"
+  },
+  "d383c390fcb42366": {
+    "first": "2026-12-25",
+    "source": "simonw"
+  },
+  "c8c84f9757f21c9e": {
+    "first": "2026-12-25",
+    "source": "simonw"
+  },
+  "bc6e3fc9b9f61b39": {
+    "first": "2026-12-25",
+    "source": "simonw"
+  },
+  "c1091c55604d60f6": {
+    "first": "2026-12-25",
+    "source": "verge-ai"
+  },
+  "dd87d41dc2fa5cdd": {
+    "first": "2026-12-25",
+    "source": "verge-ai"
+  },
+  "ba4045c1a8db667f": {
+    "first": "2026-12-25",
+    "source": "latent-space"
+  },
+  "026de195031cf1b0": {
+    "first": "2026-12-25",
+    "source": "hn"
+  },
+  "4f2ac1f041582053": {
+    "first": "2026-12-25",
+    "source": "hn"
+  },
+  "b6e88a239882bbe1": {
+    "first": "2026-12-25",
+    "source": "hn"
+  },
+  "2f7888b38015f388": {
+    "first": "2026-12-25",
+    "source": "hn"
   }
 }

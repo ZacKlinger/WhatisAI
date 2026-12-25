@@ -1294,5 +1294,33 @@
     "AI safety": 2,
     "__items": 738,
     "__observed": true
+  },
+  "2026-12-25": {
+    "Evaluations": 112,
+    "US AI policy": 22,
+    "Agents": 154,
+    "Reasoning models": 10,
+    "Open-weight models": 30,
+    "Chips and compute": 18,
+    "Security and jailbreaks": 20,
+    "Data centers and energy": 2,
+    "Coding assistants": 15,
+    "Robotics": 36,
+    "Model releases": 18,
+    "Multimodal and video": 73,
+    "Productivity": 3,
+    "Copyright and data": 17,
+    "Alignment": 31,
+    "Jobs and labor": 4,
+    "Hallucination": 9,
+    "AI for science": 27,
+    "Interpretability": 17,
+    "Scaling": 5,
+    "International governance": 2,
+    "Dangerous capabilities": 1,
+    "China and AI": 2,
+    "AI safety": 1,
+    "__items": 639,
+    "__observed": true
   }
 }

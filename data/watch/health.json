@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sources": {
     "anthropic-news": {
       "ok": true,
@@ -35,15 +35,15 @@
     },
     "arxiv-cl": {
       "ok": true,
-      "count": 207
+      "count": 208
     },
     "arxiv-lg": {
       "ok": true,
-      "count": 429
+      "count": 365
     },
     "arxiv-ai": {
       "ok": true,
-      "count": 453
+      "count": 401
     },
     "metr": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 5
+      "count": 4
     }
   }
 }
