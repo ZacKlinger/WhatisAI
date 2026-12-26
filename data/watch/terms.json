@@ -1322,5 +1322,16 @@
     "AI safety": 1,
     "__items": 639,
     "__observed": true
+  },
+  "2026-12-26": {
+    "Chips and compute": 1,
+    "US AI policy": 1,
+    "Hallucination": 1,
+    "Productivity": 1,
+    "AI for science": 1,
+    "Data centers and energy": 1,
+    "Agents": 1,
+    "__items": 9,
+    "__observed": true
   }
 }

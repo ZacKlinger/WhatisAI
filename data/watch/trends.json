@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "windowDays": 7,
   "baselineDays": 28,
-  "daysOfHistory": 58,
+  "daysOfHistory": 59,
   "recentObservedDays": 7,
   "baselineObservedDays": 25,
   "comparisonReady": false,
-  "itemsLastWeek": 4523,
+  "itemsLastWeek": 4498,
   "rising": [],
   "volume": [
     {
@@ -14,12 +14,11 @@
       "modules": [
         "agents-and-tools"
       ],
-      "recent": 983,
-      "base": 2750,
-      "share": 0.21733362812292725,
+      "recent": 976,
+      "base": 2757,
+      "share": 0.2169853268119164,
       "lift": null,
       "series": [
-        0,
         1,
         0,
         227,
@@ -46,7 +45,8 @@
         338,
         170,
         170,
-        154
+        154,
+        1
       ]
     },
     {
@@ -55,12 +55,11 @@
         "benchmarks",
         "evaluation-science"
       ],
-      "recent": 714,
+      "recent": 712,
       "base": 2327,
-      "share": 0.15785982754808756,
+      "share": 0.15829257447754558,
       "lift": null,
       "series": [
-        1,
         0,
         0,
         201,
@@ -87,7 +86,8 @@
         266,
         107,
         120,
-        112
+        112,
+        0
       ]
     },
     {
@@ -95,12 +95,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 486,
-      "base": 1761,
-      "share": 0.10745080698651338,
+      "recent": 484,
+      "base": 1762,
+      "share": 0.10760337927967986,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         145,
@@ -127,7 +126,8 @@
         188,
         83,
         64,
-        73
+        73,
+        0
       ]
     },
     {
@@ -135,12 +135,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 228,
+      "recent": 227,
       "base": 733,
-      "share": 0.050409020561574175,
+      "share": 0.05046687416629613,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         60,
@@ -167,7 +166,8 @@
         80,
         44,
         34,
-        36
+        36,
+        0
       ]
     },
     {
@@ -177,11 +177,10 @@
         "deception-and-scheming"
       ],
       "recent": 182,
-      "base": 510,
-      "share": 0.04023877957108114,
+      "base": 509,
+      "share": 0.04046242774566474,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         33,
@@ -208,7 +207,8 @@
         63,
         31,
         32,
-        31
+        31,
+        0
       ]
     },
     {
@@ -216,12 +216,11 @@
       "modules": [
         "ai-supply-chain"
       ],
-      "recent": 177,
-      "base": 483,
-      "share": 0.03913331859385364,
+      "recent": 175,
+      "base": 485,
+      "share": 0.03890618052467763,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         38,
@@ -248,7 +247,8 @@
         64,
         28,
         27,
-        30
+        30,
+        0
       ]
     },
     {
@@ -257,11 +257,10 @@
         "measuring-progress"
       ],
       "recent": 169,
-      "base": 505,
-      "share": 0.03736458103028963,
+      "base": 504,
+      "share": 0.03757225433526012,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         44,
@@ -288,7 +287,8 @@
         49,
         28,
         35,
-        27
+        27,
+        1
       ]
     },
     {
@@ -297,11 +297,10 @@
         "us-ai-policy"
       ],
       "recent": 136,
-      "base": 375,
-      "share": 0.030068538580588104,
+      "base": 376,
+      "share": 0.03023566029346376,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         31,
@@ -328,7 +327,8 @@
         48,
         27,
         15,
-        22
+        22,
+        1
       ]
     },
     {
@@ -339,10 +339,9 @@
       ],
       "recent": 131,
       "base": 341,
-      "share": 0.0289630776033606,
+      "share": 0.02912405513561583,
       "lift": null,
       "series": [
-        0,
         1,
         0,
         20,
@@ -369,7 +368,8 @@
         46,
         20,
         25,
-        18
+        18,
+        1
       ]
     },
     {
@@ -379,11 +379,10 @@
         "evidence-on-work"
       ],
       "recent": 112,
-      "base": 358,
-      "share": 0.024762325889896086,
+      "base": 357,
+      "share": 0.024899955535793685,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         28,
@@ -410,7 +409,8 @@
         43,
         21,
         14,
-        15
+        15,
+        0
       ]
     },
     {
@@ -419,12 +419,11 @@
         "data",
         "governance-landscape"
       ],
-      "recent": 111,
-      "base": 270,
-      "share": 0.024541233694450586,
+      "recent": 110,
+      "base": 271,
+      "share": 0.024455313472654512,
       "lift": null,
       "series": [
-        2,
         0,
         0,
         29,
@@ -451,7 +450,8 @@
         36,
         22,
         19,
-        17
+        17,
+        0
       ]
     },
     {
@@ -462,10 +462,9 @@
       ],
       "recent": 104,
       "base": 348,
-      "share": 0.02299358832633208,
+      "share": 0.023121387283236993,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         38,
@@ -492,7 +491,8 @@
         42,
         16,
         12,
-        17
+        17,
+        0
       ]
     },
     {
@@ -500,12 +500,11 @@
       "modules": [
         "dangerous-capabilities"
       ],
-      "recent": 102,
+      "recent": 101,
       "base": 306,
-      "share": 0.02255140393544108,
+      "share": 0.022454424188528235,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         31,
@@ -532,7 +531,8 @@
         31,
         15,
         24,
-        20
+        20,
+        0
       ]
     },
     {
@@ -540,12 +540,11 @@
       "modules": [
         "system-cards"
       ],
-      "recent": 98,
-      "base": 297,
-      "share": 0.021667035153659076,
+      "recent": 95,
+      "base": 298,
+      "share": 0.021120497999110716,
       "lift": null,
       "series": [
-        0,
         0,
         0,
         28,
@@ -572,7 +571,8 @@
         27,
         17,
         15,
-        18
+        18,
+        0
       ]
     }
   ],
@@ -629,19 +629,19 @@
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "ok": true,
-      "count": 208
+      "count": 0
     },
     {
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "ok": true,
-      "count": 365
+      "count": 0
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "ok": true,
-      "count": 401
+      "count": 0
     },
     {
       "id": "metr",

@@ -1,0 +1,156 @@
+[
+  {
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "url": "https://huggingface.co/papers/2612.41052",
+    "published": "2026-12-23T19:00:00.000Z",
+    "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and ze",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "5f9ddc63f24c1fe9",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "published": "2026-12-26T05:10:47+00:00",
+    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. - Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutati",
+    "id": "12f54352f7717f8f",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "datasette-sparklines 0.1",
+    "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "published": "2026-12-25T08:57:27+00:00",
+    "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+    "id": "53c54162f59165cf",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "sourceUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "credit": "David Nield",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sat, 26 Dec 2026 10:30:00 +0000",
+    "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+    "id": "c2ac9fa1e6e7099d",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "You’ll Need to Update Your Phone More Often Now",
+    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+      "sourceUrl": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "credit": "Kate O'Flaherty",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sat, 26 Dec 2026 10:00:00 +0000",
+    "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+    "id": "cca13ec831814188",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "discussion": "https://news.ycombinator.com/item?id=51060623",
+    "published": "2026-12-26T13:05:59Z",
+    "summary": "",
+    "engagement": {
+      "points": 241,
+      "comments": 222
+    },
+    "id": "885238e4d9485952",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "discussion": "https://news.ycombinator.com/item?id=51062008",
+    "published": "2026-12-26T15:20:23Z",
+    "summary": "",
+    "engagement": {
+      "points": 137,
+      "comments": 64
+    },
+    "id": "b22f0f4dfc6cc722",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "discussion": "https://news.ycombinator.com/item?id=51062125",
+    "published": "2026-12-26T15:29:30Z",
+    "summary": "",
+    "engagement": {
+      "points": 108,
+      "comments": 67
+    },
+    "id": "2dd5cb59a388c739",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussion": "https://news.ycombinator.com/item?id=51062875",
+    "published": "2026-12-26T16:19:19Z",
+    "summary": "",
+    "engagement": {
+      "points": 59,
+      "comments": 11
+    },
+    "id": "a9af9ae6594c0b33",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]
