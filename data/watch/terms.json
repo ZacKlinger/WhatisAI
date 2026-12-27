@@ -1333,5 +1333,15 @@
     "Agents": 1,
     "__items": 9,
     "__observed": true
+  },
+  "2026-12-27": {
+    "Agents": 3,
+    "Multimodal and video": 1,
+    "Coding assistants": 2,
+    "China and AI": 1,
+    "Jobs and labor": 1,
+    "Chips and compute": 2,
+    "__items": 11,
+    "__observed": true
   }
 }

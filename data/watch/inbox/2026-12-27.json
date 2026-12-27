@@ -1,0 +1,193 @@
+[
+  {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "thumbnail": {
+      "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "credit": "Google DeepMind",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sun, 27 Dec 2026 14:50:31 +0000",
+    "summary": "",
+    "id": "7ae5d5093d752f77",
+    "source": "deepmind",
+    "sourceName": "Google DeepMind",
+    "category": "lab",
+    "weight": 0.95,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Publishing Git repos with a static site generator",
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "published": "2026-12-27T12:25:25+00:00",
+    "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+    "id": "f3df2abbd9888490",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Endings and Beginnings",
+    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "published": "2026-12-27T11:54:04+00:00",
+    "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this tec",
+    "id": "c131aa7ec72dd660",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "published": "2026-12-27T10:05:56+00:00",
+    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival - Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulti",
+    "id": "1f42131e05e11d36",
+    "source": "simonw",
+    "sourceName": "Simon Willison",
+    "category": "newsletter",
+    "weight": 0.5,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "credit": "Paresh Dave",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sun, 27 Dec 2026 11:00:00 +0000",
+    "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+    "id": "aa71f5ce938de291",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+      "sourceUrl": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "credit": "Reece Rogers",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sun, 27 Dec 2026 10:30:00 +0000",
+    "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "id": "a099ac1c82b7ec7c",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "url": "https://latent.space/p/goodfire-2/",
+    "thumbnail": {
+      "url": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
+      "sourceUrl": "https://latent.space/p/goodfire-2/",
+      "credit": "Latent.Space",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Sat, 26 Dec 2026 23:44:20 GMT",
+    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+    "id": "dface7d065af9b54",
+    "source": "latent-space",
+    "sourceName": "Latent Space",
+    "category": "media",
+    "weight": 0.5,
+    "format": "podcast",
+    "trendOnly": false
+  },
+  {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "discussion": "https://news.ycombinator.com/item?id=51072023",
+    "published": "2026-12-27T09:16:39Z",
+    "summary": "",
+    "engagement": {
+      "points": 349,
+      "comments": 205
+    },
+    "id": "d796101a652659e8",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "discussion": "https://news.ycombinator.com/item?id=51073598",
+    "published": "2026-12-27T13:29:24Z",
+    "summary": "",
+    "engagement": {
+      "points": 139,
+      "comments": 79
+    },
+    "id": "2439b5d51133b302",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "discussion": "https://news.ycombinator.com/item?id=51070459",
+    "published": "2026-12-27T04:46:00Z",
+    "summary": "",
+    "engagement": {
+      "points": 109,
+      "comments": 53
+    },
+    "id": "acd902f271f8f233",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Neural nets, fluids and splats on a 1988 console [video]",
+    "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+    "discussion": "https://news.ycombinator.com/item?id=51063422",
+    "published": "2026-12-26T16:54:35Z",
+    "summary": "",
+    "engagement": {
+      "points": 19,
+      "comments": 3
+    },
+    "id": "3b6f95af6a35912c",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]
