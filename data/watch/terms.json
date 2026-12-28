@@ -1343,5 +1343,24 @@
     "Chips and compute": 2,
     "__items": 11,
     "__observed": true
+  },
+  "2026-12-28": {
+    "State AI laws": 1,
+    "Open-weight models": 3,
+    "Copyright and data": 1,
+    "Evaluations": 5,
+    "Multimodal and video": 7,
+    "Agents": 7,
+    "Robotics": 3,
+    "Alignment": 2,
+    "Chips and compute": 3,
+    "AI for science": 4,
+    "Coding assistants": 2,
+    "Model releases": 1,
+    "Data centers and energy": 1,
+    "Export controls": 1,
+    "China and AI": 1,
+    "__items": 40,
+    "__observed": true
   }
 }

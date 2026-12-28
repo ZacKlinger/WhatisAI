@@ -1,0 +1,491 @@
+[
+  {
+    "id": "7720acea4aebf643",
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "url": "https://huggingface.co/papers/2612.40074",
+    "score": 0.454,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0.11
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "9eac3d45a5bf199f",
+    "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+    "url": "https://huggingface.co/papers/2612.38166",
+    "score": 0.443,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "b682e679cb2c4832",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://huggingface.co/papers/2612.41456",
+    "score": 0.417,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 1
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "15b7a4e9afcab762",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "score": 0.407,
+    "parts": {
+      "authority": 0.45,
+      "corroboration": 0,
+      "impact": 1,
+      "engagement": 0
+    },
+    "categories": [
+      "media"
+    ],
+    "format": "article",
+    "sources": [
+      "The Verge"
+    ]
+  },
+  {
+    "id": "2d785b8c675db603",
+    "title": "The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+    "url": "https://www.nber.org/papers/w36170#fromrss",
+    "score": 0.387,
+    "parts": {
+      "authority": 0.75,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "economy"
+    ],
+    "format": "article",
+    "sources": [
+      "NBER Working Papers"
+    ]
+  },
+  {
+    "id": "40f2ddd3f371340d",
+    "title": "Human Decisions and Machine Predictions in Multistage Systems -- by E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan",
+    "url": "https://www.nber.org/papers/w36173#fromrss",
+    "score": 0.387,
+    "parts": {
+      "authority": 0.75,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "economy"
+    ],
+    "format": "article",
+    "sources": [
+      "NBER Working Papers"
+    ]
+  },
+  {
+    "id": "fc9fc447609268ba",
+    "title": "Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong",
+    "url": "https://www.nber.org/papers/w36180#fromrss",
+    "score": 0.387,
+    "parts": {
+      "authority": 0.75,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "economy"
+    ],
+    "format": "article",
+    "sources": [
+      "NBER Working Papers"
+    ]
+  },
+  {
+    "id": "abd362354053fc38",
+    "title": "AI for Scientific Discovery: How Researchers Use Claude -- by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory",
+    "url": "https://www.nber.org/papers/w36184#fromrss",
+    "score": 0.387,
+    "parts": {
+      "authority": 0.75,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "economy"
+    ],
+    "format": "article",
+    "sources": [
+      "NBER Working Papers"
+    ]
+  },
+  {
+    "id": "7ae5d5093d752f77",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "score": 0.37,
+    "parts": {
+      "authority": 0.95,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "thumbnail": {
+      "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "credit": "Google DeepMind",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "sources": [
+      "Google DeepMind"
+    ]
+  },
+  {
+    "id": "782a669d6b32df73",
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "url": "https://huggingface.co/papers/2612.37610",
+    "score": 0.355,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.38
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "b5ded3646b579c03",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "score": 0.348,
+    "parts": {
+      "authority": 0.35,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 1
+    },
+    "categories": [
+      "community"
+    ],
+    "format": "article",
+    "sources": [
+      "Hacker News"
+    ]
+  },
+  {
+    "id": "77bb50393ff1b5bc",
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "url": "https://huggingface.co/papers/2612.39241",
+    "score": 0.336,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.19
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "209768ef4852f330",
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "url": "https://huggingface.co/papers/2612.41334",
+    "score": 0.335,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.17
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "c37c2358a8af06ba",
+    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+    "url": "https://huggingface.co/papers/2612.27098",
+    "score": 0.334,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.16
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "9f230c8fe7528452",
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://huggingface.co/papers/2612.37545",
+    "score": 0.33,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.13
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "bc28da97f006e835",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "url": "https://huggingface.co/papers/2612.40783",
+    "score": 0.33,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.13
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "ea4160aadeaa664f",
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "url": "https://huggingface.co/papers/2612.37753",
+    "score": 0.325,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.07
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "36660849f39cb640",
+    "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "url": "https://huggingface.co/papers/2612.27322",
+    "score": 0.324,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.06
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "44baa2468e968939",
+    "title": "Motion World Models for Robot Control",
+    "url": "https://huggingface.co/papers/2612.41448",
+    "score": 0.321,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.04
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "9c08bd1337aad059",
+    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "url": "https://huggingface.co/papers/2612.40707",
+    "score": 0.32,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.03
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "4607e2b2d50284a4",
+    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "url": "https://huggingface.co/papers/2612.40750",
+    "score": 0.32,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.03
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "6b82e13ee1b42f8e",
+    "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+    "url": "https://huggingface.co/papers/2612.40423",
+    "score": 0.32,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.03
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "6f627149143d54e3",
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "url": "https://huggingface.co/papers/2612.40471",
+    "score": 0.32,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0.03
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "75ce3bd1be583ad1",
+    "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+    "url": "https://huggingface.co/papers/2612.40160",
+    "score": 0.318,
+    "parts": {
+      "authority": 0.55,
+      "corroboration": 0,
+      "impact": 0.5,
+      "engagement": 0
+    },
+    "categories": [
+      "research"
+    ],
+    "format": "article",
+    "sources": [
+      "Hugging Face Daily Papers"
+    ]
+  },
+  {
+    "id": "4489be778a72fadf",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "score": 0.317,
+    "parts": {
+      "authority": 0.8,
+      "corroboration": 0,
+      "impact": 0.15,
+      "engagement": 0
+    },
+    "categories": [
+      "lab"
+    ],
+    "format": "article",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "credit": "Blog Team",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "sources": [
+      "Google AI"
+    ]
+  }
+]
