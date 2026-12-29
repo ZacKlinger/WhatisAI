@@ -1,0 +1,819 @@
+[
+  {
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "credit": "News from Google Team",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "id": "17a126bdef40b599",
+    "source": "google-ai",
+    "sourceName": "Google AI",
+    "category": "lab",
+    "weight": 0.8,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "thumbnail": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "credit": "News from Google Team",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "id": "8f5e311dbe3680de",
+    "source": "google-ai",
+    "sourceName": "Google AI",
+    "category": "lab",
+    "weight": 0.8,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+    "url": "https://huggingface.co/papers/2612.21216",
+    "published": "2026-12-12T19:00:00.000Z",
+    "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers ex",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "e0c2f82ea2b67fdd",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Social Robots and Loneliness: A Meta-Analysis",
+    "url": "https://huggingface.co/papers/2612.31372",
+    "published": "2026-12-16T19:00:00.000Z",
+    "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated int",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "c8793b6c6cdcb384",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+    "url": "https://huggingface.co/papers/2612.42892",
+    "published": "2026-12-25T19:00:00.000Z",
+    "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint re",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "9e0dcc57420c65ff",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+    "url": "https://huggingface.co/papers/2612.42984",
+    "published": "2026-12-25T19:00:00.000Z",
+    "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition: any",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "857f178bea151517",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+    "url": "https://huggingface.co/papers/2612.37636",
+    "published": "2026-12-21T19:00:00.000Z",
+    "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, Slid",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "0799831a797493b8",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Contextual Person Search with Extended Identity",
+    "url": "https://huggingface.co/papers/2612.44197",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new",
+    "engagement": {
+      "upvotes": 0
+    },
+    "id": "afc879dc803ed2f5",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+    "url": "https://huggingface.co/papers/2612.41896",
+    "published": "2026-12-24T19:00:00.000Z",
+    "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across l",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "e5ae9674222f908e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "url": "https://huggingface.co/papers/2612.44518",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does n",
+    "engagement": {
+      "upvotes": 1
+    },
+    "id": "9ac6cfa8f11956b4",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+    "url": "https://huggingface.co/papers/2612.44265",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "fd85924aa8659d49",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+    "url": "https://huggingface.co/papers/2612.31986",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline to",
+    "engagement": {
+      "upvotes": 11
+    },
+    "id": "ad6be1836cdab811",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "OMNIVIA Technical Report",
+    "url": "https://huggingface.co/papers/2612.45296",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's i",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "93d19b39d5564fb0",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+    "url": "https://huggingface.co/papers/2612.45136",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal ",
+    "engagement": {
+      "upvotes": 12
+    },
+    "id": "346063117cabbbb4",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+    "url": "https://huggingface.co/papers/2612.45090",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a shar",
+    "engagement": {
+      "upvotes": 2
+    },
+    "id": "ff2a95c3bfb4a16a",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+    "url": "https://huggingface.co/papers/2612.44332",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a natu",
+    "engagement": {
+      "upvotes": 13
+    },
+    "id": "95d665ad6bafa7de",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+    "url": "https://huggingface.co/papers/2612.44020",
+    "published": "2026-12-26T19:00:00.000Z",
+    "summary": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures. Distillin",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "82093102551df371",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+    "url": "https://huggingface.co/papers/2612.45079",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to th",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "5cee9efb108f1611",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Decision Assistants",
+    "url": "https://huggingface.co/papers/2612.37771",
+    "published": "2026-12-21T19:00:00.000Z",
+    "summary": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of actions,",
+    "engagement": {
+      "upvotes": 8
+    },
+    "id": "446d1f25f9196635",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+    "url": "https://huggingface.co/papers/2612.44391",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GEN",
+    "engagement": {
+      "upvotes": 13
+    },
+    "id": "7d322828b9a12207",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "url": "https://huggingface.co/papers/2612.44940",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence ",
+    "engagement": {
+      "upvotes": 11
+    },
+    "id": "ec46ef4f46b57a87",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "url": "https://huggingface.co/papers/2612.45387",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and in",
+    "engagement": {
+      "upvotes": 29
+    },
+    "id": "2bb69423a4d0943c",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+    "url": "https://huggingface.co/papers/2612.32309",
+    "published": "2026-12-18T19:00:00.000Z",
+    "summary": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may co",
+    "engagement": {
+      "upvotes": 7
+    },
+    "id": "4491ed93faac64f6",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+    "url": "https://huggingface.co/papers/2612.44439",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects ",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "33aa195b5898963d",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+    "url": "https://huggingface.co/papers/2612.42665",
+    "published": "2026-12-25T19:00:00.000Z",
+    "summary": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source reg",
+    "engagement": {
+      "upvotes": 17
+    },
+    "id": "ede2ad898bcf08e9",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "url": "https://huggingface.co/papers/2612.44721",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregres",
+    "engagement": {
+      "upvotes": 59
+    },
+    "id": "0ba5f2cd0df14e13",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "url": "https://huggingface.co/papers/2612.44397",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six models",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "251520545f2f41be",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "url": "https://huggingface.co/papers/2612.41976",
+    "published": "2026-12-24T19:00:00.000Z",
+    "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over di",
+    "engagement": {
+      "upvotes": 18
+    },
+    "id": "4c6b7965a9a39fd3",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "url": "https://huggingface.co/papers/2612.44071",
+    "published": "2026-12-27T19:00:00.000Z",
+    "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted tou",
+    "engagement": {
+      "upvotes": 3
+    },
+    "id": "59142725a34059d0",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "url": "https://huggingface.co/papers/2612.42483",
+    "published": "2026-12-25T19:00:00.000Z",
+    "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-princ",
+    "engagement": {
+      "upvotes": 6
+    },
+    "id": "ec96dd8b64628f56",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "url": "https://huggingface.co/papers/2612.27445",
+    "published": "2026-12-21T19:00:00.000Z",
+    "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy",
+    "engagement": {
+      "upvotes": 9
+    },
+    "id": "5538c9c670c23263",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "url": "https://huggingface.co/papers/2612.38874",
+    "published": "2026-12-22T19:00:00.000Z",
+    "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries a",
+    "engagement": {
+      "upvotes": 4
+    },
+    "id": "5f0bafc6709bec3e",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "url": "https://huggingface.co/papers/2612.42338",
+    "published": "2026-12-24T19:00:00.000Z",
+    "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world b",
+    "engagement": {
+      "upvotes": 5
+    },
+    "id": "096c9337bc45830a",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "url": "https://huggingface.co/papers/2612.41890",
+    "published": "2026-12-24T19:00:00.000Z",
+    "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For da",
+    "engagement": {
+      "upvotes": 12
+    },
+    "id": "92751f6dac9bc56c",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "url": "https://huggingface.co/papers/2612.42213",
+    "published": "2026-12-24T19:00:00.000Z",
+    "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored fe",
+    "engagement": {
+      "upvotes": 23
+    },
+    "id": "01a86b8b7c2b2230",
+    "source": "hf-papers",
+    "sourceName": "Hugging Face Daily Papers",
+    "category": "research",
+    "weight": 0.55,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "published": "2026-12-29T08:57:14-05:00",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+    "id": "91e4d69ff76f2535",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "published": "2026-12-29T08:00:00-05:00",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+    "id": "6577ca1e06b83efc",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "published": "2026-12-29T08:00:00-05:00",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+    "id": "0c742d8bacd1e99a",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "published": "2026-12-29T06:11:29-05:00",
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+    "id": "711573dcb6334a91",
+    "source": "verge-ai",
+    "sourceName": "The Verge",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Get Ready for AI in Your Brain",
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "credit": "Emily Mullin",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+    "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+    "id": "b7ffc00cd6dcfc9a",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "The Worst Hacks of 2026",
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "thumbnail": {
+      "url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+      "sourceUrl": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "credit": "Lily Hay Newman, Matt Burgess",
+      "alt": "",
+      "provenance": "feed"
+    },
+    "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+    "id": "2da11bd7f9c4d32a",
+    "source": "wired-ai",
+    "sourceName": "WIRED",
+    "category": "media",
+    "weight": 0.45,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+    "url": "https://latent.space/p/ainews-declaude/",
+    "published": "Tue, 29 Dec 2026 06:27:20 GMT",
+    "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+    "id": "1c948446036462b6",
+    "source": "latent-space",
+    "sourceName": "Latent Space",
+    "category": "media",
+    "weight": 0.5,
+    "format": "podcast",
+    "trendOnly": false
+  },
+  {
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussion": "https://news.ycombinator.com/item?id=51097445",
+    "published": "2026-12-29T01:18:53Z",
+    "summary": "",
+    "engagement": {
+      "points": 1040,
+      "comments": 727
+    },
+    "id": "02098b1a61cb41f2",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "discussion": "https://news.ycombinator.com/item?id=51104011",
+    "published": "2026-12-29T14:16:35Z",
+    "summary": "",
+    "engagement": {
+      "points": 972,
+      "comments": 545
+    },
+    "id": "4079601c7c4ddd41",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "discussion": "https://news.ycombinator.com/item?id=51104148",
+    "published": "2026-12-29T14:26:54Z",
+    "summary": "",
+    "engagement": {
+      "points": 576,
+      "comments": 250
+    },
+    "id": "267d9a2dafc27024",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussion": "https://news.ycombinator.com/item?id=51102198",
+    "published": "2026-12-29T11:37:46Z",
+    "summary": "",
+    "engagement": {
+      "points": 560,
+      "comments": 311
+    },
+    "id": "cd103dbeb6bf8d0d",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "discussion": "https://news.ycombinator.com/item?id=51104266",
+    "published": "2026-12-29T14:34:56Z",
+    "summary": "",
+    "engagement": {
+      "points": 151,
+      "comments": 62
+    },
+    "id": "f343a8a2fbad066b",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "discussion": "https://news.ycombinator.com/item?id=51104907",
+    "published": "2026-12-29T15:18:47Z",
+    "summary": "",
+    "engagement": {
+      "points": 120,
+      "comments": 18
+    },
+    "id": "48e01467d6805209",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "discussion": "https://news.ycombinator.com/item?id=51106096",
+    "published": "2026-12-29T16:35:56Z",
+    "summary": "",
+    "engagement": {
+      "points": 14,
+      "comments": 0
+    },
+    "id": "a2a1b4eb5669b114",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  },
+  {
+    "title": "AI is getting crypto's regulatory straitjacket",
+    "url": "https://news.ycombinator.com/item?id=51107476",
+    "discussion": "https://news.ycombinator.com/item?id=51107476",
+    "published": "2026-12-29T18:06:34Z",
+    "summary": "",
+    "engagement": {
+      "points": 7,
+      "comments": 5
+    },
+    "id": "aa84e5ae82797049",
+    "source": "hn",
+    "sourceName": "Hacker News",
+    "category": "community",
+    "weight": 0.35,
+    "format": "article",
+    "trendOnly": false
+  }
+]
