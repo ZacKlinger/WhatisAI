@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sources": {
     "anthropic-news": {
       "ok": true,
@@ -35,15 +35,15 @@
     },
     "arxiv-cl": {
       "ok": true,
-      "count": 419
+      "count": 194
     },
     "arxiv-lg": {
       "ok": true,
-      "count": 941
+      "count": 386
     },
     "arxiv-ai": {
       "ok": true,
-      "count": 904
+      "count": 358
     },
     "metr": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "eu-digital": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "uk-aisi": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "hn": {
       "ok": true,
-      "count": 9
+      "count": 3
     }
   }
 }

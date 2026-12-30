@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "windowDays": 7,
   "baselineDays": 28,
-  "daysOfHistory": 62,
+  "daysOfHistory": 63,
   "recentObservedDays": 7,
   "baselineObservedDays": 25,
   "comparisonReady": false,
-  "itemsLastWeek": 3711,
+  "itemsLastWeek": 3535,
   "rising": [],
   "volume": [
     {
@@ -14,12 +14,11 @@
       "modules": [
         "agents-and-tools"
       ],
-      "recent": 829,
-      "base": 2884,
-      "share": 0.2233899218539477,
+      "recent": 788,
+      "base": 2897,
+      "share": 0.2229137199434229,
       "lift": null,
       "series": [
-        200,
         137,
         167,
         5,
@@ -46,7 +45,8 @@
         1,
         3,
         7,
-        324
+        324,
+        129
       ]
     },
     {
@@ -55,12 +55,11 @@
         "benchmarks",
         "evaluation-science"
       ],
-      "recent": 555,
-      "base": 2365,
-      "share": 0.14955537590945836,
+      "recent": 550,
+      "base": 2334,
+      "share": 0.15558698727015557,
       "lift": null,
       "series": [
-        168,
         129,
         115,
         1,
@@ -87,7 +86,8 @@
         0,
         0,
         5,
-        211
+        211,
+        102
       ]
     },
     {
@@ -95,12 +95,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 400,
-      "base": 1771,
-      "share": 0.10778765831312315,
+      "recent": 386,
+      "base": 1749,
+      "share": 0.1091937765205092,
       "lift": null,
       "series": [
-        139,
         99,
         110,
         1,
@@ -127,7 +126,8 @@
         0,
         1,
         7,
-        172
+        172,
+        69
       ]
     },
     {
@@ -135,12 +135,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 198,
-      "base": 745,
-      "share": 0.05335489086499596,
+      "recent": 189,
+      "base": 746,
+      "share": 0.053465346534653464,
       "lift": null,
       "series": [
-        50,
         43,
         39,
         1,
@@ -167,48 +166,8 @@
         0,
         0,
         3,
-        81
-      ]
-    },
-    {
-      "term": "Alignment",
-      "modules": [
-        "alignment-problem",
-        "deception-and-scheming"
-      ],
-      "recent": 158,
-      "base": 524,
-      "share": 0.042576125033683646,
-      "lift": null,
-      "series": [
-        42,
-        13,
-        31,
-        1,
-        0,
-        0,
-        83,
-        0,
-        26,
-        30,
-        32,
-        0,
-        0,
-        5,
-        20,
-        28,
-        36,
-        0,
-        0,
-        25,
-        63,
-        31,
-        32,
-        31,
-        0,
-        0,
-        2,
-        62
+        81,
+        35
       ]
     },
     {
@@ -216,12 +175,11 @@
       "modules": [
         "ai-supply-chain"
       ],
-      "recent": 153,
-      "base": 505,
-      "share": 0.041228779304769606,
+      "recent": 159,
+      "base": 510,
+      "share": 0.044978783592644976,
       "lift": null,
       "series": [
-        36,
         34,
         27,
         1,
@@ -248,7 +206,49 @@
         0,
         0,
         3,
-        65
+        65,
+        34
+      ]
+    },
+    {
+      "term": "Alignment",
+      "modules": [
+        "alignment-problem",
+        "deception-and-scheming"
+      ],
+      "recent": 147,
+      "base": 527,
+      "share": 0.041584158415841586,
+      "lift": null,
+      "series": [
+        13,
+        31,
+        1,
+        0,
+        0,
+        83,
+        0,
+        26,
+        30,
+        32,
+        0,
+        0,
+        5,
+        20,
+        28,
+        36,
+        0,
+        0,
+        25,
+        63,
+        31,
+        32,
+        31,
+        0,
+        0,
+        2,
+        62,
+        20
       ]
     },
     {
@@ -256,12 +256,11 @@
       "modules": [
         "measuring-progress"
       ],
-      "recent": 150,
-      "base": 524,
-      "share": 0.04042037186742118,
+      "recent": 147,
+      "base": 532,
+      "share": 0.041584158415841586,
       "lift": null,
       "series": [
-        35,
         33,
         25,
         2,
@@ -288,7 +287,8 @@
         1,
         0,
         4,
-        55
+        55,
+        25
       ]
     },
     {
@@ -297,12 +297,11 @@
         "compute",
         "ai-supply-chain"
       ],
-      "recent": 109,
-      "base": 364,
-      "share": 0.029372136890326056,
+      "recent": 113,
+      "base": 372,
+      "share": 0.031966053748231964,
       "lift": null,
       "series": [
-        21,
         14,
         19,
         1,
@@ -329,7 +328,8 @@
         1,
         2,
         3,
-        40
+        40,
+        24
       ]
     },
     {
@@ -337,12 +337,11 @@
       "modules": [
         "us-ai-policy"
       ],
-      "recent": 104,
+      "recent": 100,
       "base": 391,
-      "share": 0.02802479116141202,
+      "share": 0.028288543140028287,
       "lift": null,
       "series": [
-        18,
         19,
         17,
         2,
@@ -369,7 +368,8 @@
         1,
         0,
         0,
-        39
+        39,
+        23
       ]
     },
     {
@@ -378,12 +378,11 @@
         "agents-and-tools",
         "evidence-on-work"
       ],
-      "recent": 104,
-      "base": 375,
-      "share": 0.02802479116141202,
+      "recent": 98,
+      "base": 372,
+      "share": 0.027722772277227723,
       "lift": null,
       "series": [
-        34,
         19,
         17,
         1,
@@ -410,47 +409,8 @@
         0,
         2,
         2,
-        50
-      ]
-    },
-    {
-      "term": "Security and jailbreaks",
-      "modules": [
-        "dangerous-capabilities"
-      ],
-      "recent": 90,
-      "base": 318,
-      "share": 0.024252223120452707,
-      "lift": null,
-      "series": [
-        21,
-        12,
-        18,
-        0,
-        0,
-        0,
-        55,
-        0,
-        19,
-        17,
-        11,
-        0,
-        0,
-        2,
-        17,
-        15,
-        17,
-        1,
-        0,
-        11,
-        31,
-        15,
-        24,
-        20,
-        0,
-        0,
-        0,
-        31
+        50,
+        15
       ]
     },
     {
@@ -458,12 +418,11 @@
       "modules": [
         "system-cards"
       ],
-      "recent": 89,
+      "recent": 88,
       "base": 308,
-      "share": 0.0239827539746699,
+      "share": 0.024893917963224894,
       "lift": null,
       "series": [
-        21,
         20,
         16,
         0,
@@ -490,7 +449,48 @@
         0,
         0,
         1,
-        38
+        38,
+        16
+      ]
+    },
+    {
+      "term": "Security and jailbreaks",
+      "modules": [
+        "dangerous-capabilities"
+      ],
+      "recent": 85,
+      "base": 312,
+      "share": 0.024045261669024046,
+      "lift": null,
+      "series": [
+        12,
+        18,
+        0,
+        0,
+        0,
+        55,
+        0,
+        19,
+        17,
+        11,
+        0,
+        0,
+        2,
+        17,
+        15,
+        17,
+        1,
+        0,
+        11,
+        31,
+        15,
+        24,
+        20,
+        0,
+        0,
+        0,
+        31,
+        10
       ]
     },
     {
@@ -499,12 +499,11 @@
         "data",
         "governance-landscape"
       ],
-      "recent": 84,
-      "base": 293,
-      "share": 0.02263540824575586,
+      "recent": 74,
+      "base": 301,
+      "share": 0.020933521923620933,
       "lift": null,
       "series": [
-        22,
         16,
         18,
         0,
@@ -531,7 +530,8 @@
         0,
         0,
         1,
-        25
+        25,
+        12
       ]
     },
     {
@@ -540,12 +540,11 @@
         "interpretability-foundations",
         "sparse-autoencoders"
       ],
-      "recent": 69,
-      "base": 365,
-      "share": 0.018593371059013743,
+      "recent": 63,
+      "base": 361,
+      "share": 0.01782178217821782,
       "lift": null,
       "series": [
-        25,
         12,
         18,
         0,
@@ -572,7 +571,8 @@
         0,
         0,
         0,
-        24
+        24,
+        10
       ]
     }
   ],
@@ -629,19 +629,19 @@
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "ok": true,
-      "count": 419
+      "count": 194
     },
     {
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "ok": true,
-      "count": 941
+      "count": 386
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "ok": true,
-      "count": 904
+      "count": 358
     },
     {
       "id": "metr",
@@ -677,7 +677,7 @@
       "id": "eu-digital",
       "name": "European Commission (Digital Strategy)",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "uk-aisi",
@@ -743,7 +743,7 @@
       "id": "hn",
       "name": "Hacker News",
       "ok": true,
-      "count": 9
+      "count": 3
     }
   ]
 }
