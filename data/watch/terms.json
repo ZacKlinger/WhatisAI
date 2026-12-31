@@ -1420,5 +1420,31 @@
     "Productivity": 1,
     "__items": 636,
     "__observed": true
+  },
+  "2026-12-31": {
+    "Agents": 141,
+    "Coding assistants": 18,
+    "Multimodal and video": 67,
+    "Robotics": 42,
+    "Evaluations": 83,
+    "Alignment": 25,
+    "US AI policy": 18,
+    "Copyright and data": 17,
+    "Open-weight models": 29,
+    "Model releases": 14,
+    "Reasoning models": 8,
+    "Interpretability": 11,
+    "Hallucination": 7,
+    "Chips and compute": 12,
+    "China and AI": 4,
+    "Security and jailbreaks": 15,
+    "AI for science": 29,
+    "Scaling": 4,
+    "Data centers and energy": 2,
+    "Dangerous capabilities": 2,
+    "Jobs and labor": 2,
+    "AI safety": 1,
+    "__items": 655,
+    "__observed": true
   }
 }
