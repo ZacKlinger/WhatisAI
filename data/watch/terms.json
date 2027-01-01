@@ -1446,5 +1446,33 @@
     "AI safety": 1,
     "__items": 655,
     "__observed": true
+  },
+  "2027-01-01": {
+    "Agents": 117,
+    "Security and jailbreaks": 13,
+    "Chips and compute": 13,
+    "Multimodal and video": 68,
+    "Robotics": 28,
+    "Evaluations": 108,
+    "Coding assistants": 10,
+    "Alignment": 22,
+    "Open-weight models": 32,
+    "AI for science": 14,
+    "Interpretability": 14,
+    "US AI policy": 18,
+    "Model releases": 11,
+    "Copyright and data": 13,
+    "Jobs and labor": 7,
+    "China and AI": 1,
+    "Reasoning models": 11,
+    "Hallucination": 5,
+    "Data centers and energy": 2,
+    "Dangerous capabilities": 2,
+    "Scaling": 1,
+    "EU AI Act": 1,
+    "Productivity": 2,
+    "AI safety": 1,
+    "__items": 635,
+    "__observed": true
   }
 }

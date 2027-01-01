@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "windowDays": 7,
   "baselineDays": 28,
-  "daysOfHistory": 64,
+  "daysOfHistory": 65,
   "recentObservedDays": 7,
   "baselineObservedDays": 25,
   "comparisonReady": false,
-  "itemsLastWeek": 3452,
+  "itemsLastWeek": 3448,
   "rising": [],
   "volume": [
     {
@@ -14,12 +14,11 @@
       "modules": [
         "agents-and-tools"
       ],
-      "recent": 759,
-      "base": 2913,
-      "share": 0.21987253765932793,
+      "recent": 722,
+      "base": 3055,
+      "share": 0.20939675174013922,
       "lift": null,
       "series": [
-        167,
         5,
         5,
         0,
@@ -46,7 +45,8 @@
         7,
         324,
         129,
-        141
+        141,
+        117
       ]
     },
     {
@@ -55,12 +55,11 @@
         "benchmarks",
         "evaluation-science"
       ],
-      "recent": 513,
-      "base": 2317,
-      "share": 0.14860950173812282,
+      "recent": 509,
+      "base": 2421,
+      "share": 0.1476218097447796,
       "lift": null,
       "series": [
-        115,
         1,
         0,
         0,
@@ -87,7 +86,8 @@
         5,
         211,
         102,
-        83
+        83,
+        108
       ]
     },
     {
@@ -95,12 +95,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 389,
-      "base": 1735,
-      "share": 0.1126882966396292,
+      "recent": 384,
+      "base": 1801,
+      "share": 0.11136890951276102,
       "lift": null,
       "series": [
-        110,
         1,
         1,
         0,
@@ -127,7 +126,8 @@
         7,
         172,
         69,
-        67
+        67,
+        68
       ]
     },
     {
@@ -135,12 +135,11 @@
       "modules": [
         "multimodality"
       ],
-      "recent": 197,
-      "base": 743,
-      "share": 0.05706836616454229,
+      "recent": 189,
+      "base": 777,
+      "share": 0.054814385150812064,
       "lift": null,
       "series": [
-        39,
         1,
         0,
         0,
@@ -167,7 +166,8 @@
         3,
         81,
         35,
-        42
+        42,
+        28
       ]
     },
     {
@@ -175,12 +175,11 @@
       "modules": [
         "ai-supply-chain"
       ],
-      "recent": 161,
-      "base": 520,
-      "share": 0.0466396292004635,
+      "recent": 163,
+      "base": 549,
+      "share": 0.04727378190255221,
       "lift": null,
       "series": [
-        27,
         1,
         0,
         0,
@@ -207,47 +206,8 @@
         3,
         65,
         34,
-        29
-      ]
-    },
-    {
-      "term": "AI for science",
-      "modules": [
-        "measuring-progress"
-      ],
-      "recent": 141,
-      "base": 535,
-      "share": 0.04084588644264195,
-      "lift": null,
-      "series": [
-        25,
-        2,
-        1,
-        0,
-        85,
-        0,
-        37,
-        22,
-        19,
-        0,
-        0,
-        0,
         29,
-        24,
-        37,
-        1,
-        1,
-        28,
-        49,
-        28,
-        35,
-        27,
-        1,
-        0,
-        4,
-        55,
-        25,
-        29
+        32
       ]
     },
     {
@@ -256,12 +216,11 @@
         "alignment-problem",
         "deception-and-scheming"
       ],
-      "recent": 140,
-      "base": 531,
-      "share": 0.04055619930475087,
+      "recent": 131,
+      "base": 562,
+      "share": 0.03799303944315545,
       "lift": null,
       "series": [
-        31,
         1,
         0,
         0,
@@ -288,7 +247,48 @@
         2,
         62,
         20,
-        25
+        25,
+        22
+      ]
+    },
+    {
+      "term": "AI for science",
+      "modules": [
+        "measuring-progress"
+      ],
+      "recent": 128,
+      "base": 562,
+      "share": 0.037122969837587005,
+      "lift": null,
+      "series": [
+        2,
+        1,
+        0,
+        85,
+        0,
+        37,
+        22,
+        19,
+        0,
+        0,
+        0,
+        29,
+        24,
+        37,
+        1,
+        1,
+        28,
+        49,
+        28,
+        35,
+        27,
+        1,
+        0,
+        4,
+        55,
+        25,
+        29,
+        14
       ]
     },
     {
@@ -296,12 +296,11 @@
       "modules": [
         "us-ai-policy"
       ],
-      "recent": 103,
-      "base": 386,
-      "share": 0.029837775202780997,
+      "recent": 99,
+      "base": 406,
+      "share": 0.0287122969837587,
       "lift": null,
       "series": [
-        17,
         2,
         0,
         0,
@@ -328,6 +327,7 @@
         0,
         39,
         23,
+        18,
         18
       ]
     },
@@ -337,12 +337,11 @@
         "agents-and-tools",
         "evidence-on-work"
       ],
-      "recent": 102,
-      "base": 364,
-      "share": 0.02954808806488992,
+      "recent": 97,
+      "base": 377,
+      "share": 0.028132250580046404,
       "lift": null,
       "series": [
-        17,
         1,
         0,
         0,
@@ -369,7 +368,8 @@
         2,
         50,
         15,
-        18
+        18,
+        10
       ]
     },
     {
@@ -378,12 +378,11 @@
         "compute",
         "ai-supply-chain"
       ],
-      "recent": 100,
-      "base": 383,
-      "share": 0.028968713789107765,
+      "recent": 95,
+      "base": 400,
+      "share": 0.027552204176334107,
       "lift": null,
       "series": [
-        19,
         1,
         0,
         0,
@@ -410,7 +409,8 @@
         3,
         40,
         24,
-        12
+        12,
+        13
       ]
     },
     {
@@ -418,12 +418,11 @@
       "modules": [
         "system-cards"
       ],
-      "recent": 87,
-      "base": 313,
-      "share": 0.025202780996523753,
+      "recent": 80,
+      "base": 330,
+      "share": 0.02320185614849188,
       "lift": null,
       "series": [
-        16,
         0,
         1,
         0,
@@ -450,7 +449,8 @@
         1,
         38,
         16,
-        14
+        14,
+        11
       ]
     },
     {
@@ -458,12 +458,11 @@
       "modules": [
         "dangerous-capabilities"
       ],
-      "recent": 76,
-      "base": 317,
-      "share": 0.0220162224797219,
+      "recent": 69,
+      "base": 337,
+      "share": 0.020011600928074247,
       "lift": null,
       "series": [
-        18,
         0,
         0,
         0,
@@ -490,7 +489,8 @@
         0,
         31,
         10,
-        15
+        15,
+        13
       ]
     },
     {
@@ -499,12 +499,11 @@
         "data",
         "governance-landscape"
       ],
-      "recent": 72,
-      "base": 313,
-      "share": 0.02085747392815759,
+      "recent": 68,
+      "base": 330,
+      "share": 0.019721577726218097,
       "lift": null,
       "series": [
-        18,
         0,
         0,
         0,
@@ -531,47 +530,47 @@
         1,
         25,
         12,
-        17
+        17,
+        13
       ]
     },
     {
-      "term": "Interpretability",
+      "term": "Reasoning models",
       "modules": [
-        "interpretability-foundations",
-        "sparse-autoencoders"
+        "reasoning-models"
       ],
-      "recent": 62,
-      "base": 347,
-      "share": 0.017960602549246814,
+      "recent": 59,
+      "base": 217,
+      "share": 0.017111368909512762,
       "lift": null,
       "series": [
-        18,
         0,
         0,
         0,
-        60,
-        0,
-        15,
-        13,
-        19,
-        0,
-        0,
+        30,
         0,
         17,
-        20,
-        23,
-        0,
-        0,
-        17,
-        42,
-        16,
-        12,
-        17,
-        0,
-        0,
-        0,
-        24,
         10,
+        2,
+        0,
+        0,
+        0,
+        11,
+        12,
+        12,
+        0,
+        0,
+        16,
+        25,
+        15,
+        12,
+        10,
+        0,
+        0,
+        0,
+        27,
+        13,
+        8,
         11
       ]
     }
@@ -629,19 +628,19 @@
       "id": "arxiv-cl",
       "name": "arXiv cs.CL",
       "ok": true,
-      "count": 220
+      "count": 210
     },
     {
       "id": "arxiv-lg",
       "name": "arXiv cs.LG",
       "ok": true,
-      "count": 369
+      "count": 415
     },
     {
       "id": "arxiv-ai",
       "name": "arXiv cs.AI",
       "ok": true,
-      "count": 333
+      "count": 334
     },
     {
       "id": "metr",
@@ -743,7 +742,7 @@
       "id": "hn",
       "name": "Hacker News",
       "ok": true,
-      "count": 7
+      "count": 4
     }
   ]
 }
